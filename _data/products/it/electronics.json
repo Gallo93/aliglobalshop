@@ -1,6 +1,6 @@
 {
   "niche": "electronics",
-  "updated_at": "2026-12-05T08:44:59Z",
+  "updated_at": "2026-12-06T08:30:22Z",
   "products": [
     {
       "product_id": "1005011795391651",
@@ -17,8 +17,8 @@
       "sales_volume": 27,
       "score": 0.3014,
       "price_history": [],
-      "fetched_at": "2026-12-05T08:44:45Z",
-      "updated_at": "2026-12-05T08:44:45Z"
+      "fetched_at": "2026-12-06T08:30:13Z",
+      "updated_at": "2026-12-06T08:30:13Z"
     },
     {
       "product_id": "1005007392476628",
@@ -35,8 +35,8 @@
       "sales_volume": 2,
       "score": 0.2622,
       "price_history": [],
-      "fetched_at": "2026-12-05T08:44:47Z",
-      "updated_at": "2026-12-05T08:44:47Z"
+      "fetched_at": "2026-12-06T08:30:13Z",
+      "updated_at": "2026-12-06T08:30:13Z"
     },
     {
       "product_id": "1005012230439859",
@@ -53,8 +53,8 @@
       "sales_volume": 3,
       "score": 0.2534,
       "price_history": [],
-      "fetched_at": "2026-12-05T08:44:47Z",
-      "updated_at": "2026-12-05T08:44:47Z"
+      "fetched_at": "2026-12-06T08:30:14Z",
+      "updated_at": "2026-12-06T08:30:14Z"
     },
     {
       "product_id": "1005006649437913",
@@ -71,8 +71,8 @@
       "sales_volume": 7,
       "score": 0.2508,
       "price_history": [],
-      "fetched_at": "2026-12-05T08:44:48Z",
-      "updated_at": "2026-12-05T08:44:48Z"
+      "fetched_at": "2026-12-06T08:30:14Z",
+      "updated_at": "2026-12-06T08:30:14Z"
     },
     {
       "product_id": "1005012671478610",
@@ -89,8 +89,8 @@
       "sales_volume": 5,
       "score": 0.2506,
       "price_history": [],
-      "fetched_at": "2026-12-05T08:44:48Z",
-      "updated_at": "2026-12-05T08:44:48Z"
+      "fetched_at": "2026-12-06T08:30:15Z",
+      "updated_at": "2026-12-06T08:30:15Z"
     },
     {
       "product_id": "1005012968512484",
@@ -107,8 +107,8 @@
       "sales_volume": 4,
       "score": 0.2505,
       "price_history": [],
-      "fetched_at": "2026-12-05T08:44:50Z",
-      "updated_at": "2026-12-05T08:44:50Z"
+      "fetched_at": "2026-12-06T08:30:15Z",
+      "updated_at": "2026-12-06T08:30:15Z"
     },
     {
       "product_id": "1005012656261973",
@@ -125,12 +125,12 @@
       "sales_volume": 28,
       "score": 0.2467,
       "price_history": [],
-      "fetched_at": "2026-12-05T08:44:51Z",
-      "updated_at": "2026-12-05T08:44:51Z"
+      "fetched_at": "2026-12-06T08:30:16Z",
+      "updated_at": "2026-12-06T08:30:16Z"
     },
     {
       "product_id": "1005011812151458",
-      "title": "QOOVI Qi2 35W caricatore portatile 10000mah della banca di potere magnetica per la ricarica veloce wireless di MagSafe 15W per iPhone 17 16 15 iWatch",
+      "title": "QOOVI Qi2 35W caricatore portatile della banca di potere magnetico 10000mah per la ricarica veloce wireless di MagSafe 15W per iPhone 17 16 15 iWatch",
       "slug": "qoovi-qi2-35w-magnetic-power-bank-10000mah-portable-charger-",
       "price": 45.99,
       "original_price": 90.18,
@@ -143,8 +143,8 @@
       "sales_volume": 51,
       "score": 0.2357,
       "price_history": [],
-      "fetched_at": "2026-12-05T08:44:51Z",
-      "updated_at": "2026-12-05T08:44:51Z"
+      "fetched_at": "2026-12-06T08:30:16Z",
+      "updated_at": "2026-12-06T08:30:16Z"
     },
     {
       "product_id": "1005013440604585",
@@ -161,12 +161,12 @@
       "sales_volume": 1,
       "score": 0.2291,
       "price_history": [],
-      "fetched_at": "2026-12-05T08:44:52Z",
-      "updated_at": "2026-12-05T08:44:52Z"
+      "fetched_at": "2026-12-06T08:30:16Z",
+      "updated_at": "2026-12-06T08:30:16Z"
     },
     {
       "product_id": "1005012975212799",
-      "title": "Nohon 5000/10000mAh per la maniglia della batteria di Insta360 Luna Ultra 22.5W Tipo-C Carica veloce con treppiede per la maniglia della batteria di Insta",
+      "title": "Nohon 5000/10000mAh per la maniglia della batteria di Insta360 Luna Ultra 22,5W Tipo-C Carica veloce con treppiede per la maniglia della batteria di Insta",
       "slug": "nohon-500010000mah-for-insta360-luna-ultra-battery-handle-22",
       "price": 37.38,
       "original_price": 62.3,
@@ -179,8 +179,8 @@
       "sales_volume": 70,
       "score": 0.2244,
       "price_history": [],
-      "fetched_at": "2026-12-05T08:44:53Z",
-      "updated_at": "2026-12-05T08:44:53Z"
+      "fetched_at": "2026-12-06T08:30:17Z",
+      "updated_at": "2026-12-06T08:30:17Z"
     },
     {
       "product_id": "1005011532039236",
@@ -197,12 +197,12 @@
       "sales_volume": 1,
       "score": 0.2101,
       "price_history": [],
-      "fetched_at": "2026-12-05T08:44:53Z",
-      "updated_at": "2026-12-05T08:44:53Z"
+      "fetched_at": "2026-12-06T08:30:17Z",
+      "updated_at": "2026-12-06T08:30:17Z"
     },
     {
       "product_id": "1005013167640051",
-      "title": "Pad di ricarica senza fili in silicone per Lynk & Co 08 EM-P, Tappetino di protezione consolle Anti-Wear Center Match OEM",
+      "title": "Pad di ricarica senza fili in silicone per Lynk & Co 08 EM-P, tappetino di protezione consolle Anti-Wear Center Match OEM",
       "slug": "silicone-wireless-charging-pad-for-lynk-co-08-em-p-oem-color",
       "price": 9.26,
       "original_price": 30.87,
@@ -215,12 +215,12 @@
       "sales_volume": 1,
       "score": 0.2101,
       "price_history": [],
-      "fetched_at": "2026-12-05T08:44:53Z",
-      "updated_at": "2026-12-05T08:44:53Z"
+      "fetched_at": "2026-12-06T08:30:18Z",
+      "updated_at": "2026-12-06T08:30:18Z"
     },
     {
       "product_id": "1005011532019654",
-      "title": "Per pad di ricarica wireless XPENG G7, pad tazza di silicone di controllo centrale",
+      "title": "Per pad di ricarica wireless XPENG G7, pad tazza in silicone di controllo centrale",
       "slug": "for-xpeng-g7-wireless-charging-pad-central-control-silicone-",
       "price": 11.87,
       "original_price": 39.54,
@@ -233,8 +233,8 @@
       "sales_volume": 0,
       "score": 0.21,
       "price_history": [],
-      "fetched_at": "2026-12-05T08:44:54Z",
-      "updated_at": "2026-12-05T08:44:54Z"
+      "fetched_at": "2026-12-06T08:30:18Z",
+      "updated_at": "2026-12-06T08:30:18Z"
     },
     {
       "product_id": "1005013588863907",
@@ -251,12 +251,12 @@
       "sales_volume": 0,
       "score": 0.21,
       "price_history": [],
-      "fetched_at": "2026-12-05T08:44:54Z",
-      "updated_at": "2026-12-05T08:44:54Z"
+      "fetched_at": "2026-12-06T08:30:19Z",
+      "updated_at": "2026-12-06T08:30:19Z"
     },
     {
       "product_id": "33007923484",
-      "title": "Borsa per diffusore di stoccaggio della custodia della scatola di trasporto portatile resistente EVA per accessori Bluetooth del diffusore di Stockwell di MARSHALL",
+      "title": "Borsa per diffusore di stoccaggio della copertura della scatola di trasporto portatile resistente EVA per accessori di altoparlante Bluetooth di Stockwell MARSHALL",
       "slug": "eva-hard-portable-protective-carrying-box-cover-storage-spea",
       "price": 11.49,
       "original_price": 16.42,
@@ -269,8 +269,8 @@
       "sales_volume": 18,
       "score": 0.1872,
       "price_history": [],
-      "fetched_at": "2026-12-05T08:44:55Z",
-      "updated_at": "2026-12-05T08:44:55Z"
+      "fetched_at": "2026-12-06T08:30:19Z",
+      "updated_at": "2026-12-06T08:30:19Z"
     },
     {
       "product_id": "1005012307112361",
@@ -287,8 +287,8 @@
       "sales_volume": 0,
       "score": 0.174,
       "price_history": [],
-      "fetched_at": "2026-12-05T08:44:56Z",
-      "updated_at": "2026-12-05T08:44:56Z"
+      "fetched_at": "2026-12-06T08:30:20Z",
+      "updated_at": "2026-12-06T08:30:20Z"
     },
     {
       "product_id": "1005012327079554",
@@ -305,12 +305,12 @@
       "sales_volume": 104,
       "score": 0.1725,
       "price_history": [],
-      "fetched_at": "2026-12-05T08:44:56Z",
-      "updated_at": "2026-12-05T08:44:56Z"
+      "fetched_at": "2026-12-06T08:30:20Z",
+      "updated_at": "2026-12-06T08:30:20Z"
     },
     {
       "product_id": "1005007065066717",
-      "title": "10set/Lot OEM nuovo telefono Seal Box adesivi per Apqle 17 16 15 14 Pro Max 17Air Airpods Pro 3 Etichette di tenuta di imballaggio esterna",
+      "title": "10set/Lot OEM nuovo telefono Seal Box adesivi per Apqle 17 16 15 14 Pro Max 17Air Airpods Pro 3 Etichette di sigillatura di imballaggio esterna",
       "slug": "10setlot-oem-new-phone-seal-box-stickers-for-apqle-17-16-15-",
       "price": 3.29,
       "original_price": 4.28,
@@ -323,8 +323,8 @@
       "sales_volume": 64,
       "score": 0.17,
       "price_history": [],
-      "fetched_at": "2026-12-05T08:44:57Z",
-      "updated_at": "2026-12-05T08:44:57Z"
+      "fetched_at": "2026-12-06T08:30:21Z",
+      "updated_at": "2026-12-06T08:30:21Z"
     },
     {
       "product_id": "33004560102",
@@ -341,8 +341,8 @@
       "sales_volume": 5,
       "score": 0.1606,
       "price_history": [],
-      "fetched_at": "2026-12-05T08:44:57Z",
-      "updated_at": "2026-12-05T08:44:57Z"
+      "fetched_at": "2026-12-06T08:30:21Z",
+      "updated_at": "2026-12-06T08:30:21Z"
     },
     {
       "product_id": "33038747857",
@@ -359,8 +359,8 @@
       "sales_volume": 4,
       "score": 0.1605,
       "price_history": [],
-      "fetched_at": "2026-12-05T08:44:58Z",
-      "updated_at": "2026-12-05T08:44:58Z"
+      "fetched_at": "2026-12-06T08:30:22Z",
+      "updated_at": "2026-12-06T08:30:22Z"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "niche": "smart-home",
-  "updated_at": "2026-12-05T08:45:19Z",
+  "updated_at": "2026-12-06T08:30:34Z",
   "products": [
     {
       "product_id": "1005012571302422",
@@ -17,8 +17,8 @@
       "sales_volume": 5780,
       "score": 0.8691,
       "price_history": [],
-      "fetched_at": "2026-12-05T08:45:11Z",
-      "updated_at": "2026-12-05T08:45:11Z"
+      "fetched_at": "2026-12-06T08:30:24Z",
+      "updated_at": "2026-12-06T08:30:24Z"
     },
     {
       "product_id": "1005006174205414",
@@ -35,8 +35,8 @@
       "sales_volume": 858,
       "score": 0.4398,
       "price_history": [],
-      "fetched_at": "2026-12-05T08:45:11Z",
-      "updated_at": "2026-12-05T08:45:11Z"
+      "fetched_at": "2026-12-06T08:30:25Z",
+      "updated_at": "2026-12-06T08:30:25Z"
     },
     {
       "product_id": "1005002334218166",
@@ -53,8 +53,8 @@
       "sales_volume": 219,
       "score": 0.2717,
       "price_history": [],
-      "fetched_at": "2026-12-05T08:45:11Z",
-      "updated_at": "2026-12-05T08:45:11Z"
+      "fetched_at": "2026-12-06T08:30:25Z",
+      "updated_at": "2026-12-06T08:30:25Z"
     },
     {
       "product_id": "1005011666514308",
@@ -71,12 +71,12 @@
       "sales_volume": 10,
       "score": 0.2542,
       "price_history": [],
-      "fetched_at": "2026-12-05T08:45:12Z",
-      "updated_at": "2026-12-05T08:45:12Z"
+      "fetched_at": "2026-12-06T08:30:26Z",
+      "updated_at": "2026-12-06T08:30:26Z"
     },
     {
       "product_id": "1005013521036373",
-      "title": "Für IRobot Roomba I3 I4 I5 I6 I7 I8 J7 E5 Batterie, 14.4V 3.5/4.0/5.0Ah Roboter-Vakuumreiniger Lithium-Sweeper-Ersatzbatterie",
+      "title": "Für IRobot Roomba I3 I4 I5 I6 I7 I8 J7 E5 Batterie, 14.4V 3.5/4.0/5.0Ah Roboter Vakuumreiniger Lithium Sweeper Ersatzbatterie",
       "slug": "for-irobot-roomba-i3-i4-i5-i6-i7-i8-j7-e5-battery-144v-35405",
       "price": 34.44,
       "original_price": 68.87,
@@ -89,8 +89,8 @@
       "sales_volume": 5,
       "score": 0.2506,
       "price_history": [],
-      "fetched_at": "2026-12-05T08:45:12Z",
-      "updated_at": "2026-12-05T08:45:12Z"
+      "fetched_at": "2026-12-06T08:30:26Z",
+      "updated_at": "2026-12-06T08:30:26Z"
     },
     {
       "product_id": "1005012799658917",
@@ -107,8 +107,8 @@
       "sales_volume": 4,
       "score": 0.2505,
       "price_history": [],
-      "fetched_at": "2026-12-05T08:45:13Z",
-      "updated_at": "2026-12-05T08:45:13Z"
+      "fetched_at": "2026-12-06T08:30:27Z",
+      "updated_at": "2026-12-06T08:30:27Z"
     },
     {
       "product_id": "1005010017915273",
@@ -125,8 +125,8 @@
       "sales_volume": 12,
       "score": 0.2484,
       "price_history": [],
-      "fetched_at": "2026-12-05T08:45:13Z",
-      "updated_at": "2026-12-05T08:45:13Z"
+      "fetched_at": "2026-12-06T08:30:27Z",
+      "updated_at": "2026-12-06T08:30:27Z"
     },
     {
       "product_id": "1005012845791732",
@@ -143,8 +143,8 @@
       "sales_volume": 43,
       "score": 0.2452,
       "price_history": [],
-      "fetched_at": "2026-12-05T08:45:14Z",
-      "updated_at": "2026-12-05T08:45:14Z"
+      "fetched_at": "2026-12-06T08:30:28Z",
+      "updated_at": "2026-12-06T08:30:28Z"
     },
     {
       "product_id": "1005011985048323",
@@ -161,8 +161,8 @@
       "sales_volume": 57,
       "score": 0.2253,
       "price_history": [],
-      "fetched_at": "2026-12-05T08:45:14Z",
-      "updated_at": "2026-12-05T08:45:14Z"
+      "fetched_at": "2026-12-06T08:30:29Z",
+      "updated_at": "2026-12-06T08:30:29Z"
     },
     {
       "product_id": "1005012510580573",
@@ -179,8 +179,8 @@
       "sales_volume": 635,
       "score": 0.2246,
       "price_history": [],
-      "fetched_at": "2026-12-05T08:45:14Z",
-      "updated_at": "2026-12-05T08:45:14Z"
+      "fetched_at": "2026-12-06T08:30:29Z",
+      "updated_at": "2026-12-06T08:30:29Z"
     },
     {
       "product_id": "1005009761464668",
@@ -197,12 +197,12 @@
       "sales_volume": 26,
       "score": 0.2081,
       "price_history": [],
-      "fetched_at": "2026-12-05T08:45:15Z",
-      "updated_at": "2026-12-05T08:45:15Z"
+      "fetched_at": "2026-12-06T08:30:29Z",
+      "updated_at": "2026-12-06T08:30:29Z"
     },
     {
       "product_id": "1005006112632512",
-      "title": "Shelly 1 Mini Gen3 WiFi Smart Switch Matter 8A automatisch Lichter Garage Tür Bewässerung System Kleine Elektrische Geräte Home",
+      "title": "Shelly 1 Mini Gen3 WiFi Smart Switch Matter 8A automatisch beleuchtet Garagentürbewässerungssystem Kleine elektrische Geräte zu Hause",
       "slug": "shelly-1-mini-gen3-wifi-smart-switch-matter-8a-automate-ligh",
       "price": 16.62,
       "original_price": 22.47,
@@ -215,8 +215,8 @@
       "sales_volume": 197,
       "score": 0.1981,
       "price_history": [],
-      "fetched_at": "2026-12-05T08:45:15Z",
-      "updated_at": "2026-12-05T08:45:15Z"
+      "fetched_at": "2026-12-06T08:30:30Z",
+      "updated_at": "2026-12-06T08:30:30Z"
     },
     {
       "product_id": "1005004352005250",
@@ -233,12 +233,12 @@
       "sales_volume": 266,
       "score": 0.1962,
       "price_history": [],
-      "fetched_at": "2026-12-05T08:45:16Z",
-      "updated_at": "2026-12-05T08:45:16Z"
+      "fetched_at": "2026-12-06T08:30:30Z",
+      "updated_at": "2026-12-06T08:30:30Z"
     },
     {
       "product_id": "1005013378884704",
-      "title": "Große Wireless Wifi Router Storage Box PVC Panel Regal Wand Hängende Plug Board Bracket Cable Storage Organizer Home Decor",
+      "title": "Große Wireless Wifi Router Storage Box PVC Panel Regal Wand Hängende Plug Board Bracket Kabel Storage Organizer Home Decor",
       "slug": "large-wireless-wifi-router-storage-box-pvc-panel-shelf-wall-",
       "price": 12.0,
       "original_price": 34.28,
@@ -251,8 +251,8 @@
       "sales_volume": 2,
       "score": 0.1952,
       "price_history": [],
-      "fetched_at": "2026-12-05T08:45:16Z",
-      "updated_at": "2026-12-05T08:45:16Z"
+      "fetched_at": "2026-12-06T08:30:31Z",
+      "updated_at": "2026-12-06T08:30:31Z"
     },
     {
       "product_id": "1005012524033928",
@@ -269,8 +269,8 @@
       "sales_volume": 3,
       "score": 0.1904,
       "price_history": [],
-      "fetched_at": "2026-12-05T08:45:17Z",
-      "updated_at": "2026-12-05T08:45:17Z"
+      "fetched_at": "2026-12-06T08:30:31Z",
+      "updated_at": "2026-12-06T08:30:31Z"
     },
     {
       "product_id": "1005008283916283",
@@ -287,8 +287,8 @@
       "sales_volume": 29,
       "score": 0.1785,
       "price_history": [],
-      "fetched_at": "2026-12-05T08:45:17Z",
-      "updated_at": "2026-12-05T08:45:17Z"
+      "fetched_at": "2026-12-06T08:30:32Z",
+      "updated_at": "2026-12-06T08:30:32Z"
     },
     {
       "product_id": "1005004671523450",
@@ -305,12 +305,12 @@
       "sales_volume": 27,
       "score": 0.1782,
       "price_history": [],
-      "fetched_at": "2026-12-05T08:45:18Z",
-      "updated_at": "2026-12-05T08:45:18Z"
+      "fetched_at": "2026-12-06T08:30:32Z",
+      "updated_at": "2026-12-06T08:30:32Z"
     },
     {
       "product_id": "1005009395688641",
-      "title": "GIRIER Tuya Smart Power Plug WiFi 65W GaN Schnellladegerät mit schnell aufladenden USB-A-Typ-C-Anschlüssen EU / UK / US / FR Plug funktioniert mit Alexa",
+      "title": "GIRIER Tuya Smart Power Plug WiFi 65W GaN Schnellladegerät mit schnell aufladenden USB-A-Typ-C-Anschlüssen EU/UK/US/FR Plug funktioniert mit Alexa",
       "slug": "girier-tuya-smart-power-plug-wifi-65w-gan-fast-charger-with-",
       "price": 29.43,
       "original_price": 42.04,
@@ -323,8 +323,8 @@
       "sales_volume": 2,
       "score": 0.1702,
       "price_history": [],
-      "fetched_at": "2026-12-05T08:45:18Z",
-      "updated_at": "2026-12-05T08:45:18Z"
+      "fetched_at": "2026-12-06T08:30:33Z",
+      "updated_at": "2026-12-06T08:30:33Z"
     },
     {
       "product_id": "1005012788438002",
@@ -341,12 +341,12 @@
       "sales_volume": 29,
       "score": 0.1518,
       "price_history": [],
-      "fetched_at": "2026-12-05T08:45:18Z",
-      "updated_at": "2026-12-05T08:45:18Z"
+      "fetched_at": "2026-12-06T08:30:33Z",
+      "updated_at": "2026-12-06T08:30:33Z"
     },
     {
       "product_id": "4000478691285",
-      "title": "Miboxer 2.4G 6W GU10 RGB + CCT LED SpotLight Glühbirne FUT106 Wifi Dimmable Lampe für Schlafzimmer",
+      "title": "Miboxer 2.4G 6W GU10 RGB + CCT LED SpotLight Glühbirne FUT106 Wifi Dimmable Lampe für Schlafzimmer Sitzen Raum",
       "slug": "miboxer-24g-6w-gu10-rgbcct-led-spotlight-bulb-fut106-wifi-di",
       "price": 8.69,
       "original_price": 10.35,
@@ -359,8 +359,8 @@
       "sales_volume": 24,
       "score": 0.1509,
       "price_history": [],
-      "fetched_at": "2026-12-05T08:45:19Z",
-      "updated_at": "2026-12-05T08:45:19Z"
+      "fetched_at": "2026-12-06T08:30:34Z",
+      "updated_at": "2026-12-06T08:30:34Z"
     }
   ]
 }
