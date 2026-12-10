@@ -1,6 +1,6 @@
 {
   "niche": "smart-home",
-  "updated_at": "2026-12-09T20:06:45Z",
+  "updated_at": "2026-12-10T13:26:50Z",
   "products": [
     {
       "product_id": "1005012571302422",
@@ -18,13 +18,13 @@
       "score": 0.8748,
       "price_history": [],
       "fetched_at": "2026-12-09T12:18:36Z",
-      "updated_at": "2026-12-09T20:06:45Z"
+      "updated_at": "2026-12-10T13:26:50Z"
     },
     {
       "product_id": "1005006979844970",
       "title": "ESP32 C3 Development Board for Arduino Seeed Studio XIAO ESP32C3 Dev Board Antenna WiFi Bluetooth 5.0 Ble Module RISC-V",
       "slug": "esp32-c3-development-board-for-arduino-seeed-studio-xiao-esp",
-      "price": "0.53",
+      "price": "0.52",
       "original_price": "1.09",
       "discount_pct": 52,
       "affiliate_url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mqEtceHdf4N5HhnGW01hjZ95cBMtAUXNjpxqmEtIZdQL77ctEXwTUdOOy8n59it3zsFnhjBK6LdKiidM3qfMlHjJu1Qy504r65tNdX4fn6WR70JskidOi2BaQoM0xLA3EfwzlEUnAHmu7INS71Q5pz1c09PsSnAxdwXYHAReUU1jtUZom5xlERYGTemZBa0A2eXt3v0rMyCD0ggHlOZoR0rA61vuYGgr89DDFWej6PZbhFhTs5cgbpIFoToScpEhBc692fpXvpQN5OupKxAt2pVQRqKh2TU6SSHP1ui1oQEeF2orTJ1BG0zOSanKyGTpESL2aH7Kg6mNAEmFcCvuEXUa9RmO1PU7A099jxr71VbfCNqiKltXBIAG6jHEO31fmY3iAEIxrFZusxEJGZAoEDlA3HOSHowMGYWFXVjJ9j5XbsLa0Ce4KWDs1K2YoIu7q6Dmm9uCLdFkYvqycLBN1jngtGKj3YlbyGVL50eVKM9VoFWUTfYmKiNc4sDsu8z5yk7GM2rBHdCldlVtzCP5X8wLH6rK17V3yhPoE3COOakt3VKS1bvaphN7Up6789UeIoQFm5QU2ftvoLQjWyxmupJ2X9gLvYrtygh7NgkzhOIoUiGA6QaDYL67ipxBW88ZsKD1FIhwYgUhIZ77zcSPLfVxUGCp9z2BRcs8sxjbg3KbyeDDBgm3CtC1evX6rtdHzkUxy8vNC7KvE",
@@ -36,7 +36,7 @@
       "score": 0.3013,
       "price_history": [],
       "fetched_at": "2026-12-09T12:18:36Z",
-      "updated_at": "2026-12-09T20:06:45Z"
+      "updated_at": "2026-12-10T13:26:50Z"
     },
     {
       "product_id": "1005002334218166",
@@ -54,14 +54,14 @@
       "score": 0.2836,
       "price_history": [],
       "fetched_at": "2026-12-09T12:18:37Z",
-      "updated_at": "2026-12-09T20:06:45Z"
+      "updated_at": "2026-12-10T13:26:50Z"
     },
     {
       "product_id": "1005012799658917",
       "title": "2K Solar Security Camera Wireless Outdoor WiFi Camera 2.4G/5G Home Security CCTV Fixed Solar Panel Two Way Talk Surveillance",
       "slug": "2k-solar-security-camera-wireless-outdoor-wifi-camera-24g5g-",
-      "price": "46.37",
-      "original_price": "100.80",
+      "price": "46.43",
+      "original_price": "100.94",
       "discount_pct": 54,
       "affiliate_url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4Ez5INNK8Kxpq2ikSMQ5Te0wNOCDA26zgJjoIwc9tdDc7WsZ8D6OZmDpwpL7iICaI575fqHbXFPruCeUekBVlgnZF097yPOjh8Zq4MFpCGaYdLDhpdszegh5Je13frtuZseZbMWz0n8NtiKiFzWcL32dtHUC5tAozeP9kMLFnitziTlXLQFqSiAaJVE255tAZ8M5a6wyIxj7IHEBb50HKXqFAMuYyqWj9qg5XH7jgD8OOpVT5WmzPIEZc75dyFM8o6gnlCEDkGeffua7QT1RDJyYJOEeXf1GlRGKHPu2FVto4xQ3WyU96YsLqAtwPDrfWLo4plD6pKvwIEZwR4df0zvN2z5f1b5ngVi4d8nnRP7yyZWgZSszhxaF3vr0LTEy3qbRWEERMaRJNSSx2saUHk2DdRR26Po6aWYCUorSt10pyV157aFihJswSx3vU487cTO3GnaIwKC6KJD780WBeuwu1ullICYSlUZHxjcXR1uYXI3f1BL7udkqYtx6htMNU5xBPbglfEUfg1gQSRwjN8Iih87r6RTjGgNfYqw3fN9tQ2L7UNQ0N7V1zTRAu8AahBhSyOokMEVjSOLQ8eLE2EKxi7FpepzsPixsQSieMpldlQWaQhgpVpvmovlBcJinTSzbPpoXxbs6RNv2lTIWQXapbFNHC76AAHj4DJgiEhjhGF2ZZRpaHiUUN0czXtiuZuuGqKlExzCbs9",
       "image_url": "https://res.cloudinary.com/drqhad1h1/image/upload/v1793516772/products/1005012799658917.webp",
@@ -72,14 +72,14 @@
       "score": 0.2625,
       "price_history": [],
       "fetched_at": "2026-12-09T12:18:37Z",
-      "updated_at": "2026-12-09T20:06:45Z"
+      "updated_at": "2026-12-10T13:26:50Z"
     },
     {
       "product_id": "1005011666514308",
       "title": "Original Lithium Ion Battery for IRobot Roomba Cleaner 900 800 700 600 Series 960 980 981 965 895 890 860 695 692 680 675 Part",
       "slug": "original-lithium-ion-battery-for-irobot-roomba-cleaner-900-8",
-      "price": "35.55",
-      "original_price": "72.55",
+      "price": "35.59",
+      "original_price": "72.64",
       "discount_pct": 51,
       "affiliate_url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mOEhIeGd3OJZqEoC48BebJnC1r4iErBT0PvNoTyYlU3GhyWfSnrROX8HIkRyZjArKigzXYcE47B5RV85ywAIvA7gM22KxY1HbMqGIaFyGIw83sYjwYrjR9rb2BHXBrLBckASPHhOzVDFdvoW1rOlsXZehNzJ11DETmptsoboUsPGE8PLOHrvFfCJL6d2FcPY8AH3ilPO6OjQrnUONmGSZ4DcopWCmylxXi4drxkOhbdVqoDsz2zVur9w4aAqNiqA8rnbJ2wPTfDQXWC8JmDGMI59KGfRJEr9wstFgdLvDXoIFlfgPnCgJ9i29g4G9UJQdTFtHfdkxK9ShNAESPbCaMKQkjdUAS0Qgnw3rv0FLvlt1qzLAWQhbiSoR3spWIXDxzLiMcL7UCthkYLQWHmxhVEtqPW6jwR9jsiM2vSLP03tjsKE1j6WMHGkJbKmHVzUA7t4Y9GIq0XoVofNqOnXoSnhTZpJQbISw9HF8bDXVGumQYUOCeoNeZvQ9aI7LNGlbw0dxm9BVuR3NPQ3T82zoZJkIpOlKdLbUt29bbxLVJWHuuQBT1JouEOLbYIYnvipIuqpTqSYR0h9Rn33pDToF5HImm3BxTeoH0zi70rfSk9JVAH6E1yxmMVbKEOsSN2OjCvdlplubev9G0hEWNQ3IZ7aLjTMpa4cfmHsXOkVs9vhko5dGRlbVTWmKuSioiVdwWLVEKsLD4Opq",
       "image_url": "https://res.cloudinary.com/drqhad1h1/image/upload/v1788932504/products/1005011666514308.webp",
@@ -90,7 +90,7 @@
       "score": 0.2544,
       "price_history": [],
       "fetched_at": "2026-12-09T12:18:38Z",
-      "updated_at": "2026-12-09T20:06:45Z"
+      "updated_at": "2026-12-10T13:26:50Z"
     },
     {
       "product_id": "1005012845791732",
@@ -108,14 +108,14 @@
       "score": 0.2514,
       "price_history": [],
       "fetched_at": "2026-12-09T12:18:38Z",
-      "updated_at": "2026-12-09T20:06:45Z"
+      "updated_at": "2026-12-10T13:26:50Z"
     },
     {
       "product_id": "1005010017915273",
       "title": "JNTAFEV 16A 3.6KW EV Portable Charger Type2/Type1/GBT Electric Vehicle Charger EU Plug Connector EVSE Wallbox WIFI APP Control",
       "slug": "jntafev-16a-36kw-ev-portable-charger-type2type1gbt-electric-",
-      "price": "92.57",
-      "original_price": "185.14",
+      "price": "92.69",
+      "original_price": "185.38",
       "discount_pct": 50,
       "affiliate_url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4kMvfg4PN9eVLyRFSTeXdkL8jOQbGHXwFaIRkI56ruVdeqQiakE8RM5fmauHJYiTjYHDcDFkqY4vla9LRsncXgf5VetUxmyGXScAVLWU5PkVbABQsOPzahfhv4mbwAofIM7GTR3CzQSAbtcdSUOetu1gVqBT3Oge17Ay0KQZqTpAVFxyOv6YZkBsrojjy3FHq4jSvGH5Cw9nV6OPJpveudrpTof2MmooMsIZoSaqmHagoDwP6WIWhqxjSIUAdUTmb3qoKkMuWuv5mgVCBIkH5idZUkvzynzEP9skPlzfrKMoiAqWD04o7A1DjA3bwCbWUzl087ibhzJD9rpo5gmI2FtV27vvraJ0T40atd2UnmBx7WjrbNnwejC4eesQ4ZHdhYi5xtqFpELQ0cz9mZR0pPXLsYkFZo1MgSY0XUd0zgZPjCyW8VnuJPO4NkfjeRxJOjMrWtKlSByb32evs8xdQH5k4ju1qL19bbbsXSGGQWsUfP6XxhjUXn3Rc3VxcjzRKdDgJi35fvvE87RBG4y5rtcZUntek3LRYfcMhYaBib9YxPsnQjGJ3OKdZKHL5cyIqQd7dnsWr05Lvw6yjLfhIOgGfILTFLoTvLzJjBq30KVDOgUpZ6op2wlf0GaCKQQavIlZz5NcM4Gv4sTZLb22ktb8kwYsSNGKKVIMy7HWkzt3Psi0Di1T2JKOUqUGh9nUUIxoF8PT5t7O44",
       "image_url": "https://res.cloudinary.com/drqhad1h1/image/upload/v1794034126/products/1005010017915273.webp",
@@ -126,14 +126,14 @@
       "score": 0.2513,
       "price_history": [],
       "fetched_at": "2026-12-09T12:18:39Z",
-      "updated_at": "2026-12-09T20:06:45Z"
+      "updated_at": "2026-12-10T13:26:50Z"
     },
     {
       "product_id": "1005013521036373",
       "title": "For IRobot Roomba I3 I4 I5 I6 I7 I8 J7 E5 Battery, 14.4V 3.5/4.0/5.0Ah Robot Vacuum Cleaner Lithium Sweeper Replacement Battery",
       "slug": "for-irobot-roomba-i3-i4-i5-i6-i7-i8-j7-e5-battery-144v-35405",
-      "price": "37.35",
-      "original_price": "74.71",
+      "price": "37.40",
+      "original_price": "74.81",
       "discount_pct": 50,
       "affiliate_url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4o4Tw0QDPK6ZCaze151inbWvGVMxVyCcQLnPGABwWmi050rkrQByZ26JzZ3g48NUoVlalHE3fNoWrYgYmbN8r1Dp9rGjzrAseqMSzkfZMr6zDhHvARtQBSmHmuyfLZ359IVg2xpLcQUYyM7ccXSqj9oKruVMzY2cEGWNiQrgp8oHTSGFTgnMXAzBxxDp7SlNZq3UvX3WybSuyxpYseqy7rQIVhG1yBbpMSw9pmL0KcZTFE7thyv8MvNDyrSlwn9ZSuIn61VWMoJNpOVzt2HGeLebGvaEYjp1Rg53aTCMjl6rK6E2Y88RFOYEpEJyzds5yKyxDNfuGhfBpOU6HPrpSYOc00SGzXRyb7Rilu5hbuI88SXn8dQSbs2RyeKULB1ZhL98epPBTBfbrJQTQXgB56MDoy4FbFQBSRwjzfhgyBz0G7aFTRryH2ol2wJJgPoeuCdikK3V08sQAezGk7e14hPBmpZ16sw8VumcJWDRtXdMgVzSzAZVBxOZRomRkNWKZB36mUSzF5hon9nIVqCHWQ2hansePLI7UrVOFnIjp8DG5HXogmUo2gtAFNqwvs87zChrpxCNf6WpBaSnog8nI24UaZgp91SrClTDB8mi51ooLiCbtYhrSsthvPZ9armgvoOr8aPbXJy6tcdrHuQ1o5I9zSadTobttDRwvieZ81I6WX8gMqis4aayAngOzwk7KUIf7VOnXflI4U",
       "image_url": "https://res.cloudinary.com/drqhad1h1/image/upload/v1796030679/products/1005013521036373.webp",
@@ -144,7 +144,7 @@
       "score": 0.2506,
       "price_history": [],
       "fetched_at": "2026-12-09T12:18:39Z",
-      "updated_at": "2026-12-09T20:06:45Z"
+      "updated_at": "2026-12-10T13:26:50Z"
     },
     {
       "product_id": "1005005132056199",
@@ -162,7 +162,7 @@
       "score": 0.235,
       "price_history": [],
       "fetched_at": "2026-12-09T12:18:40Z",
-      "updated_at": "2026-12-09T20:06:45Z"
+      "updated_at": "2026-12-10T13:26:50Z"
     },
     {
       "product_id": "1005003786235731",
@@ -180,14 +180,14 @@
       "score": 0.2338,
       "price_history": [],
       "fetched_at": "2026-12-09T12:18:40Z",
-      "updated_at": "2026-12-09T20:06:45Z"
+      "updated_at": "2026-12-10T13:26:50Z"
     },
     {
       "product_id": "1005011985048323",
       "title": "Hidden Camera Signal Detector/WiFi Scanner Hidden Device Detector/Anti-Spy Camera Finder/GPS Tracker/Multiple Modes for Hotel",
       "slug": "hidden-camera-signal-detectorwifi-scanner-hidden-device-dete",
-      "price": "15.81",
-      "original_price": "26.35",
+      "price": "15.83",
+      "original_price": "26.39",
       "discount_pct": 40,
       "affiliate_url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4EITAUfHypOAbW04PCzOQiQ0qAqOpAY0QZKFBtdNpVmNpgamcEy4xafTC3KEiDpFWCOuSfBYyjVvX1K7frEvg6XGkCE0y3cUk55YNNZT5PLfgbsAqToo1FfzneUa3AfqrFi6y7aNbQ0C2MMuDwQeMoMzUeMv93iMbrYi05v9SD14S4xXzRs3ia2grMr2r2J2y8vST4iUYEM4hUBgmmGeIYEEFF4rPSWbD3DCK289MBkPUw9e1scMN9IbyLt7rtpKZlhxNBYpgvvkKxQZV9eLfbet4MMLxJewGuhmw2MYr8B6S5tHgPSwx85UCcb0jtGFFshKShGCgxYKnnCA1JWy3rrA0jHHl2zPOm2k2eUxxFh5KrI1Qp1lWCWupAljswdP4P265vIHOocfnUIX6kP34U92rrOgOlLGwIWVmIwA7UvQBOhhSZcetlQrX5kid2maMiixMy0GlpwHTqUhMHzaAuGX07ikF9cehGfvoN5YsLM8hjYpVVNNOr9bD3xRnKsyMCVVNukRJbUORzh3NgsEJHclASCFv8MXO1IjDpl1C3zmdRkXskzQCLkNIUh56oQupbL4lB9G3z1Hbxj0o84wkKUnITEDuAnizbJ6tnjqd5IaMVyAbWGGZ9mXOSEtlaqnLDjXBMDeSQdoaNHbnzaxrxLGbBebGBPr2OT1Ufh5680OD7zL2jhAjqBvXO0vYGV5E08SLe6NMh57Dw",
       "image_url": "https://res.cloudinary.com/drqhad1h1/image/upload/v1794034130/products/1005011985048323.webp",
@@ -198,14 +198,14 @@
       "score": 0.2255,
       "price_history": [],
       "fetched_at": "2026-12-09T12:18:40Z",
-      "updated_at": "2026-12-09T20:06:45Z"
+      "updated_at": "2026-12-10T13:26:50Z"
     },
     {
       "product_id": "1005009761464668",
       "title": "Rechargeable 14.4V 5000mAh Battery for IRobot Roomba I7, I3-I8 J7 E5 Series Vacuum Cleaner Replacement",
       "slug": "rechargeable-144v-5000mah-battery-for-irobot-roomba-i7-i3-i8",
-      "price": "47.87",
-      "original_price": "105.10",
+      "price": "47.93",
+      "original_price": "105.24",
       "discount_pct": 54,
       "affiliate_url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4kXuvAtCoWTAdUvGEm9dlL9iFVAf7RlcmWWJUoP0aEf9Gbz4mf1nlX7syJKQntwPBUaRfe1EvwpdR976o0jsccyrYNC8cZfrjS3u07yM9lWbi7gvYu3QPrx71fkNgK4FXLNKx1q7rL0aaQXHriwctMkxTVUzqn6q3jMLUGKVPkcQKk6hq3m2ME8eNmstl0CxEOyJYD4lIomVJPO7X6kaPTvvCkPSQVy8x1sY9Hx1k0tOBI5RgPaJfxgWUTb43vFd4tBuza6rKgOShguyozWYMjjDIEE9mrF2AManE30QmllTO3YdxUo3w2EMb9MvMwmzkLnaxidGsnd13mmTv52Cc1NpK3R4NEGk8kZkyxpDrSjmFkKT6ZOSvP4jXpfUvMVlrnZ57gMhp9c1HCRp1ev8b4DvOzrd4SWYXUxFxjObqLwqOuPOLo4qINPnu3wcDQjE6qRMgAsuW8M4j3E20ubnoyf6E22QPGnRnfH5R6CAs6pbkUC3NcD2tZPjuTy4NIrS6t7Aspr5OUs7YwHHNSD1IwEnmvbuw3J7kDK76GEPm2NUrU1wBYu3WW4gjbtS805hQgqVCaldmSqsCSqWXg2VeLaCyOJOQ0HtLMuD819drY05dkNYNZ5TMOy4eXwXmOwcC7EebP3n3gkLBCC8YPfgR4smWDzLevAvuPKis0CWudesSVHX5lg0RTosZdQ4Nyq2pFkpLy7MFb3DOt",
       "image_url": "https://res.cloudinary.com/drqhad1h1/image/upload/v1795247831/products/1005009761464668.webp",
@@ -216,7 +216,7 @@
       "score": 0.2202,
       "price_history": [],
       "fetched_at": "2026-12-09T12:18:41Z",
-      "updated_at": "2026-12-09T20:06:45Z"
+      "updated_at": "2026-12-10T13:26:50Z"
     },
     {
       "product_id": "1005006112632512",
@@ -234,14 +234,14 @@
       "score": 0.2079,
       "price_history": [],
       "fetched_at": "2026-12-09T12:18:41Z",
-      "updated_at": "2026-12-09T20:06:45Z"
+      "updated_at": "2026-12-10T13:26:50Z"
     },
     {
       "product_id": "1005013378884704",
       "title": "Large Wireless Wifi Router Storage Box PVC Panel Shelf Wall Hanging Plug Board Bracket Cable Storage Organizer Home Decor",
       "slug": "large-wireless-wifi-router-storage-box-pvc-panel-shelf-wall-",
-      "price": "11.54",
-      "original_price": "37.19",
+      "price": "11.55",
+      "original_price": "37.23",
       "discount_pct": 68,
       "affiliate_url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4oDXvXfUxUAfBIBJSK8FEnaK8U17Gu9OlzMJkEbFvkgcGDo7ThOzsTdiLlK0nOOenYt5ooZfVPJ1PXzaH7O0R6wCfHuzyJZ9Q9TjtOvOnrWy0qR2wN1yIr36Zbt4O3lZqGNuuYakaFEXH70rjZqIuKsVNxGtABgTu6xRUpksW9sj3TH2nfifdLGSDAyblaBiVxIz27xviLoc78wPbZdSEn7dXOQJLaM2ZbSBGqaEQXGtRHcWBdT7nlSLjh6kXU3AH8PZVlb1f7shv6ndxDdR8newWT35SYlpMTARu74DMMjzMvDX4RI8VKSYZumvCLc00xQgmvb81ZRgUNUPyPYW4f30Ls3sIiKXOqJDtmdqixFJ8SrLf11N2v79Y7gTiX3fy1c1GTfdV6CiR2SXyGMGQ2QbIMHmMRrgercBw9ZjYEchY8esKhz4YBKbZDb7CfZ2bDNUbY4d6DvXKdEYw7e4i4H0qhSb72mzBvZGYz3MWE7vsq4ZmwMFRTgi4wOMOxis6GcWFtfzmHsEGeY1dB8smJjKxCWJZPzx7VHtlrRIiEFJYYyCHtcdE4xmFrg4dkdFecwKI3Ne27fmSSOzPIRTpp9hMJFwzYM8tMozPBlg8XJMohwiDZoQ7qQEkVjRwJvbH3MG3t7vIZLOztbYb3C8H3T61qiFB4gyxIyvt15l7MWQATdWdt7hOAXpCwLypFTTfmKVTcuGqHGaxd",
       "image_url": "https://res.cloudinary.com/drqhad1h1/image/upload/v1796348564/products/1005013378884704.webp",
@@ -252,14 +252,14 @@
       "score": 0.2042,
       "price_history": [],
       "fetched_at": "2026-12-09T12:18:42Z",
-      "updated_at": "2026-12-09T20:06:45Z"
+      "updated_at": "2026-12-10T13:26:50Z"
     },
     {
       "product_id": "1005012582262268",
       "title": "Smart Thermostat Plug EU Socket WiFi & Bluetooth Dual Mode App Timing Cooling Heating Mode for Air Cooer Fan Greenhouse Pet Room",
       "slug": "smart-thermostat-plug-eu-socket-wifi-bluetooth-dual-mode-app",
-      "price": "42.86",
-      "original_price": "133.94",
+      "price": "42.92",
+      "original_price": "134.12",
       "discount_pct": 68,
       "affiliate_url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4kPPcQ7JOJNG3C1mQlouRceLQZc9322eppGOZqbNpurEFjI5OnJPI9vRqkZBb41Fk1B8qvFCQGAnpJZNDOUxD1ja15PIr9ai5z82ghOyp8HvNiVTkUhf5jlC38LyAk21AvsaHoayQH5E6d37BqTc9vhTcm4x3VkuLXShMgEkDyGnqETk24tbW896gT6UqWQei0sasDbxXgSYMcPxq8wn2hfPCkhidriMdvgIGJno4lVuWc7pIkmnXSq87irFdV4QctD840dUqnC8iofwx8UxBS23Rz1cXx1tslzmVgcht28OhGDuY2n5hVjX7QUYi9tlselA1Kx1KdDoM1iQ5RMwSsQVIxxdHu1bA8jKETyEX0ORUg3qBsXV14xqxo2lYqrc33xPUzStfJQTUTSkX9drRatt5zyi51HMZZ2ggOY1ik8ibmoxYG4Zed0VlRmMgkuJ723sOpliztWvG3lydk1zTqz2uAtk1wOLy59DWFz2x7jSYKf3SsxPTT9SIgF7B1SS8H9Hs7enLVxkIIpYeozQ2S84JvHwLdfx7G0wJvtqmQUg7XAp0Y2YSzFByVfZsoK9CvBxtHqtPgWyX5227EbR5D4OyXyR3CZt7daZG8UodmJmjTXhcjbPmAHEcpOr6NaLImiYkeOvPBdBub5IRvzYhgUVv6n7M2Om2dzMeDentQHS4KaZAW0XElMB1GMME17d0ZvRl8gGEHchj7",
       "image_url": "https://res.cloudinary.com/drqhad1h1/image/upload/v1796635437/products/1005012582262268.webp",
@@ -270,7 +270,7 @@
       "score": 0.204,
       "price_history": [],
       "fetched_at": "2026-12-09T12:18:42Z",
-      "updated_at": "2026-12-09T20:06:45Z"
+      "updated_at": "2026-12-10T13:26:50Z"
     },
     {
       "product_id": "1005004352005250",
@@ -288,14 +288,14 @@
       "score": 0.2034,
       "price_history": [],
       "fetched_at": "2026-12-09T12:18:42Z",
-      "updated_at": "2026-12-09T20:06:45Z"
+      "updated_at": "2026-12-10T13:26:50Z"
     },
     {
       "product_id": "1005012518751560",
       "title": "HighCam for Mercedes Benz MB C E Class W213 S213 C238 W205 S205 C205 OEM 4K DVR Dash Cam Front Rear Camera WiFi Video Recorder",
       "slug": "highcam-for-mercedes-benz-mb-c-e-class-w213-s213-c238-w205-s",
-      "price": "115.97",
-      "original_price": "181.21",
+      "price": "116.13",
+      "original_price": "181.45",
       "discount_pct": 36,
       "affiliate_url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mncYb9SgvolizJ0jS9fhPWkjFcXnFyQvL2hyZ8mrNmxCaYO7zdeiLDOmCVks3EuR6375lGDtu3ZEEC5LyKll7koUKrWAlNobfju9pqnicWRBDQe53xmgunKdrnnmelCMledCR4XKyB58In2GFHAOaq2ugFnhkmtXPqOMkFSm8ijgS4jygES9wccTyOPeCq4t27RzAXr4cNeNbiAwNRvoer0wZ1BsxR1wcqEWDQ4l3WPJ50BbKUIAylnhZfSOlH6K4vHoZqXiVZNSfPkaN32ZcPt6TBnpqFZbETfnJcHqV3MA9waWk6kCgsPd55sygUldeYE1gfWoaYMmuoZhuTAqCtaf4TInjWC2FGx2t90UZYdW37xGYzdXIOk9C8eTTGGlWCtJP2LkRF2aouwid8vzAVpTTsxujL9eAjMmUoLa1qS6tkbvk1jsfxgVAanccAgOuUOrJKPE8pgVP9kO30iatSEdzPSjK5GBki2WbwBYHHch0scuuagXDOBjjk3FyTkClxm3vANsOxacQvZaHrNoinc9c2AUK6UAX4lpfortxnSm9jnjEA2GU1wo0toPdYwHDDGWZy1kqw9x4tl2FfJX9SycuLDX9K2nOXRhWUCymshOLkEjuSBsbgm2Rej3Pe3ifCJYxYvHVh9W4F6jVZFnAtaQ53Tt05ywUgHs0L2gOvqem1YQgcl5T4FjZEYb65NOGbX6g951oCX9z",
       "image_url": "https://res.cloudinary.com/drqhad1h1/image/upload/v1796729843/products/1005012518751560.webp",
@@ -306,7 +306,7 @@
       "score": 0.1952,
       "price_history": [],
       "fetched_at": "2026-12-09T12:18:43Z",
-      "updated_at": "2026-12-09T20:06:45Z"
+      "updated_at": "2026-12-10T13:26:50Z"
     },
     {
       "product_id": "1005004671523450",
@@ -324,14 +324,14 @@
       "score": 0.1904,
       "price_history": [],
       "fetched_at": "2026-12-09T12:18:43Z",
-      "updated_at": "2026-12-09T20:06:45Z"
+      "updated_at": "2026-12-10T13:26:50Z"
     },
     {
       "product_id": "1005012510580573",
       "title": "IP65 Tuya Zigbee WiFi Door Window Magnetic Sensor Wireless Connection Smart Home Protection Waterproof Door Detectors Automation",
       "slug": "ip65-tuya-zigbee-wifi-door-window-magnetic-sensor-wireless-c",
-      "price": "8.37",
-      "original_price": "8.91",
+      "price": "8.34",
+      "original_price": "8.92",
       "discount_pct": 6,
       "affiliate_url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4ocz4I0CeJVbTtEIhag47ZvlWDV8UScA627iXzeKROkDzkNNB0TDaBPzLVPg3xS9KQMXSqnkN1nVE8MWMwurcQS36MJjkYgVDmGUTK0P1J6MuF8Rzh5aIZTEUhMpurEoGPdHQt1hsNAgPBmYJcRtdybwEDtBbkdc11bGWzhWZXuHJcfJp5BDNfPiRRMyzGsElw8vbTOcMnp3NHfm0zDq3vJscR4EKck9UKF1rQ0fz1V48lZRt1pujRq14EiUK5NhnUcXIAXAFrdVfIQ1CxNsDcJWbRtJYR3MRX6q0R79TuCaOH2nxuRjZLkp4oITPLmvUNc8VxwyQOCoAE5qE16aMlm8uVG5CXwBJNqf6sC6RNw0LnYebnYAXwejwzvAjAbVxOL2FIivznpqovt2Q4VBusZcrJHjSZuy7WVM9njS4F2vFsWkmPnZ9bwU5LNSlv757fgFkLkVu1SErqGj9pwjyHaxeYfr0Tu9AUrk4ropwbOq0F5nCCA6UbNSSEmoMd3h88AiIslZpDqM3PRy3a4R6plxUEPq8jjgi5L6Uj1hyhQISUEymHHCl7yeIP18UPKcK2gQjHYPe3HazdFJQJqmdPB0iLYKzu5zA3n7vWPNcPpAfG58SSqcqclj2DmJfJAMp2EQtBxF8RDgLmebLvHHwyrmkRsgmbDGOJ866TBGfvQ5qrFN3difhvMTIZ03WcvkyfvytuwWLZ0PQo",
       "image_url": "https://res.cloudinary.com/drqhad1h1/image/upload/v1795422791/products/1005012510580573.webp",
@@ -342,14 +342,14 @@
       "score": 0.1893,
       "price_history": [],
       "fetched_at": "2026-12-09T12:18:44Z",
-      "updated_at": "2026-12-09T20:06:45Z"
+      "updated_at": "2026-12-10T13:26:50Z"
     },
     {
       "product_id": "1005009682073618",
       "title": "Tiny Water Leakage Smart Sensor ZigBee Smart Leakage Detector Alarm Supports Tuya/Home Assistant/eWeLink for Smart Home Security",
       "slug": "tiny-water-leakage-smart-sensor-zigbee-smart-leakage-detecto",
-      "price": "7.11",
-      "original_price": "7.59",
+      "price": "7.08",
+      "original_price": "7.60",
       "discount_pct": 6,
       "affiliate_url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mUvRQSNpEu1tKvJyXp1OZdnMsuN2ShNUCVX7P53qBJhHi0PtpyVEeYM8wX5COGWsWVgsNF5K9cftfTnOZPoXy0ZVJqhcnGREjbUGBtcXC4Qlt8b0UezO6ckQSnMBP048oerJWB1RTpOpN2QzX4d7UeFgGScKyqwJDOkQe6vmL5fZqbo1z4DNYhNWXxEx6mdj7o1bpxOJpl8nVBbKzgyViNDCQ7kcU6tQQY4X92JOHp3YymMoNcAVb0TRxtSgyxhC1OwW5C6VURjcmI0q37CeBlohrAfW7Kmb29ynPEKQamAPCAkKQfYsOsFf78kSmbjhgmHsK7OTzNFvlbg5UtrsqZoE84RLLFekw6gybZzJ0Wb33hsPVmgphoFyhp7rYtK40pGzPtCZgjHrMEgOsrDdnH5ZKJCzc9xzedUDxfN0uiVkho7HVQMctIuv2LCzu8a9Vq97uKLuQcb9oIfXr4xWBG3uRzqfrzvQIghcfWs0i56Q9q0FI14fcjClfQEKlSfw4ymCp49Fkj77TgKU3zbe0NoO7jqLdGVKuGcHf9j4MGF22tQ204DTN4ylKShBRCvN5Wog3jhujQRkx25Kb3UNTIhJ7mG2ibhZS7k4pV4K0Y7KfvoNQAWwQo359WTGJ1kGJpXtyB5Y2x5Q5WTEGzT5SbxST18ruwYT2y7h8EYm4lad6EOFxolRJEiToFl4AMctK55hdccYiYp9I",
       "image_url": "https://res.cloudinary.com/drqhad1h1/image/upload/v1796729845/products/1005009682073618.webp",
@@ -360,7 +360,7 @@
       "score": 0.1889,
       "price_history": [],
       "fetched_at": "2026-12-09T12:18:44Z",
-      "updated_at": "2026-12-09T20:06:45Z"
+      "updated_at": "2026-12-10T13:26:50Z"
     }
   ]
 }
