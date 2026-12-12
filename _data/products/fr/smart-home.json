@@ -1,6 +1,6 @@
 {
   "niche": "smart-home",
-  "updated_at": "2026-12-11T16:02:10Z",
+  "updated_at": "2026-12-12T15:19:30Z",
   "products": [
     {
       "product_id": "1005012571302422",
@@ -17,12 +17,12 @@
       "sales_volume": 5976,
       "score": 0.8748,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:00Z",
-      "updated_at": "2026-12-11T16:02:00Z"
+      "fetched_at": "2026-12-12T15:19:20Z",
+      "updated_at": "2026-12-12T15:19:20Z"
     },
     {
       "product_id": "1005006979844970",
-      "title": "ESP32 C3 Conseil de développement pour Arduino Seed Studio XIAO ESP32C3 Conseil de Dev Antenne WiFi Bluetooth 5.0 Module Ble RISC-V",
+      "title": "ESP32 C3 Conseil de développement pour Arduino Seeed Studio XIAO ESP32C3 Conseil de Dev Antenne WiFi Bluetooth 5.0 Ble Module RISC-V",
       "slug": "esp32-c3-development-board-for-arduino-seeed-studio-xiao-esp",
       "price": 0.49,
       "original_price": 1.0,
@@ -35,12 +35,12 @@
       "sales_volume": 393,
       "score": 0.2988,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:01Z",
-      "updated_at": "2026-12-11T16:02:01Z"
+      "fetched_at": "2026-12-12T15:19:21Z",
+      "updated_at": "2026-12-12T15:19:21Z"
     },
     {
       "product_id": "1005002334218166",
-      "title": "Module d'assemblage du cadre de brosse principal Pièces pour irobot Roomba 800 900 Série 870 880 980 Module de tête de nettoyage",
+      "title": "Module d'assemblage du cadre de brosse principal Pièces pour irobot Roomba 800 900 Series 870 880 980 Module de tête de nettoyage",
       "slug": "main-brush-frame-assembly-module-components-parts-for-irobot",
       "price": 21.56,
       "original_price": 46.88,
@@ -53,12 +53,12 @@
       "sales_volume": 217,
       "score": 0.2834,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:01Z",
-      "updated_at": "2026-12-11T16:02:01Z"
+      "fetched_at": "2026-12-12T15:19:21Z",
+      "updated_at": "2026-12-12T15:19:21Z"
     },
     {
       "product_id": "1005012799658917",
-      "title": "Caméra de sécurité solaire 2K sans fil WiFi caméra 2.4G/5G Maison Sécurité CCTV Panneau solaire fixe à deux voies Talk Surveillance",
+      "title": "Caméra de sécurité solaire 2K sans fil Wi-Fi Caméra 2.4G/5G Home Sécurité CCTV Panneau solaire fixe à deux voies Talk Surveillance",
       "slug": "2k-solar-security-camera-wireless-outdoor-wifi-camera-24g5g-",
       "price": 42.66,
       "original_price": 92.74,
@@ -71,8 +71,8 @@
       "sales_volume": 4,
       "score": 0.2625,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:02Z",
-      "updated_at": "2026-12-11T16:02:02Z"
+      "fetched_at": "2026-12-12T15:19:22Z",
+      "updated_at": "2026-12-12T15:19:22Z"
     },
     {
       "product_id": "1005011666514308",
@@ -89,12 +89,12 @@
       "sales_volume": 13,
       "score": 0.2546,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:02Z",
-      "updated_at": "2026-12-11T16:02:02Z"
+      "fetched_at": "2026-12-12T15:19:22Z",
+      "updated_at": "2026-12-12T15:19:22Z"
     },
     {
       "product_id": "1005007144378478",
-      "title": "ZOSI C298 Max 4K 8MP Dual-Lens(2x4MP) Wi-Fi filaire PTZ Caméra de sécurité extérieur avec grand angle 8X Hybrid Zoom 360 Surveillant Cam",
+      "title": "ZOSI C298 Max 4K 8MP Dual-Lens(2x4MP) Wi-Fi filaire PTZ Caméra de sécurité extérieur avec grand angle 8X Hybrid Zoom 360 Surveillane Cam",
       "slug": "zosi-c298-max-4k-8mp-dual-lens2x4mp-wired-wifi-ptz-security-",
       "price": 32.05,
       "original_price": 73.58,
@@ -107,12 +107,12 @@
       "sales_volume": 33,
       "score": 0.2545,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:03Z",
-      "updated_at": "2026-12-11T16:02:03Z"
+      "fetched_at": "2026-12-12T15:19:23Z",
+      "updated_at": "2026-12-12T15:19:23Z"
     },
     {
       "product_id": "1005012845791732",
-      "title": "Carte mère PCB Pour iRobot Roomba 500 600 série Aspirateur Remplacement Circuit Board PCB Mainboard avec fonction de synchronisation",
+      "title": "Carte mère PCB pour iRobot Roomba 500 600 série Aspirateur Remplacement carte centrale PCB avec fonction de synchronisation",
       "slug": "pcb-motherboard-for-irobot-roomba-500-600-series-vacuum-clea",
       "price": 13.95,
       "original_price": 30.32,
@@ -125,8 +125,8 @@
       "sales_volume": 46,
       "score": 0.2515,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:03Z",
-      "updated_at": "2026-12-11T16:02:03Z"
+      "fetched_at": "2026-12-12T15:19:23Z",
+      "updated_at": "2026-12-12T15:19:23Z"
     },
     {
       "product_id": "1005010017915273",
@@ -143,8 +143,8 @@
       "sales_volume": 11,
       "score": 0.2513,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:04Z",
-      "updated_at": "2026-12-11T16:02:04Z"
+      "fetched_at": "2026-12-12T15:19:23Z",
+      "updated_at": "2026-12-12T15:19:23Z"
     },
     {
       "product_id": "1005013521036373",
@@ -161,8 +161,8 @@
       "sales_volume": 5,
       "score": 0.2506,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:04Z",
-      "updated_at": "2026-12-11T16:02:04Z"
+      "fetched_at": "2026-12-12T15:19:24Z",
+      "updated_at": "2026-12-12T15:19:24Z"
     },
     {
       "product_id": "1005005132056199",
@@ -179,8 +179,8 @@
       "sales_volume": 0,
       "score": 0.235,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:05Z",
-      "updated_at": "2026-12-11T16:02:05Z"
+      "fetched_at": "2026-12-12T15:19:25Z",
+      "updated_at": "2026-12-12T15:19:25Z"
     },
     {
       "product_id": "1005003786235731",
@@ -197,12 +197,12 @@
       "sales_volume": 332,
       "score": 0.233,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:05Z",
-      "updated_at": "2026-12-11T16:02:05Z"
+      "fetched_at": "2026-12-12T15:19:25Z",
+      "updated_at": "2026-12-12T15:19:25Z"
     },
     {
       "product_id": "1005011985048323",
-      "title": "Détecteur de signal de caméra cachée/Scanner WiFi Détecteur de périphérique caché/Détecteur de caméra anti-espion/Stracker GPS/Modes multiples pour l'hôtel",
+      "title": "Détecteur de signaux de caméras cachés/Scanner WiFi Détecteur de périphériques cachés/Détecteur de caméras anti-espion/Stracker GPS/Modes multiples pour l'hôtel",
       "slug": "hidden-camera-signal-detectorwifi-scanner-hidden-device-dete",
       "price": 14.55,
       "original_price": 24.24,
@@ -215,8 +215,8 @@
       "sales_volume": 57,
       "score": 0.2253,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:06Z",
-      "updated_at": "2026-12-11T16:02:06Z"
+      "fetched_at": "2026-12-12T15:19:26Z",
+      "updated_at": "2026-12-12T15:19:26Z"
     },
     {
       "product_id": "1005009761464668",
@@ -233,8 +233,8 @@
       "sales_volume": 28,
       "score": 0.2204,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:06Z",
-      "updated_at": "2026-12-11T16:02:06Z"
+      "fetched_at": "2026-12-12T15:19:26Z",
+      "updated_at": "2026-12-12T15:19:26Z"
     },
     {
       "product_id": "1005006112632512",
@@ -251,12 +251,12 @@
       "sales_volume": 208,
       "score": 0.2088,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:07Z",
-      "updated_at": "2026-12-11T16:02:07Z"
+      "fetched_at": "2026-12-12T15:19:27Z",
+      "updated_at": "2026-12-12T15:19:27Z"
     },
     {
       "product_id": "1005012524033928",
-      "title": "pour Mercedes Benz MB Vito Valente Metris Marco Polo W447 2014-2026 OEM 4K DVR Dash Cam Caméra arrière avant WiFi Enregistreur vidéo",
+      "title": "pour Mercedes Benz MB Vito Valente Metris Marco Polo W447 2014-2026 OEM 4K DVR Dash Cam Caméra arrière avant WiFi Video Recorder",
       "slug": "for-mercedes-benz-mb-vito-valente-metris-marco-polo-w447-201",
       "price": 115.09,
       "original_price": 179.83,
@@ -269,12 +269,12 @@
       "sales_volume": 3,
       "score": 0.2084,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:08Z",
-      "updated_at": "2026-12-11T16:02:08Z"
+      "fetched_at": "2026-12-12T15:19:27Z",
+      "updated_at": "2026-12-12T15:19:27Z"
     },
     {
       "product_id": "1005013378884704",
-      "title": "Large Wi-Fi Routeur Boîte de stockage Panneau PVC Table de suspension murale Bracket Cable Storage Organisateur Home Decor",
+      "title": "Large Wi-Fi Routeur Boîte de rangement panneau PVC plateau mural suspension panneau de stockage de câble Organisateur Home Decor",
       "slug": "large-wireless-wifi-router-storage-box-pvc-panel-shelf-wall-",
       "price": 10.62,
       "original_price": 34.21,
@@ -287,12 +287,12 @@
       "sales_volume": 2,
       "score": 0.2042,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:08Z",
-      "updated_at": "2026-12-11T16:02:08Z"
+      "fetched_at": "2026-12-12T15:19:28Z",
+      "updated_at": "2026-12-12T15:19:28Z"
     },
     {
       "product_id": "1005012582262268",
-      "title": "Smart Thermostat Plug EU Socket WiFi & Bluetooth Dual Mode App Timing Cooling Mode de chauffage pour Air Cooer Fan Greenhouse Pet Room",
+      "title": "Smart Thermostat Plug EU Socket WiFi & Bluetooth Dual Mode App Timing Mode de chauffage de refroidissement pour Air Cooer Fan Greenhouse Pet Room",
       "slug": "smart-thermostat-plug-eu-socket-wifi-bluetooth-dual-mode-app",
       "price": 39.43,
       "original_price": 123.22,
@@ -305,12 +305,12 @@
       "sales_volume": 0,
       "score": 0.204,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:09Z",
-      "updated_at": "2026-12-11T16:02:09Z"
+      "fetched_at": "2026-12-12T15:19:28Z",
+      "updated_at": "2026-12-12T15:19:28Z"
     },
     {
       "product_id": "1005004352005250",
-      "title": "Module d'aspirateur pour moteur d'assemblage d'aspirateur robot pour pièces de rechange pour ventilateur de refroidissement IRobot Roomba i7/i3+/i4+/i3/i4/E5/E6/i6/i7/i8",
+      "title": "Module d'aspirateur à vide robot pour IRobot Roomba i7/i3+/i4+/i3/i4/E5/E6/i6/i7/i8 pièces de rechange pour ventilateur de refroidissement",
       "slug": "robot-vacuum-cleaner-fan-assembly-motor-vacuum-module-for-ir",
       "price": 27.75,
       "original_price": 38.54,
@@ -323,12 +323,12 @@
       "sales_volume": 245,
       "score": 0.2027,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:09Z",
-      "updated_at": "2026-12-11T16:02:09Z"
+      "fetched_at": "2026-12-12T15:19:29Z",
+      "updated_at": "2026-12-12T15:19:29Z"
     },
     {
       "product_id": "1005012518751560",
-      "title": "HighCam pour Mercedes Benz MB C E Classe W213 S213 C238 W205 S205 C205 OEM 4K DVR Dash Cam Caméra arrière avant Enregistreur vidéo WiFi",
+      "title": "HighCam pour Mercedes Benz MB C E Classe W213 S213 C238 W205 S205 C205 OEM 4K DVR Dash Cam Caméra arrière avant WiFi Enregistreur vidéo",
       "slug": "highcam-for-mercedes-benz-mb-c-e-class-w213-s213-c238-w205-s",
       "price": 106.69,
       "original_price": 166.71,
@@ -341,12 +341,12 @@
       "sales_volume": 4,
       "score": 0.1952,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:10Z",
-      "updated_at": "2026-12-11T16:02:10Z"
+      "fetched_at": "2026-12-12T15:19:29Z",
+      "updated_at": "2026-12-12T15:19:29Z"
     },
     {
       "product_id": "1005004671523450",
-      "title": "2PCS surclassement de l'équipement moteur pour irobot 5 6 Série 7 Nettoyeur à vide côté brosse pièces robot",
+      "title": "2PCS Upgraded Motor Gear pour irobot 5 6 Série 7 Nettoyeur à vide side Brush Gear Robot Parts",
       "slug": "2pcs-upgraded-motor-gear-for-irobot-5-6-7-series-vacuum-clea",
       "price": 6.68,
       "original_price": 9.4,
@@ -359,8 +359,8 @@
       "sales_volume": 28,
       "score": 0.1904,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:10Z",
-      "updated_at": "2026-12-11T16:02:10Z"
+      "fetched_at": "2026-12-12T15:19:30Z",
+      "updated_at": "2026-12-12T15:19:30Z"
     }
   ]
 }

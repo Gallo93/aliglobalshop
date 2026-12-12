@@ -1,6 +1,6 @@
 {
   "niche": "gadgets",
-  "updated_at": "2026-12-11T16:02:52Z",
+  "updated_at": "2026-12-12T15:19:55Z",
   "products": [
     {
       "product_id": "1005011795391651",
@@ -17,8 +17,8 @@
       "sales_volume": 24,
       "score": 0.3011,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:43Z",
-      "updated_at": "2026-12-11T16:02:43Z"
+      "fetched_at": "2026-12-12T15:19:45Z",
+      "updated_at": "2026-12-12T15:19:45Z"
     },
     {
       "product_id": "1005007914306180",
@@ -35,8 +35,8 @@
       "sales_volume": 19,
       "score": 0.2853,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:44Z",
-      "updated_at": "2026-12-11T16:02:44Z"
+      "fetched_at": "2026-12-12T15:19:46Z",
+      "updated_at": "2026-12-12T15:19:46Z"
     },
     {
       "product_id": "1005002653094153",
@@ -53,8 +53,8 @@
       "sales_volume": 9,
       "score": 0.2744,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:44Z",
-      "updated_at": "2026-12-11T16:02:44Z"
+      "fetched_at": "2026-12-12T15:19:46Z",
+      "updated_at": "2026-12-12T15:19:46Z"
     },
     {
       "product_id": "1005013344125205",
@@ -71,8 +71,8 @@
       "sales_volume": 8,
       "score": 0.26,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:45Z",
-      "updated_at": "2026-12-11T16:02:45Z"
+      "fetched_at": "2026-12-12T15:19:47Z",
+      "updated_at": "2026-12-12T15:19:47Z"
     },
     {
       "product_id": "1005010253348075",
@@ -89,8 +89,8 @@
       "sales_volume": 14,
       "score": 0.2577,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:45Z",
-      "updated_at": "2026-12-11T16:02:45Z"
+      "fetched_at": "2026-12-12T15:19:47Z",
+      "updated_at": "2026-12-12T15:19:47Z"
     },
     {
       "product_id": "1005013322429837",
@@ -107,8 +107,8 @@
       "sales_volume": 7,
       "score": 0.2568,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:45Z",
-      "updated_at": "2026-12-11T16:02:45Z"
+      "fetched_at": "2026-12-12T15:19:48Z",
+      "updated_at": "2026-12-12T15:19:48Z"
     },
     {
       "product_id": "1005013344460872",
@@ -125,12 +125,12 @@
       "sales_volume": 4,
       "score": 0.2565,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:46Z",
-      "updated_at": "2026-12-11T16:02:46Z"
+      "fetched_at": "2026-12-12T15:19:48Z",
+      "updated_at": "2026-12-12T15:19:48Z"
     },
     {
       "product_id": "1005009013097462",
-      "title": "144LED 10000LM Wiederaufladbares Sonnenflutlicht Tragbare LED-Reflektor-Spotlight-Projektor Hochwasserbaulampe im Freien",
+      "title": "144LED 10000LM Wiederaufladbares Solar-Flutlicht Tragbare LED-Reflektor-Spotlight-Projektor-Flutlicht-Baulampe im Freien",
       "slug": "144led-10000lm-rechargeable-solar-flood-light-outdoor-portab",
       "price": 20.42,
       "original_price": 44.41,
@@ -143,12 +143,12 @@
       "sales_volume": 10,
       "score": 0.2532,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:46Z",
-      "updated_at": "2026-12-11T16:02:46Z"
+      "fetched_at": "2026-12-12T15:19:48Z",
+      "updated_at": "2026-12-12T15:19:48Z"
     },
     {
       "product_id": "1005012642719470",
-      "title": "10000mAh 20000mAh Power Bank für iPhone Android-Handy Quick Charge Powerbank Portable Externe Batterie Carregador Portátil",
+      "title": "10000mAh 20000mAh Power Bank für iPhone Android-Handy Quick Charge Powerbank Portable External Batter Carregador Portátil",
       "slug": "10000mah-20000mah-power-bank-for-iphone-android-phone-quick-",
       "price": 18.18,
       "original_price": 36.35,
@@ -161,12 +161,12 @@
       "sales_volume": 6,
       "score": 0.2507,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:47Z",
-      "updated_at": "2026-12-11T16:02:47Z"
+      "fetched_at": "2026-12-12T15:19:49Z",
+      "updated_at": "2026-12-12T15:19:49Z"
     },
     {
       "product_id": "1005013367382846",
-      "title": "Neue 20000mAh Große Kapazität Mini Power Bank 3C Zertifizierte Selbstversorger Kabel Kleine tragbare mobile Stromversorgung Backup-Batterie",
+      "title": "Neue 20000mAh Large Capacity Mini Power Bank 3C zertifizierte eigenständige Kabel-Small Portable Mobile Power Supply Backup-Batterie",
       "slug": "new-20000mah-large-capacity-mini-power-bank-3c-certified-sel",
       "price": 16.41,
       "original_price": 32.83,
@@ -179,12 +179,12 @@
       "sales_volume": 2,
       "score": 0.2502,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:47Z",
-      "updated_at": "2026-12-11T16:02:47Z"
+      "fetched_at": "2026-12-12T15:19:49Z",
+      "updated_at": "2026-12-12T15:19:49Z"
     },
     {
       "product_id": "1005013358075835",
-      "title": "20000mAh Power Bank Compact Portable Selbstständiges Kabel Große Kapazität Backup Batterie Mobile Stromversorgung für Telefon",
+      "title": "20000mAh Power Bank Compact Portable Selbstversorger Kabel Große Kapazität Backup Batterie Mobile Stromversorgung für Telefon",
       "slug": "20000mah-power-bank-compact-portable-self-contained-cable-la",
       "price": 16.2,
       "original_price": 32.39,
@@ -197,12 +197,12 @@
       "sales_volume": 1,
       "score": 0.2501,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:48Z",
-      "updated_at": "2026-12-11T16:02:48Z"
+      "fetched_at": "2026-12-12T15:19:50Z",
+      "updated_at": "2026-12-12T15:19:50Z"
     },
     {
       "product_id": "1005012905283016",
-      "title": "Neue 3C zertifizierte 22,5 W Schnelllade 20000 mAh Großkapazität Container Power Bank mit LED-Lampe Mobile Stromversorgung für Iphone",
+      "title": "Neue 3C-zertifizierte 22,5 W Schnelllade 20000 mAh Großkapazität Container Power Bank mit LED-Lampe Mobile Stromversorgung für Iphone",
       "slug": "new-3c-certified-225w-fast-charging-20000mah-largecapacity-c",
       "price": 30.27,
       "original_price": 60.54,
@@ -215,8 +215,8 @@
       "sales_volume": 1,
       "score": 0.2501,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:48Z",
-      "updated_at": "2026-12-11T16:02:48Z"
+      "fetched_at": "2026-12-12T15:19:50Z",
+      "updated_at": "2026-12-12T15:19:50Z"
     },
     {
       "product_id": "1005012124170204",
@@ -233,12 +233,12 @@
       "sales_volume": 56,
       "score": 0.2467,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:49Z",
-      "updated_at": "2026-12-11T16:02:49Z"
+      "fetched_at": "2026-12-12T15:19:51Z",
+      "updated_at": "2026-12-12T15:19:51Z"
     },
     {
       "product_id": "1005013163634531",
-      "title": "Portables 8K Spring Coiled Kabel links rechts Angled Mini Micro HDMI-kompatible Stretch Braided Cord für DSLR Kamerafeldmonitor",
+      "title": "Tragbares 8K Spring Coiled Kabel links rechts Angled Mini Micro HDMI-kompatible Stretch Braided Cord für DSLR Kamerafeldmonitor",
       "slug": "portable-8k-spring-coiled-cable-left-right-angled-mini-micro",
       "price": 4.92,
       "original_price": 9.84,
@@ -251,8 +251,8 @@
       "sales_volume": 28,
       "score": 0.2467,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:49Z",
-      "updated_at": "2026-12-11T16:02:49Z"
+      "fetched_at": "2026-12-12T15:19:52Z",
+      "updated_at": "2026-12-12T15:19:52Z"
     },
     {
       "product_id": "1005010000531819",
@@ -269,8 +269,8 @@
       "sales_volume": 16,
       "score": 0.2436,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:50Z",
-      "updated_at": "2026-12-11T16:02:50Z"
+      "fetched_at": "2026-12-12T15:19:53Z",
+      "updated_at": "2026-12-12T15:19:53Z"
     },
     {
       "product_id": "1005001634072492",
@@ -287,8 +287,8 @@
       "sales_volume": 43,
       "score": 0.2412,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:50Z",
-      "updated_at": "2026-12-11T16:02:50Z"
+      "fetched_at": "2026-12-12T15:19:53Z",
+      "updated_at": "2026-12-12T15:19:53Z"
     },
     {
       "product_id": "1005007646050752",
@@ -305,8 +305,8 @@
       "sales_volume": 49,
       "score": 0.232,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:51Z",
-      "updated_at": "2026-12-11T16:02:51Z"
+      "fetched_at": "2026-12-12T15:19:53Z",
+      "updated_at": "2026-12-12T15:19:53Z"
     },
     {
       "product_id": "1005009133277403",
@@ -323,8 +323,8 @@
       "sales_volume": 2,
       "score": 0.2292,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:51Z",
-      "updated_at": "2026-12-11T16:02:51Z"
+      "fetched_at": "2026-12-12T15:19:54Z",
+      "updated_at": "2026-12-12T15:19:54Z"
     },
     {
       "product_id": "1005013273281150",
@@ -341,8 +341,8 @@
       "sales_volume": 65,
       "score": 0.2267,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:52Z",
-      "updated_at": "2026-12-11T16:02:52Z"
+      "fetched_at": "2026-12-12T15:19:54Z",
+      "updated_at": "2026-12-12T15:19:54Z"
     },
     {
       "product_id": "1005004204383810",
@@ -359,8 +359,8 @@
       "sales_volume": 22,
       "score": 0.211,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:52Z",
-      "updated_at": "2026-12-11T16:02:52Z"
+      "fetched_at": "2026-12-12T15:19:55Z",
+      "updated_at": "2026-12-12T15:19:55Z"
     }
   ]
 }

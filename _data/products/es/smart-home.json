@@ -1,10 +1,10 @@
 {
   "niche": "smart-home",
-  "updated_at": "2026-12-11T16:02:10Z",
+  "updated_at": "2026-12-12T15:19:30Z",
   "products": [
     {
       "product_id": "1005012571302422",
-      "title": "SONOFF Zigbee Temperatura y Humidity Sensor Smart Home Airguard TH Lite SNZB-02B Ewelink APP Control Work With Alexa Google",
+      "title": "SONOFF Zigbee Temperatura y Humidity Sensor Smart Home Airguard TH Lite SNZB-02B Ewelink APP Control Work with Alexa Google",
       "slug": "sonoff-zigbee-temperature-and-humidity-sensor-smart-home-air",
       "price": 6.22,
       "original_price": 15.18,
@@ -17,12 +17,12 @@
       "sales_volume": 5976,
       "score": 0.8748,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:00Z",
-      "updated_at": "2026-12-11T16:02:00Z"
+      "fetched_at": "2026-12-12T15:19:20Z",
+      "updated_at": "2026-12-12T15:19:20Z"
     },
     {
       "product_id": "1005006979844970",
-      "title": "ESP32 C3 Consejo de Desarrollo para Arduino Seeed Studio XIAO ESP32C3 Dev Board Antenna Bluetooth 5.0 Ble Module RISC-V",
+      "title": "ESP32 C3 Consejo de Desarrollo para Arduino Vered Studio XIAO ESP32C3 Dev Board Antenna Bluetooth 5.0 Ble Module RISC-V",
       "slug": "esp32-c3-development-board-for-arduino-seeed-studio-xiao-esp",
       "price": 0.49,
       "original_price": 1.0,
@@ -35,8 +35,8 @@
       "sales_volume": 393,
       "score": 0.2988,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:01Z",
-      "updated_at": "2026-12-11T16:02:01Z"
+      "fetched_at": "2026-12-12T15:19:21Z",
+      "updated_at": "2026-12-12T15:19:21Z"
     },
     {
       "product_id": "1005002334218166",
@@ -53,12 +53,12 @@
       "sales_volume": 217,
       "score": 0.2834,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:01Z",
-      "updated_at": "2026-12-11T16:02:01Z"
+      "fetched_at": "2026-12-12T15:19:21Z",
+      "updated_at": "2026-12-12T15:19:21Z"
     },
     {
       "product_id": "1005012799658917",
-      "title": "Cámara de seguridad solar 2K Wi-Fi al aire libre Cámara 2.4G/5G Inicio Seguridad CCTV Panel solar fijo de dos formas",
+      "title": "Cámara de seguridad solar 2K inalámbrica WiFi al aire libre Cámara 2.4G/5G Inicio Seguridad CCTV Panel solar fijo de dos formas",
       "slug": "2k-solar-security-camera-wireless-outdoor-wifi-camera-24g5g-",
       "price": 42.66,
       "original_price": 92.74,
@@ -71,8 +71,8 @@
       "sales_volume": 4,
       "score": 0.2625,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:02Z",
-      "updated_at": "2026-12-11T16:02:02Z"
+      "fetched_at": "2026-12-12T15:19:22Z",
+      "updated_at": "2026-12-12T15:19:22Z"
     },
     {
       "product_id": "1005011666514308",
@@ -89,8 +89,8 @@
       "sales_volume": 13,
       "score": 0.2546,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:02Z",
-      "updated_at": "2026-12-11T16:02:02Z"
+      "fetched_at": "2026-12-12T15:19:22Z",
+      "updated_at": "2026-12-12T15:19:22Z"
     },
     {
       "product_id": "1005007144378478",
@@ -107,12 +107,12 @@
       "sales_volume": 33,
       "score": 0.2545,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:03Z",
-      "updated_at": "2026-12-11T16:02:03Z"
+      "fetched_at": "2026-12-12T15:19:23Z",
+      "updated_at": "2026-12-12T15:19:23Z"
     },
     {
       "product_id": "1005012845791732",
-      "title": "PCB placa madre para iRobot Roomba 500 600 serie de repuesto de limpieza de vacío PCB Circuito placa de dirección con función de instalación",
+      "title": "PCB placa base para iRobot Roomba 500 600 serie de repuesto de limpieza de vacío PCB placa de circuito con función de montaje",
       "slug": "pcb-motherboard-for-irobot-roomba-500-600-series-vacuum-clea",
       "price": 13.95,
       "original_price": 30.32,
@@ -125,8 +125,8 @@
       "sales_volume": 46,
       "score": 0.2515,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:03Z",
-      "updated_at": "2026-12-11T16:02:03Z"
+      "fetched_at": "2026-12-12T15:19:23Z",
+      "updated_at": "2026-12-12T15:19:23Z"
     },
     {
       "product_id": "1005010017915273",
@@ -143,8 +143,8 @@
       "sales_volume": 11,
       "score": 0.2513,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:04Z",
-      "updated_at": "2026-12-11T16:02:04Z"
+      "fetched_at": "2026-12-12T15:19:23Z",
+      "updated_at": "2026-12-12T15:19:23Z"
     },
     {
       "product_id": "1005013521036373",
@@ -161,8 +161,8 @@
       "sales_volume": 5,
       "score": 0.2506,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:04Z",
-      "updated_at": "2026-12-11T16:02:04Z"
+      "fetched_at": "2026-12-12T15:19:24Z",
+      "updated_at": "2026-12-12T15:19:24Z"
     },
     {
       "product_id": "1005005132056199",
@@ -179,12 +179,12 @@
       "sales_volume": 0,
       "score": 0.235,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:05Z",
-      "updated_at": "2026-12-11T16:02:05Z"
+      "fetched_at": "2026-12-12T15:19:25Z",
+      "updated_at": "2026-12-12T15:19:25Z"
     },
     {
       "product_id": "1005003786235731",
-      "title": "AZDOME M300S 4K Dash Cam Front and Rear, incorporado ADAS WiFi GPS Dash Camera for Cars, tarjeta de 64 GB, control de voz, Night Visio",
+      "title": "AZDOME M300S 4K Dash Cam Front and Rear, incorporado ADAS WiFi GPS Dash Camera for Cars, Tarjeta de 64 GB, Control de voz, Night Visio",
       "slug": "azdome-m300s-4k-dash-cam-front-and-rear-built-in-adas-wifi-g",
       "price": 63.29,
       "original_price": 99.88,
@@ -197,8 +197,8 @@
       "sales_volume": 332,
       "score": 0.233,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:05Z",
-      "updated_at": "2026-12-11T16:02:05Z"
+      "fetched_at": "2026-12-12T15:19:25Z",
+      "updated_at": "2026-12-12T15:19:25Z"
     },
     {
       "product_id": "1005011985048323",
@@ -215,12 +215,12 @@
       "sales_volume": 57,
       "score": 0.2253,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:06Z",
-      "updated_at": "2026-12-11T16:02:06Z"
+      "fetched_at": "2026-12-12T15:19:26Z",
+      "updated_at": "2026-12-12T15:19:26Z"
     },
     {
       "product_id": "1005009761464668",
-      "title": "Batería recargable 14.4V 5000mAh para IRobot Roomba I7, I3-I8 J7 E5 serie de reemplazo de vacío",
+      "title": "Batería recargable 14.4V 5000mAh para IRobot Roomba I7, I3-I8 J7 E5 serie de vacío",
       "slug": "rechargeable-144v-5000mah-battery-for-irobot-roomba-i7-i3-i8",
       "price": 44.04,
       "original_price": 96.69,
@@ -233,8 +233,8 @@
       "sales_volume": 28,
       "score": 0.2204,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:06Z",
-      "updated_at": "2026-12-11T16:02:06Z"
+      "fetched_at": "2026-12-12T15:19:26Z",
+      "updated_at": "2026-12-12T15:19:26Z"
     },
     {
       "product_id": "1005006112632512",
@@ -251,8 +251,8 @@
       "sales_volume": 208,
       "score": 0.2088,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:07Z",
-      "updated_at": "2026-12-11T16:02:07Z"
+      "fetched_at": "2026-12-12T15:19:27Z",
+      "updated_at": "2026-12-12T15:19:27Z"
     },
     {
       "product_id": "1005012524033928",
@@ -269,12 +269,12 @@
       "sales_volume": 3,
       "score": 0.2084,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:08Z",
-      "updated_at": "2026-12-11T16:02:08Z"
+      "fetched_at": "2026-12-12T15:19:27Z",
+      "updated_at": "2026-12-12T15:19:27Z"
     },
     {
       "product_id": "1005013378884704",
-      "title": "Caja grande de almacenamiento inalámbrico Wifi caja de PVC Panel de plataforma de pared colgante de latón de almacenamiento de cable organizador Inicio Decoración",
+      "title": "Caja grande de almacenamiento inalámbrico de Wifi Panel de PVC Estante de pared colgante de latón de almacenamiento de cable organizador Inicio Decoración",
       "slug": "large-wireless-wifi-router-storage-box-pvc-panel-shelf-wall-",
       "price": 10.62,
       "original_price": 34.21,
@@ -287,12 +287,12 @@
       "sales_volume": 2,
       "score": 0.2042,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:08Z",
-      "updated_at": "2026-12-11T16:02:08Z"
+      "fetched_at": "2026-12-12T15:19:28Z",
+      "updated_at": "2026-12-12T15:19:28Z"
     },
     {
       "product_id": "1005012582262268",
-      "title": "Smart Thermostat Plug EU Socket WiFi &amp; Bluetooth Dual Mode App Timing Cooling Modo de calefacción para ventilador de aire Greenhouse Pet Room",
+      "title": "Smart Thermostat Plug UE Socket WiFi &amp; Bluetooth Dual Mode App Timing Cooling Modo de calefacción para ventilador de aire Greenhouse Pet Room",
       "slug": "smart-thermostat-plug-eu-socket-wifi-bluetooth-dual-mode-app",
       "price": 39.43,
       "original_price": 123.22,
@@ -305,12 +305,12 @@
       "sales_volume": 0,
       "score": 0.204,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:09Z",
-      "updated_at": "2026-12-11T16:02:09Z"
+      "fetched_at": "2026-12-12T15:19:28Z",
+      "updated_at": "2026-12-12T15:19:28Z"
     },
     {
       "product_id": "1005004352005250",
-      "title": "Robot Aparador de limpieza de vacío Montaje del motor del vacío para IRobot Roomba i7/i3+/i4+/i3/i4/E5/E6/i6/i7/i8 piezas de reparación de ventiladores de refrigeración",
+      "title": "Robot Abanico Abanico Abanico Abagado Motor Vacuum Módulo para IRobot Roomba i7/i3+/i4+/i3/i4/E5/E6/i6/i7/i8 Piezas de Reparación de Abanicos",
       "slug": "robot-vacuum-cleaner-fan-assembly-motor-vacuum-module-for-ir",
       "price": 27.75,
       "original_price": 38.54,
@@ -323,8 +323,8 @@
       "sales_volume": 245,
       "score": 0.2027,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:09Z",
-      "updated_at": "2026-12-11T16:02:09Z"
+      "fetched_at": "2026-12-12T15:19:29Z",
+      "updated_at": "2026-12-12T15:19:29Z"
     },
     {
       "product_id": "1005012518751560",
@@ -341,12 +341,12 @@
       "sales_volume": 4,
       "score": 0.1952,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:10Z",
-      "updated_at": "2026-12-11T16:02:10Z"
+      "fetched_at": "2026-12-12T15:19:29Z",
+      "updated_at": "2026-12-12T15:19:29Z"
     },
     {
       "product_id": "1005004671523450",
-      "title": "2PCS engranaje motorizado para irobot 5 6 7 serie limpiador de vacío lado piezas de acero",
+      "title": "2PCS engranaje motorizado para irobot 5 6 7 serie limpiador de vacío piezas de acero inoxidable",
       "slug": "2pcs-upgraded-motor-gear-for-irobot-5-6-7-series-vacuum-clea",
       "price": 6.68,
       "original_price": 9.4,
@@ -359,8 +359,8 @@
       "sales_volume": 28,
       "score": 0.1904,
       "price_history": [],
-      "fetched_at": "2026-12-11T16:02:10Z",
-      "updated_at": "2026-12-11T16:02:10Z"
+      "fetched_at": "2026-12-12T15:19:30Z",
+      "updated_at": "2026-12-12T15:19:30Z"
     }
   ]
 }
