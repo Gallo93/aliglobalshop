@@ -1,10 +1,10 @@
 {
   "niche": "smart-home",
-  "updated_at": "2026-12-15T19:59:33Z",
+  "updated_at": "2026-12-16T12:03:16Z",
   "products": [
     {
       "product_id": "1005012571302422",
-      "title": "SONOFF Zigbee Temperatura y Humidity Sensor Smart Home Airguard TH Lite SNZB-02B Ewelink APP Control Work With Alexa Google",
+      "title": "SONOFF Zigbee Temperatura y Humidity Sensor Smart Home Airguard TH Lite SNZB-02B Ewelink APP Control Work with Alexa Google",
       "slug": "sonoff-zigbee-temperature-and-humidity-sensor-smart-home-air",
       "price": 6.22,
       "original_price": 15.18,
@@ -17,8 +17,8 @@
       "sales_volume": 6152,
       "score": 0.8749,
       "price_history": [],
-      "fetched_at": "2026-12-15T19:59:21Z",
-      "updated_at": "2026-12-15T19:59:21Z"
+      "fetched_at": "2026-12-16T12:03:06Z",
+      "updated_at": "2026-12-16T12:03:06Z"
     },
     {
       "product_id": "1005006174205414",
@@ -35,12 +35,12 @@
       "sales_volume": 798,
       "score": 0.4352,
       "price_history": [],
-      "fetched_at": "2026-12-15T19:59:22Z",
-      "updated_at": "2026-12-15T19:59:22Z"
+      "fetched_at": "2026-12-16T12:03:07Z",
+      "updated_at": "2026-12-16T12:03:07Z"
     },
     {
       "product_id": "1005006979844970",
-      "title": "ESP32 C3 Consejo de Desarrollo para Arduino Seeed Studio XIAO ESP32C3 Dev Board Antenna Bluetooth 5.0 Ble Module RISC-V",
+      "title": "ESP32 C3 Consejo de Desarrollo para Arduino Vered Studio XIAO ESP32C3 Dev Board Antenna Bluetooth 5.0 Ble Module RISC-V",
       "slug": "esp32-c3-development-board-for-arduino-seeed-studio-xiao-esp",
       "price": 0.49,
       "original_price": 0.99,
@@ -53,8 +53,8 @@
       "sales_volume": 390,
       "score": 0.2924,
       "price_history": [],
-      "fetched_at": "2026-12-15T19:59:23Z",
-      "updated_at": "2026-12-15T19:59:23Z"
+      "fetched_at": "2026-12-16T12:03:07Z",
+      "updated_at": "2026-12-16T12:03:07Z"
     },
     {
       "product_id": "1005002334218166",
@@ -71,12 +71,12 @@
       "sales_volume": 210,
       "score": 0.2825,
       "price_history": [],
-      "fetched_at": "2026-12-15T19:59:23Z",
-      "updated_at": "2026-12-15T19:59:23Z"
+      "fetched_at": "2026-12-16T12:03:08Z",
+      "updated_at": "2026-12-16T12:03:08Z"
     },
     {
       "product_id": "1005012799658917",
-      "title": "Cámara de seguridad solar 2K Wi-Fi al aire libre Cámara 2.4G/5G Inicio Seguridad CCTV Panel solar fijo de dos formas",
+      "title": "Cámara de seguridad solar 2K inalámbrica WiFi al aire libre Cámara 2.4G/5G Inicio Seguridad CCTV Panel solar fijo de dos formas",
       "slug": "2k-solar-security-camera-wireless-outdoor-wifi-camera-24g5g-",
       "price": 42.55,
       "original_price": 92.5,
@@ -89,8 +89,8 @@
       "sales_volume": 4,
       "score": 0.2625,
       "price_history": [],
-      "fetched_at": "2026-12-15T19:59:24Z",
-      "updated_at": "2026-12-15T19:59:24Z"
+      "fetched_at": "2026-12-16T12:03:08Z",
+      "updated_at": "2026-12-16T12:03:08Z"
     },
     {
       "product_id": "1005011666514308",
@@ -107,12 +107,12 @@
       "sales_volume": 15,
       "score": 0.2548,
       "price_history": [],
-      "fetched_at": "2026-12-15T19:59:24Z",
-      "updated_at": "2026-12-15T19:59:24Z"
+      "fetched_at": "2026-12-16T12:03:09Z",
+      "updated_at": "2026-12-16T12:03:09Z"
     },
     {
       "product_id": "1005012845791732",
-      "title": "PCB placa madre para iRobot Roomba 500 600 serie de repuesto de limpieza de vacío PCB Circuito placa de dirección con función de instalación",
+      "title": "PCB placa base para iRobot Roomba 500 600 serie de repuesto de limpieza de vacío PCB placa de circuito con función de montaje",
       "slug": "pcb-motherboard-for-irobot-roomba-500-600-series-vacuum-clea",
       "price": 13.95,
       "original_price": 30.32,
@@ -125,8 +125,8 @@
       "sales_volume": 48,
       "score": 0.2518,
       "price_history": [],
-      "fetched_at": "2026-12-15T19:59:25Z",
-      "updated_at": "2026-12-15T19:59:25Z"
+      "fetched_at": "2026-12-16T12:03:09Z",
+      "updated_at": "2026-12-16T12:03:09Z"
     },
     {
       "product_id": "1005013521036373",
@@ -143,8 +143,8 @@
       "sales_volume": 5,
       "score": 0.2506,
       "price_history": [],
-      "fetched_at": "2026-12-15T19:59:25Z",
-      "updated_at": "2026-12-15T19:59:25Z"
+      "fetched_at": "2026-12-16T12:03:10Z",
+      "updated_at": "2026-12-16T12:03:10Z"
     },
     {
       "product_id": "1005007144378478",
@@ -161,8 +161,8 @@
       "sales_volume": 32,
       "score": 0.2475,
       "price_history": [],
-      "fetched_at": "2026-12-15T19:59:26Z",
-      "updated_at": "2026-12-15T19:59:26Z"
+      "fetched_at": "2026-12-16T12:03:11Z",
+      "updated_at": "2026-12-16T12:03:11Z"
     },
     {
       "product_id": "1005005132056199",
@@ -179,8 +179,8 @@
       "sales_volume": 0,
       "score": 0.235,
       "price_history": [],
-      "fetched_at": "2026-12-15T19:59:26Z",
-      "updated_at": "2026-12-15T19:59:26Z"
+      "fetched_at": "2026-12-16T12:03:11Z",
+      "updated_at": "2026-12-16T12:03:11Z"
     },
     {
       "product_id": "1005011985048323",
@@ -197,12 +197,12 @@
       "sales_volume": 57,
       "score": 0.2253,
       "price_history": [],
-      "fetched_at": "2026-12-15T19:59:27Z",
-      "updated_at": "2026-12-15T19:59:27Z"
+      "fetched_at": "2026-12-16T12:03:12Z",
+      "updated_at": "2026-12-16T12:03:12Z"
     },
     {
       "product_id": "1005009761464668",
-      "title": "Batería recargable 14.4V 5000mAh para IRobot Roomba I7, I3-I8 J7 E5 serie de reemplazo de vacío",
+      "title": "Batería recargable 14.4V 5000mAh para IRobot Roomba I7, I3-I8 J7 E5 serie de vacío",
       "slug": "rechargeable-144v-5000mah-battery-for-irobot-roomba-i7-i3-i8",
       "price": 44.36,
       "original_price": 96.43,
@@ -215,12 +215,12 @@
       "sales_volume": 28,
       "score": 0.2204,
       "price_history": [],
-      "fetched_at": "2026-12-15T19:59:27Z",
-      "updated_at": "2026-12-15T19:59:27Z"
+      "fetched_at": "2026-12-16T12:03:12Z",
+      "updated_at": "2026-12-16T12:03:12Z"
     },
     {
       "product_id": "1005012510580573",
-      "title": "IP65 Tuya Zigbee WiFi Door Window Sensor magnético Conexión inalámbrica Smart Home Protection Detectores de puertas resistentes al agua Automatización",
+      "title": "IP65 Tuya Zigbee WiFi Door Window Sensor magnético Conexión inalámbrica Smart Home Protection Detectores de puertas impermeables Automatización",
       "slug": "ip65-tuya-zigbee-wifi-door-window-magnetic-sensor-wireless-c",
       "price": 6.91,
       "original_price": 8.18,
@@ -233,8 +233,8 @@
       "sales_volume": 652,
       "score": 0.2179,
       "price_history": [],
-      "fetched_at": "2026-12-15T19:59:28Z",
-      "updated_at": "2026-12-15T19:59:28Z"
+      "fetched_at": "2026-12-16T12:03:13Z",
+      "updated_at": "2026-12-16T12:03:13Z"
     },
     {
       "product_id": "1005006112632512",
@@ -251,8 +251,8 @@
       "sales_volume": 217,
       "score": 0.2093,
       "price_history": [],
-      "fetched_at": "2026-12-15T19:59:29Z",
-      "updated_at": "2026-12-15T19:59:29Z"
+      "fetched_at": "2026-12-16T12:03:13Z",
+      "updated_at": "2026-12-16T12:03:13Z"
     },
     {
       "product_id": "1005013378884704",
@@ -269,12 +269,12 @@
       "sales_volume": 4,
       "score": 0.2045,
       "price_history": [],
-      "fetched_at": "2026-12-15T19:59:29Z",
-      "updated_at": "2026-12-15T19:59:29Z"
+      "fetched_at": "2026-12-16T12:03:14Z",
+      "updated_at": "2026-12-16T12:03:14Z"
     },
     {
       "product_id": "1005004352005250",
-      "title": "Robot Aparador de limpieza de vacío Montaje del motor del vacío para IRobot Roomba i7/i3+/i4+/i3/i4/E5/E6/i6/i7/i8 piezas de reparación de ventiladores de refrigeración",
+      "title": "Robot Aparador Aparador Aparador Aparador Asamblea Motor Vacuum Módulo para IRobot Roomba i7/i3+/i4+/i3/i4/E5/E6/i6/i7/i8 Piezas de reparación de aficionados",
       "slug": "robot-vacuum-cleaner-fan-assembly-motor-vacuum-module-for-ir",
       "price": 27.75,
       "original_price": 38.54,
@@ -287,12 +287,12 @@
       "sales_volume": 233,
       "score": 0.2014,
       "price_history": [],
-      "fetched_at": "2026-12-15T19:59:30Z",
-      "updated_at": "2026-12-15T19:59:30Z"
+      "fetched_at": "2026-12-16T12:03:14Z",
+      "updated_at": "2026-12-16T12:03:14Z"
     },
     {
       "product_id": "1005004671523450",
-      "title": "2PCS engranaje motorizado para irobot 5 6 7 serie limpiador de vacío lado piezas de acero",
+      "title": "2PCS engranaje motorizado para irobot 5 6 7 serie de vacío limpiador lateral piezas de acero",
       "slug": "2pcs-upgraded-motor-gear-for-irobot-5-6-7-series-vacuum-clea",
       "price": 6.68,
       "original_price": 9.4,
@@ -305,12 +305,12 @@
       "sales_volume": 28,
       "score": 0.1904,
       "price_history": [],
-      "fetched_at": "2026-12-15T19:59:30Z",
-      "updated_at": "2026-12-15T19:59:30Z"
+      "fetched_at": "2026-12-16T12:03:15Z",
+      "updated_at": "2026-12-16T12:03:15Z"
     },
     {
       "product_id": "1005008283916283",
-      "title": "Reemplazo ventilador de refrigeración Motor Robot piezas de limpieza de vacío Fan Assembly Motor Vacuum Módulo para IRobot S9 Robot Limpiador de vacío",
+      "title": "Ventilador de repuesto Motor Robot Repuestos de limpieza de vacío Fan Assembly Motor Vacuum Módulo para IRobot S9 Robot Limpiador de vacío",
       "slug": "replacement-cooling-fan-motor-robot-vacuum-cleaner-parts-fan",
       "price": 46.36,
       "original_price": 64.38,
@@ -323,8 +323,8 @@
       "sales_volume": 29,
       "score": 0.1875,
       "price_history": [],
-      "fetched_at": "2026-12-15T19:59:31Z",
-      "updated_at": "2026-12-15T19:59:31Z"
+      "fetched_at": "2026-12-16T12:03:15Z",
+      "updated_at": "2026-12-16T12:03:15Z"
     },
     {
       "product_id": "1005012788438002",
@@ -341,8 +341,8 @@
       "sales_volume": 33,
       "score": 0.177,
       "price_history": [],
-      "fetched_at": "2026-12-15T19:59:32Z",
-      "updated_at": "2026-12-15T19:59:32Z"
+      "fetched_at": "2026-12-16T12:03:16Z",
+      "updated_at": "2026-12-16T12:03:16Z"
     },
     {
       "product_id": "1005009395688641",
@@ -359,8 +359,8 @@
       "sales_volume": 2,
       "score": 0.1702,
       "price_history": [],
-      "fetched_at": "2026-12-15T19:59:33Z",
-      "updated_at": "2026-12-15T19:59:33Z"
+      "fetched_at": "2026-12-16T12:03:16Z",
+      "updated_at": "2026-12-16T12:03:16Z"
     }
   ]
 }

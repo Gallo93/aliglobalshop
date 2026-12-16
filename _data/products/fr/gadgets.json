@@ -1,6 +1,6 @@
 {
   "niche": "gadgets",
-  "updated_at": "2026-12-15T20:00:16Z",
+  "updated_at": "2026-12-16T12:03:42Z",
   "products": [
     {
       "product_id": "1005011795391651",
@@ -17,8 +17,8 @@
       "sales_volume": 24,
       "score": 0.3011,
       "price_history": [],
-      "fetched_at": "2026-12-15T20:00:04Z",
-      "updated_at": "2026-12-15T20:00:04Z"
+      "fetched_at": "2026-12-16T12:03:32Z",
+      "updated_at": "2026-12-16T12:03:32Z"
     },
     {
       "product_id": "1005007914306180",
@@ -35,12 +35,12 @@
       "sales_volume": 18,
       "score": 0.2852,
       "price_history": [],
-      "fetched_at": "2026-12-15T20:00:05Z",
-      "updated_at": "2026-12-15T20:00:05Z"
+      "fetched_at": "2026-12-16T12:03:32Z",
+      "updated_at": "2026-12-16T12:03:32Z"
     },
     {
       "product_id": "1005002653094153",
-      "title": "Support de trapode portable professionnel Support de trapode Stretchable Bracket Selfie Stick pour caméra DLP Mini projecteur",
+      "title": "Support de trépied portable professionnel Support de trépied Stretchable Bracket Selfie Stick pour caméra de faisceau DLP Mini projecteur",
       "slug": "professional-portable-tripod-projector-tripod-holder-stretch",
       "price": 1.3,
       "original_price": 3.25,
@@ -53,8 +53,8 @@
       "sales_volume": 8,
       "score": 0.2743,
       "price_history": [],
-      "fetched_at": "2026-12-15T20:00:05Z",
-      "updated_at": "2026-12-15T20:00:05Z"
+      "fetched_at": "2026-12-16T12:03:33Z",
+      "updated_at": "2026-12-16T12:03:33Z"
     },
     {
       "product_id": "1005005586127984",
@@ -71,8 +71,8 @@
       "sales_volume": 15,
       "score": 0.2638,
       "price_history": [],
-      "fetched_at": "2026-12-15T20:00:06Z",
-      "updated_at": "2026-12-15T20:00:06Z"
+      "fetched_at": "2026-12-16T12:03:33Z",
+      "updated_at": "2026-12-16T12:03:33Z"
     },
     {
       "product_id": "1005013344125205",
@@ -89,12 +89,12 @@
       "sales_volume": 8,
       "score": 0.26,
       "price_history": [],
-      "fetched_at": "2026-12-15T20:00:07Z",
-      "updated_at": "2026-12-15T20:00:07Z"
+      "fetched_at": "2026-12-16T12:03:34Z",
+      "updated_at": "2026-12-16T12:03:34Z"
     },
     {
       "product_id": "1005010253348075",
-      "title": "Pour Audi A6L A7 C7 Plaque de recharge sans fil 2012-2018 Double type-C 65W Plaque de recharge rapide Support de charge pour téléphone portable",
+      "title": "Pour Audi A6L A7 C7 Plaque de recharge sans fil 2012-2018 Double Type-C 65W Plaque de recharge rapide Support pour téléphone mobile Accessoires",
       "slug": "for-audi-a6l-a7-c7-wireless-charging-plate-2012-2018-double-",
       "price": 47.32,
       "original_price": 98.57,
@@ -107,8 +107,8 @@
       "sales_volume": 14,
       "score": 0.2577,
       "price_history": [],
-      "fetched_at": "2026-12-15T20:00:07Z",
-      "updated_at": "2026-12-15T20:00:07Z"
+      "fetched_at": "2026-12-16T12:03:34Z",
+      "updated_at": "2026-12-16T12:03:34Z"
     },
     {
       "product_id": "1005013322429837",
@@ -125,12 +125,12 @@
       "sales_volume": 7,
       "score": 0.2568,
       "price_history": [],
-      "fetched_at": "2026-12-15T20:00:08Z",
-      "updated_at": "2026-12-15T20:00:08Z"
+      "fetched_at": "2026-12-16T12:03:35Z",
+      "updated_at": "2026-12-16T12:03:35Z"
     },
     {
       "product_id": "1005013344460872",
-      "title": "PowerBank 20000mAh Portable Charger Mini Pack de batterie externe Power Banks Affichage LED pour iPhone Samsung Construit en 4 câbles",
+      "title": "PowerBank 20000mAh Portable Chargeur Mini Pack de batterie externe Power Banks Affichage LED pour iPhone Samsung Construit en 4 câbles",
       "slug": "powerbank-20000mah-portable-charger-mini-external-battery-pa",
       "price": 17.32,
       "original_price": 36.09,
@@ -143,12 +143,12 @@
       "sales_volume": 4,
       "score": 0.2565,
       "price_history": [],
-      "fetched_at": "2026-12-15T20:00:08Z",
-      "updated_at": "2026-12-15T20:00:08Z"
+      "fetched_at": "2026-12-16T12:03:35Z",
+      "updated_at": "2026-12-16T12:03:35Z"
     },
     {
       "product_id": "1005013234191108",
-      "title": "CCC 2027 New 20000mAh Mini Cute Power Bank 22,5W Pack de batterie portable de câble intégré pour iPhone Xiaomi Samsung PD",
+      "title": "CCC 2027 Nouveau 20000mAh Mini Cute Power Bank 22,5W Pack de batterie portable de câble intégré pour iPhone Xiaomi Samsung PD",
       "slug": "ccc-2027-new-20000mah-mini-cute-power-bank-225w-fast-chargin",
       "price": 25.77,
       "original_price": 51.54,
@@ -161,12 +161,12 @@
       "sales_volume": 25,
       "score": 0.253,
       "price_history": [],
-      "fetched_at": "2026-12-15T20:00:09Z",
-      "updated_at": "2026-12-15T20:00:09Z"
+      "fetched_at": "2026-12-16T12:03:36Z",
+      "updated_at": "2026-12-16T12:03:36Z"
     },
     {
       "product_id": "1005013367382846",
-      "title": "Nouveau 20000mAh Mini Power Bank 3C Cable Certifié autonome Petite batterie d'alimentation mobile portable",
+      "title": "Nouveau 20000mAh Mini Power Bank de grande capacité 3C Cable autonome Certifié Petite batterie d'alimentation mobile portable",
       "slug": "new-20000mah-large-capacity-mini-power-bank-3c-certified-sel",
       "price": 16.37,
       "original_price": 32.73,
@@ -179,12 +179,12 @@
       "sales_volume": 2,
       "score": 0.2502,
       "price_history": [],
-      "fetched_at": "2026-12-15T20:00:10Z",
-      "updated_at": "2026-12-15T20:00:10Z"
+      "fetched_at": "2026-12-16T12:03:37Z",
+      "updated_at": "2026-12-16T12:03:37Z"
     },
     {
       "product_id": "1005012905283016",
-      "title": "Nouveau 3C certifié 22.5W charge rapide 20000mAh Grande capacité Container Power Bank avec lampe LED alimentation mobile pour Iphone",
+      "title": "Nouveau 3C certifié 22.5W charge rapide 20000mAh Grande banque de puissance de conteneur de capacité avec lampe LED alimentation mobile pour Iphone",
       "slug": "new-3c-certified-225w-fast-charging-20000mah-largecapacity-c",
       "price": 30.19,
       "original_price": 60.38,
@@ -197,12 +197,12 @@
       "sales_volume": 1,
       "score": 0.2501,
       "price_history": [],
-      "fetched_at": "2026-12-15T20:00:10Z",
-      "updated_at": "2026-12-15T20:00:10Z"
+      "fetched_at": "2026-12-16T12:03:37Z",
+      "updated_at": "2026-12-16T12:03:37Z"
     },
     {
       "product_id": "1005013163634531",
-      "title": "Câble à ressort 8K Portable à angle droit gauche Mini micro compatible HDMI Cord tressé pour moniteur de champ de caméra DSLR",
+      "title": "Câble à ressort 8K Portable à angle droit gauche Mini micro compatible HDMI cordon tressé pour moniteur de champ de caméra DSLR",
       "slug": "portable-8k-spring-coiled-cable-left-right-angled-mini-micro",
       "price": 4.91,
       "original_price": 9.82,
@@ -215,12 +215,12 @@
       "sales_volume": 29,
       "score": 0.2468,
       "price_history": [],
-      "fetched_at": "2026-12-15T20:00:11Z",
-      "updated_at": "2026-12-15T20:00:11Z"
+      "fetched_at": "2026-12-16T12:03:37Z",
+      "updated_at": "2026-12-16T12:03:37Z"
     },
     {
       "product_id": "1005010000531819",
-      "title": "20000mAh Mini Banque de Puissance Construite en 4 Câble Portable Chargeur Mignon Animaux Cartoon Maquillage Miroir Powerbank Batterie externe Banque de Puissance",
+      "title": "20000mAh Mini Banque de puissance construite en 4 câbles Portable Chargeur Cute Pet Cartoon Maquillage Miroir Banque de puissance de batterie externe",
       "slug": "20000mah-mini-power-bank-built-in-4-cable-portable-charger-c",
       "price": 10.29,
       "original_price": 21.43,
@@ -233,12 +233,12 @@
       "sales_volume": 15,
       "score": 0.2435,
       "price_history": [],
-      "fetched_at": "2026-12-15T20:00:11Z",
-      "updated_at": "2026-12-15T20:00:11Z"
+      "fetched_at": "2026-12-16T12:03:38Z",
+      "updated_at": "2026-12-16T12:03:38Z"
     },
     {
       "product_id": "1005009013097462",
-      "title": "144LED 10000LM Lampe solaire rechargeable à inondation extérieure à réflecteur LED portable Projecteur Projecteur lampe de construction",
+      "title": "144LED 10000LM Lampe solaire rechargeable à inondation extérieure à réflecteur LED portable Projecteur Projecteur Lampe de construction à inondation",
       "slug": "144led-10000lm-rechargeable-solar-flood-light-outdoor-portab",
       "price": 22.14,
       "original_price": 44.29,
@@ -251,12 +251,12 @@
       "sales_volume": 10,
       "score": 0.2412,
       "price_history": [],
-      "fetched_at": "2026-12-15T20:00:12Z",
-      "updated_at": "2026-12-15T20:00:12Z"
+      "fetched_at": "2026-12-16T12:03:39Z",
+      "updated_at": "2026-12-16T12:03:39Z"
     },
     {
       "product_id": "1005001634072492",
-      "title": "Écran de projecteur MIXITO simple 16:9 Rideau anti-lumière 30 72 84 92 100 106 120 130 133 pouces Bureau extérieur à la maison Portable HD 3d",
+      "title": "Écran de projecteur MIXITO simple 16:9 Rideau anti-lumière 30 72 84 92 100 106 120 130 133 Inches Home Outdoor Office Portable 3d HD",
       "slug": "mixito-projector-screen-simple-169-anti-light-curtain-30-72-",
       "price": 11.16,
       "original_price": 25.96,
@@ -269,12 +269,12 @@
       "sales_volume": 43,
       "score": 0.2412,
       "price_history": [],
-      "fetched_at": "2026-12-15T20:00:13Z",
-      "updated_at": "2026-12-15T20:00:13Z"
+      "fetched_at": "2026-12-16T12:03:39Z",
+      "updated_at": "2026-12-16T12:03:39Z"
     },
     {
       "product_id": "1005009879452578",
-      "title": "Pour Tesla Cybertuck 2024 en 1 sans fil Chargeur Station Qi2 Fast Chargeging Pad 15W pour iPhone Samsung Desktop Accessoires Support",
+      "title": "Pour Tesla Cybertuck 2024 en 1 sans fil Chargeur Station Qi2 Fast Charger Pad 15W pour iPhone Samsung Desktop Accessoires Support",
       "slug": "for-tesla-cybertruck-2024-in-1-wireless-charger-station-qi2-",
       "price": 40.97,
       "original_price": 95.27,
@@ -287,12 +287,12 @@
       "sales_volume": 0,
       "score": 0.231,
       "price_history": [],
-      "fetched_at": "2026-12-15T20:00:13Z",
-      "updated_at": "2026-12-15T20:00:13Z"
+      "fetched_at": "2026-12-16T12:03:40Z",
+      "updated_at": "2026-12-16T12:03:40Z"
     },
     {
       "product_id": "1005013273281150",
-      "title": "Projecteur de fenêtre Horror d'Halloween, Haunt Rise Mini projecteur portable USB 360° réglable, lampe de projection de film Spooky Ghost",
+      "title": "Projecteur Horreur d'Halloween, Haunt Rise Mini Projecteur Portable USB 360° réglable, lampe de projection de film Spooky Ghost",
       "slug": "halloween-horror-window-projector-haunt-rise-mini-usb-portab",
       "price": 8.53,
       "original_price": 17.07,
@@ -305,8 +305,8 @@
       "sales_volume": 65,
       "score": 0.2267,
       "price_history": [],
-      "fetched_at": "2026-12-15T20:00:14Z",
-      "updated_at": "2026-12-15T20:00:14Z"
+      "fetched_at": "2026-12-16T12:03:40Z",
+      "updated_at": "2026-12-16T12:03:40Z"
     },
     {
       "product_id": "1005012702483085",
@@ -323,12 +323,12 @@
       "sales_volume": 23,
       "score": 0.2108,
       "price_history": [],
-      "fetched_at": "2026-12-15T20:00:15Z",
-      "updated_at": "2026-12-15T20:00:15Z"
+      "fetched_at": "2026-12-16T12:03:41Z",
+      "updated_at": "2026-12-16T12:03:41Z"
     },
     {
       "product_id": "1005004204383810",
-      "title": "Universal Portable Mini Flexible Trépied 2 Support de Section pour Caméra de Projecteur Support de Trépied pour Téléphone Mobile",
+      "title": "Universal Portable Mini Support de Section Flexible Tripod 2 pour Caméra de Projecteur Support de trépied pour Téléphone Mobile",
       "slug": "universal-portable-mini-flexible-tripod-2-section-holder-for",
       "price": 1.46,
       "original_price": 2.39,
@@ -341,12 +341,12 @@
       "sales_volume": 22,
       "score": 0.2105,
       "price_history": [],
-      "fetched_at": "2026-12-15T20:00:16Z",
-      "updated_at": "2026-12-15T20:00:16Z"
+      "fetched_at": "2026-12-16T12:03:41Z",
+      "updated_at": "2026-12-16T12:03:41Z"
     },
     {
       "product_id": "1005013785266862",
-      "title": "20000mAh 120W Super Fast Chargement Power Bank 4 câbles intégrés Chargeur portable certifié 3C avec lanyard iPhone Samsung Nouveau",
+      "title": "20000mAh 120W Super chargeur rapide Banque de puissance 4 câbles intégrés Chargeur portable certifié 3C avec lanyard iPhone Samsung Nouveau",
       "slug": "20000mah-120w-super-fast-charging-power-bank-built-in-4-cabl",
       "price": 19.59,
       "original_price": 55.97,
@@ -359,8 +359,8 @@
       "sales_volume": 0,
       "score": 0.195,
       "price_history": [],
-      "fetched_at": "2026-12-15T20:00:16Z",
-      "updated_at": "2026-12-15T20:00:16Z"
+      "fetched_at": "2026-12-16T12:03:42Z",
+      "updated_at": "2026-12-16T12:03:42Z"
     }
   ]
 }
