@@ -1,10 +1,10 @@
 {
   "niche": "smart-home",
-  "updated_at": "2026-12-17T06:51:53Z",
+  "updated_at": "2026-12-18T06:10:56Z",
   "products": [
     {
       "product_id": "1005012571302422",
-      "title": "SONOFF Zigbee Temperatura y Humidity Sensor Smart Home Airguard TH Lite SNZB-02B Ewelink APP Control Work With Alexa Google",
+      "title": "SONOFF Zigbee Temperature and Humidity Sensor Smart Home Airguard TH Lite SNZB-02B Ewelink APP Control Work With Alexa Google",
       "slug": "sonoff-zigbee-temperature-and-humidity-sensor-smart-home-air",
       "price": 6.22,
       "original_price": 15.18,
@@ -17,12 +17,12 @@
       "sales_volume": 6188,
       "score": 0.875,
       "price_history": [],
-      "fetched_at": "2026-12-17T06:51:43Z",
-      "updated_at": "2026-12-17T06:51:43Z"
+      "fetched_at": "2026-12-18T06:10:48Z",
+      "updated_at": "2026-12-18T06:10:48Z"
     },
     {
       "product_id": "1005006174205414",
-      "title": "YI Pro 3pc Kits 2K Home Camera Wi-Fi IP Security Sistema inteligente de vigilancia con monitor de bebé de visión nocturna en iOS, Android App",
+      "title": "YI Pro 3pc Kits 2K Home Camera Wi-Fi IP Security Surveillance Smart System with Night Vision Baby Monitor on iOS, Android App",
       "slug": "yi-pro-3pc-kits-2k-home-camera-wi-fi-ip-security-surveillanc",
       "price": 31.28,
       "original_price": 183.99,
@@ -35,12 +35,12 @@
       "sales_volume": 796,
       "score": 0.4348,
       "price_history": [],
-      "fetched_at": "2026-12-17T06:51:43Z",
-      "updated_at": "2026-12-17T06:51:43Z"
+      "fetched_at": "2026-12-18T06:10:48Z",
+      "updated_at": "2026-12-18T06:10:48Z"
     },
     {
       "product_id": "1005006979844970",
-      "title": "ESP32 C3 Consejo de Desarrollo para Arduino Seeed Studio XIAO ESP32C3 Dev Board Antenna Bluetooth 5.0 Ble Module RISC-V",
+      "title": "ESP32 C3 Development Board for Arduino Seeed Studio XIAO ESP32C3 Dev Board Antenna WiFi Bluetooth 5.0 Ble Module RISC-V",
       "slug": "esp32-c3-development-board-for-arduino-seeed-studio-xiao-esp",
       "price": 0.49,
       "original_price": 0.99,
@@ -53,12 +53,12 @@
       "sales_volume": 392,
       "score": 0.2926,
       "price_history": [],
-      "fetched_at": "2026-12-17T06:51:44Z",
-      "updated_at": "2026-12-17T06:51:44Z"
+      "fetched_at": "2026-12-18T06:10:48Z",
+      "updated_at": "2026-12-18T06:10:48Z"
     },
     {
       "product_id": "1005002334218166",
-      "title": "Módulo de montaje de marco de cepillo principal Componentes para irobot Roomba 800 900 Serie 870 880 980 Módulo de cabeza de limpieza",
+      "title": "Main brush frame assembly module Components parts for irobot Roomba 800 900 Series 870 880 980 Cleaning Head Module",
       "slug": "main-brush-frame-assembly-module-components-parts-for-irobot",
       "price": 21.56,
       "original_price": 46.88,
@@ -71,12 +71,12 @@
       "sales_volume": 210,
       "score": 0.2825,
       "price_history": [],
-      "fetched_at": "2026-12-17T06:51:44Z",
-      "updated_at": "2026-12-17T06:51:44Z"
+      "fetched_at": "2026-12-18T06:10:49Z",
+      "updated_at": "2026-12-18T06:10:49Z"
     },
     {
       "product_id": "1005012799658917",
-      "title": "Cámara de seguridad solar 2K Wi-Fi al aire libre Cámara 2.4G/5G Inicio Seguridad CCTV Panel solar fijo de dos formas",
+      "title": "2K Solar Security Camera Wireless Outdoor WiFi Camera 2.4G/5G Home Security CCTV Fixed Solar Panel Two Way Talk Surveillance",
       "slug": "2k-solar-security-camera-wireless-outdoor-wifi-camera-24g5g-",
       "price": 42.44,
       "original_price": 92.25,
@@ -89,12 +89,12 @@
       "sales_volume": 4,
       "score": 0.2625,
       "price_history": [],
-      "fetched_at": "2026-12-17T06:51:45Z",
-      "updated_at": "2026-12-17T06:51:45Z"
+      "fetched_at": "2026-12-18T06:10:49Z",
+      "updated_at": "2026-12-18T06:10:49Z"
     },
     {
       "product_id": "1005012845791732",
-      "title": "PCB placa madre para iRobot Roomba 500 600 serie de repuesto de limpieza de vacío PCB Circuito placa de dirección con función de instalación",
+      "title": "PCB Motherboard For iRobot Roomba 500 600 series Vacuum Cleaner Replacement PCB Circuit Board Mainboard With Timing Function",
       "slug": "pcb-motherboard-for-irobot-roomba-500-600-series-vacuum-clea",
       "price": 13.95,
       "original_price": 30.32,
@@ -107,12 +107,12 @@
       "sales_volume": 48,
       "score": 0.2518,
       "price_history": [],
-      "fetched_at": "2026-12-17T06:51:45Z",
-      "updated_at": "2026-12-17T06:51:45Z"
+      "fetched_at": "2026-12-18T06:10:50Z",
+      "updated_at": "2026-12-18T06:10:50Z"
     },
     {
       "product_id": "1005013521036373",
-      "title": "Para IRobot Roomba I3 I4 I5 I7 I8 J7 E5 Battery, 14.4V 3,5/4,0/5.0Ah Batería de sustitución de litio limpiadora de vacío",
+      "title": "For IRobot Roomba I3 I4 I5 I6 I7 I8 J7 E5 Battery, 14.4V 3.5/4.0/5.0Ah Robot Vacuum Cleaner Lithium Sweeper Replacement Battery",
       "slug": "for-irobot-roomba-i3-i4-i5-i6-i7-i8-j7-e5-battery-144v-35405",
       "price": 34.19,
       "original_price": 68.37,
@@ -125,8 +125,8 @@
       "sales_volume": 5,
       "score": 0.2506,
       "price_history": [],
-      "fetched_at": "2026-12-17T06:51:46Z",
-      "updated_at": "2026-12-17T06:51:46Z"
+      "fetched_at": "2026-12-18T06:10:50Z",
+      "updated_at": "2026-12-18T06:10:50Z"
     },
     {
       "product_id": "1005007144378478",
@@ -143,12 +143,12 @@
       "sales_volume": 32,
       "score": 0.2475,
       "price_history": [],
-      "fetched_at": "2026-12-17T06:51:46Z",
-      "updated_at": "2026-12-17T06:51:46Z"
+      "fetched_at": "2026-12-18T06:10:50Z",
+      "updated_at": "2026-12-18T06:10:50Z"
     },
     {
       "product_id": "1005011666514308",
-      "title": "Batería de litio original para IRobot Roomba Limpiador 900 800 700 600 Serie 960 980 981 965 895 890 860 695 692 680 675 Parte",
+      "title": "Original Lithium Ion Battery for IRobot Roomba Cleaner 900 800 700 600 Series 960 980 981 965 895 890 860 695 692 680 675 Part",
       "slug": "original-lithium-ion-battery-for-irobot-roomba-cleaner-900-8",
       "price": 32.53,
       "original_price": 66.39,
@@ -161,12 +161,12 @@
       "sales_volume": 14,
       "score": 0.2387,
       "price_history": [],
-      "fetched_at": "2026-12-17T06:51:47Z",
-      "updated_at": "2026-12-17T06:51:47Z"
+      "fetched_at": "2026-12-18T06:10:51Z",
+      "updated_at": "2026-12-18T06:10:51Z"
     },
     {
       "product_id": "1005005132056199",
-      "title": "CS 2600mAh Batería para BLAUPUNKT BPK-VCBB1XB D071-INR-CH-4S1P Liectroux MD-C30B C30B 2D Wifi Robot Limpiador de vacío Midea M4",
+      "title": "CS 2600mAh Battery For BLAUPUNKT BPK-VCBB1XB D071-INR-CH-4S1P  Liectroux MD-C30B C30B 2D Wifi Robot Vacuum Cleaner Midea M4",
       "slug": "cs-2600mah-battery-for-blaupunkt-bpk-vcbb1xb-d071-inr-ch-4s1",
       "price": 15.55,
       "original_price": 28.26,
@@ -179,12 +179,12 @@
       "sales_volume": 0,
       "score": 0.235,
       "price_history": [],
-      "fetched_at": "2026-12-17T06:51:48Z",
-      "updated_at": "2026-12-17T06:51:48Z"
+      "fetched_at": "2026-12-18T06:10:51Z",
+      "updated_at": "2026-12-18T06:10:51Z"
     },
     {
       "product_id": "1005011985048323",
-      "title": "Detector de señales de cámara oculta / Detector de dispositivos ocultos del escáner de WiFi / Buscador de cámara antiespeciado / GPS Tracker/Multiple Modes for Hotel",
+      "title": "Hidden Camera Signal Detector/WiFi Scanner Hidden Device Detector/Anti-Spy Camera Finder/GPS Tracker/Multiple Modes for Hotel",
       "slug": "hidden-camera-signal-detectorwifi-scanner-hidden-device-dete",
       "price": 14.47,
       "original_price": 24.11,
@@ -197,12 +197,12 @@
       "sales_volume": 57,
       "score": 0.2253,
       "price_history": [],
-      "fetched_at": "2026-12-17T06:51:48Z",
-      "updated_at": "2026-12-17T06:51:48Z"
+      "fetched_at": "2026-12-18T06:10:52Z",
+      "updated_at": "2026-12-18T06:10:52Z"
     },
     {
       "product_id": "1005012510580573",
-      "title": "IP65 Tuya Zigbee WiFi Door Window Sensor magnético Conexión inalámbrica Smart Home Protection Detectores de puertas resistentes al agua Automatización",
+      "title": "IP65 Tuya Zigbee WiFi Door Window Magnetic Sensor Wireless Connection Smart Home Protection Waterproof Door Detectors Automation",
       "slug": "ip65-tuya-zigbee-wifi-door-window-magnetic-sensor-wireless-c",
       "price": 6.84,
       "original_price": 8.16,
@@ -215,8 +215,8 @@
       "sales_volume": 655,
       "score": 0.2213,
       "price_history": [],
-      "fetched_at": "2026-12-17T06:51:48Z",
-      "updated_at": "2026-12-17T06:51:48Z"
+      "fetched_at": "2026-12-18T06:10:52Z",
+      "updated_at": "2026-12-18T06:10:52Z"
     },
     {
       "product_id": "1005006112632512",
@@ -233,12 +233,12 @@
       "sales_volume": 218,
       "score": 0.2095,
       "price_history": [],
-      "fetched_at": "2026-12-17T06:51:49Z",
-      "updated_at": "2026-12-17T06:51:49Z"
+      "fetched_at": "2026-12-18T06:10:53Z",
+      "updated_at": "2026-12-18T06:10:53Z"
     },
     {
       "product_id": "1005012727559794",
-      "title": "Hyundai Tucson NX4 2020 2021 2022 2023 2024 2025 OEM 4K DVR Dash Cam Front Rear Camera WiFi Video Recorder Plug and Play",
+      "title": "for Hyundai Tucson NX4 2020 2021 2022 2023 2024 2025 OEM 4K DVR Dash Cam Front Rear Camera WiFi Video Recorder Plug and Play",
       "slug": "for-hyundai-tucson-nx4-2020-2021-2022-2023-2024-2025-oem-4k-",
       "price": 111.66,
       "original_price": 174.48,
@@ -251,12 +251,12 @@
       "sales_volume": 4,
       "score": 0.2085,
       "price_history": [],
-      "fetched_at": "2026-12-17T06:51:50Z",
-      "updated_at": "2026-12-17T06:51:50Z"
+      "fetched_at": "2026-12-18T06:10:53Z",
+      "updated_at": "2026-12-18T06:10:53Z"
     },
     {
       "product_id": "1005012098774976",
-      "title": "Techage 3MP Wifi Cámara inalámbrica IP Surveillance Smart AI Crying/Pet Detection Indoor Security 2-Way Audio Baby Monitor TF Cloud",
+      "title": "Techage 3MP Wifi Camera Wireless IP Surveillance Smart AI Crying/Pet Detection Indoor Security 2-Way Audio Baby Monitor TF Cloud",
       "slug": "techage-3mp-wifi-camera-wireless-ip-surveillance-smart-ai-cr",
       "price": 23.49,
       "original_price": 62.1,
@@ -269,12 +269,12 @@
       "sales_volume": 2,
       "score": 0.2062,
       "price_history": [],
-      "fetched_at": "2026-12-17T06:51:51Z",
-      "updated_at": "2026-12-17T06:51:51Z"
+      "fetched_at": "2026-12-18T06:10:54Z",
+      "updated_at": "2026-12-18T06:10:54Z"
     },
     {
       "product_id": "1005013378884704",
-      "title": "Caja grande de almacenamiento inalámbrico Wifi caja de PVC Panel de plataforma de pared colgante de latón de almacenamiento de cable organizador Inicio Decoración",
+      "title": "Large Wireless Wifi Router Storage Box PVC Panel Shelf Wall Hanging Plug Board Bracket Cable Storage Organizer Home Decor",
       "slug": "large-wireless-wifi-router-storage-box-pvc-panel-shelf-wall-",
       "price": 10.57,
       "original_price": 34.03,
@@ -287,12 +287,12 @@
       "sales_volume": 4,
       "score": 0.2045,
       "price_history": [],
-      "fetched_at": "2026-12-17T06:51:51Z",
-      "updated_at": "2026-12-17T06:51:51Z"
+      "fetched_at": "2026-12-18T06:10:54Z",
+      "updated_at": "2026-12-18T06:10:54Z"
     },
     {
       "product_id": "1005004352005250",
-      "title": "Robot Aparador de limpieza de vacío Montaje del motor del vacío para IRobot Roomba i7/i3+/i4+/i3/i4/E5/E6/i6/i7/i8 piezas de reparación de ventiladores de refrigeración",
+      "title": "Robot Vacuum Cleaner Fan Assembly Motor Vacuum Module for IRobot Roomba i7/i3+/i4+/i3/i4/E5/E6/i6/i7/i8 Cooling Fan Repair Parts",
       "slug": "robot-vacuum-cleaner-fan-assembly-motor-vacuum-module-for-ir",
       "price": 27.75,
       "original_price": 38.54,
@@ -305,12 +305,12 @@
       "sales_volume": 231,
       "score": 0.2012,
       "price_history": [],
-      "fetched_at": "2026-12-17T06:51:52Z",
-      "updated_at": "2026-12-17T06:51:52Z"
+      "fetched_at": "2026-12-18T06:10:55Z",
+      "updated_at": "2026-12-18T06:10:55Z"
     },
     {
       "product_id": "1005004671523450",
-      "title": "2PCS engranaje motorizado para irobot 5 6 7 serie limpiador de vacío lado piezas de acero",
+      "title": "2PCS Upgraded Motor Gear for irobot 5 6 7 Series Vacuum Cleaner Side Brush Gear Robot Parts",
       "slug": "2pcs-upgraded-motor-gear-for-irobot-5-6-7-series-vacuum-clea",
       "price": 6.68,
       "original_price": 9.4,
@@ -323,12 +323,12 @@
       "sales_volume": 28,
       "score": 0.1904,
       "price_history": [],
-      "fetched_at": "2026-12-17T06:51:52Z",
-      "updated_at": "2026-12-17T06:51:52Z"
+      "fetched_at": "2026-12-18T06:10:55Z",
+      "updated_at": "2026-12-18T06:10:55Z"
     },
     {
       "product_id": "1005008283916283",
-      "title": "Reemplazo ventilador de refrigeración Motor Robot piezas de limpieza de vacío Fan Assembly Motor Vacuum Módulo para IRobot S9 Robot Limpiador de vacío",
+      "title": "Replacement Cooling Fan Motor Robot Vacuum Cleaner Parts Fan Assembly Motor Vacuum Module for IRobot S9 Robot Vacuum Cleaner",
       "slug": "replacement-cooling-fan-motor-robot-vacuum-cleaner-parts-fan",
       "price": 46.36,
       "original_price": 64.38,
@@ -341,12 +341,12 @@
       "sales_volume": 29,
       "score": 0.1875,
       "price_history": [],
-      "fetched_at": "2026-12-17T06:51:53Z",
-      "updated_at": "2026-12-17T06:51:53Z"
+      "fetched_at": "2026-12-18T06:10:56Z",
+      "updated_at": "2026-12-18T06:10:56Z"
     },
     {
       "product_id": "1005012788438002",
-      "title": "Original Fábrica OEM DVR Dash Cam Camera Driving Recorder ADAS GPS for BYD Seal U Song Pro Max Song L Sealion 5 6 DM-I EV DM I",
+      "title": "Original Factory OEM DVR Dash Cam Camera Driving Recorder ADAS GPS for BYD Seal U Song Pro Max Song L Sealion 5 6 DM-I EV DM I",
       "slug": "original-factory-oem-dvr-dash-cam-camera-driving-recorder-ad",
       "price": 54.33,
       "original_price": 78.73,
@@ -359,8 +359,8 @@
       "sales_volume": 33,
       "score": 0.177,
       "price_history": [],
-      "fetched_at": "2026-12-17T06:51:53Z",
-      "updated_at": "2026-12-17T06:51:53Z"
+      "fetched_at": "2026-12-18T06:10:56Z",
+      "updated_at": "2026-12-18T06:10:56Z"
     }
   ]
 }
