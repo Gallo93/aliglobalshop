@@ -1,6 +1,6 @@
 {
   "niche": "smart-home",
-  "updated_at": "2026-12-19T05:54:39Z",
+  "updated_at": "2026-12-20T05:52:33Z",
   "products": [
     {
       "product_id": "1005012571302422",
@@ -17,8 +17,8 @@
       "sales_volume": 6248,
       "score": 0.8689,
       "price_history": [],
-      "fetched_at": "2026-12-19T05:54:29Z",
-      "updated_at": "2026-12-19T05:54:29Z"
+      "fetched_at": "2026-12-20T05:52:25Z",
+      "updated_at": "2026-12-20T05:52:25Z"
     },
     {
       "product_id": "1005006174205414",
@@ -35,8 +35,8 @@
       "sales_volume": 787,
       "score": 0.4306,
       "price_history": [],
-      "fetched_at": "2026-12-19T05:54:30Z",
-      "updated_at": "2026-12-19T05:54:30Z"
+      "fetched_at": "2026-12-20T05:52:26Z",
+      "updated_at": "2026-12-20T05:52:26Z"
     },
     {
       "product_id": "1005006979844970",
@@ -53,8 +53,8 @@
       "sales_volume": 379,
       "score": 0.2911,
       "price_history": [],
-      "fetched_at": "2026-12-19T05:54:30Z",
-      "updated_at": "2026-12-19T05:54:30Z"
+      "fetched_at": "2026-12-20T05:52:26Z",
+      "updated_at": "2026-12-20T05:52:26Z"
     },
     {
       "product_id": "1005002334218166",
@@ -71,8 +71,8 @@
       "sales_volume": 210,
       "score": 0.2703,
       "price_history": [],
-      "fetched_at": "2026-12-19T05:54:31Z",
-      "updated_at": "2026-12-19T05:54:31Z"
+      "fetched_at": "2026-12-20T05:52:26Z",
+      "updated_at": "2026-12-20T05:52:26Z"
     },
     {
       "product_id": "1005013521036373",
@@ -89,8 +89,8 @@
       "sales_volume": 5,
       "score": 0.2506,
       "price_history": [],
-      "fetched_at": "2026-12-19T05:54:31Z",
-      "updated_at": "2026-12-19T05:54:31Z"
+      "fetched_at": "2026-12-20T05:52:27Z",
+      "updated_at": "2026-12-20T05:52:27Z"
     },
     {
       "product_id": "1005012799658917",
@@ -107,8 +107,8 @@
       "sales_volume": 4,
       "score": 0.2505,
       "price_history": [],
-      "fetched_at": "2026-12-19T05:54:32Z",
-      "updated_at": "2026-12-19T05:54:32Z"
+      "fetched_at": "2026-12-20T05:52:27Z",
+      "updated_at": "2026-12-20T05:52:27Z"
     },
     {
       "product_id": "1005012845791732",
@@ -125,8 +125,8 @@
       "sales_volume": 49,
       "score": 0.2399,
       "price_history": [],
-      "fetched_at": "2026-12-19T05:54:32Z",
-      "updated_at": "2026-12-19T05:54:32Z"
+      "fetched_at": "2026-12-20T05:52:28Z",
+      "updated_at": "2026-12-20T05:52:28Z"
     },
     {
       "product_id": "1005005132056199",
@@ -143,8 +143,8 @@
       "sales_volume": 0,
       "score": 0.235,
       "price_history": [],
-      "fetched_at": "2026-12-19T05:54:33Z",
-      "updated_at": "2026-12-19T05:54:33Z"
+      "fetched_at": "2026-12-20T05:52:28Z",
+      "updated_at": "2026-12-20T05:52:28Z"
     },
     {
       "product_id": "1005006112632512",
@@ -161,8 +161,8 @@
       "sales_volume": 225,
       "score": 0.2343,
       "price_history": [],
-      "fetched_at": "2026-12-19T05:54:34Z",
-      "updated_at": "2026-12-19T05:54:34Z"
+      "fetched_at": "2026-12-20T05:52:28Z",
+      "updated_at": "2026-12-20T05:52:28Z"
     },
     {
       "product_id": "1005012510580573",
@@ -179,8 +179,8 @@
       "sales_volume": 659,
       "score": 0.2278,
       "price_history": [],
-      "fetched_at": "2026-12-19T05:54:34Z",
-      "updated_at": "2026-12-19T05:54:34Z"
+      "fetched_at": "2026-12-20T05:52:29Z",
+      "updated_at": "2026-12-20T05:52:29Z"
     },
     {
       "product_id": "1005007144378478",
@@ -197,8 +197,8 @@
       "sales_volume": 32,
       "score": 0.2265,
       "price_history": [],
-      "fetched_at": "2026-12-19T05:54:34Z",
-      "updated_at": "2026-12-19T05:54:34Z"
+      "fetched_at": "2026-12-20T05:52:29Z",
+      "updated_at": "2026-12-20T05:52:29Z"
     },
     {
       "product_id": "1005011985048323",
@@ -215,8 +215,8 @@
       "sales_volume": 56,
       "score": 0.2252,
       "price_history": [],
-      "fetched_at": "2026-12-19T05:54:35Z",
-      "updated_at": "2026-12-19T05:54:35Z"
+      "fetched_at": "2026-12-20T05:52:30Z",
+      "updated_at": "2026-12-20T05:52:30Z"
     },
     {
       "product_id": "1005013378884704",
@@ -233,8 +233,8 @@
       "sales_volume": 4,
       "score": 0.1985,
       "price_history": [],
-      "fetched_at": "2026-12-19T05:54:35Z",
-      "updated_at": "2026-12-19T05:54:35Z"
+      "fetched_at": "2026-12-20T05:52:30Z",
+      "updated_at": "2026-12-20T05:52:30Z"
     },
     {
       "product_id": "1005004352005250",
@@ -251,8 +251,8 @@
       "sales_volume": 226,
       "score": 0.1915,
       "price_history": [],
-      "fetched_at": "2026-12-19T05:54:36Z",
-      "updated_at": "2026-12-19T05:54:36Z"
+      "fetched_at": "2026-12-20T05:52:30Z",
+      "updated_at": "2026-12-20T05:52:30Z"
     },
     {
       "product_id": "1005012098774976",
@@ -269,8 +269,8 @@
       "sales_volume": 2,
       "score": 0.1822,
       "price_history": [],
-      "fetched_at": "2026-12-19T05:54:36Z",
-      "updated_at": "2026-12-19T05:54:36Z"
+      "fetched_at": "2026-12-20T05:52:31Z",
+      "updated_at": "2026-12-20T05:52:31Z"
     },
     {
       "product_id": "1005008283916283",
@@ -287,8 +287,8 @@
       "sales_volume": 29,
       "score": 0.1785,
       "price_history": [],
-      "fetched_at": "2026-12-19T05:54:37Z",
-      "updated_at": "2026-12-19T05:54:37Z"
+      "fetched_at": "2026-12-20T05:52:31Z",
+      "updated_at": "2026-12-20T05:52:31Z"
     },
     {
       "product_id": "1005004671523450",
@@ -305,8 +305,8 @@
       "sales_volume": 28,
       "score": 0.1784,
       "price_history": [],
-      "fetched_at": "2026-12-19T05:54:37Z",
-      "updated_at": "2026-12-19T05:54:37Z"
+      "fetched_at": "2026-12-20T05:52:32Z",
+      "updated_at": "2026-12-20T05:52:32Z"
     },
     {
       "product_id": "1005009395688641",
@@ -323,8 +323,8 @@
       "sales_volume": 1,
       "score": 0.1701,
       "price_history": [],
-      "fetched_at": "2026-12-19T05:54:38Z",
-      "updated_at": "2026-12-19T05:54:38Z"
+      "fetched_at": "2026-12-20T05:52:32Z",
+      "updated_at": "2026-12-20T05:52:32Z"
     },
     {
       "product_id": "1005012701712896",
@@ -341,8 +341,8 @@
       "sales_volume": 0,
       "score": 0.165,
       "price_history": [],
-      "fetched_at": "2026-12-19T05:54:39Z",
-      "updated_at": "2026-12-19T05:54:39Z"
+      "fetched_at": "2026-12-20T05:52:32Z",
+      "updated_at": "2026-12-20T05:52:32Z"
     },
     {
       "product_id": "1005012788438002",
@@ -359,8 +359,8 @@
       "sales_volume": 33,
       "score": 0.159,
       "price_history": [],
-      "fetched_at": "2026-12-19T05:54:39Z",
-      "updated_at": "2026-12-19T05:54:39Z"
+      "fetched_at": "2026-12-20T05:52:33Z",
+      "updated_at": "2026-12-20T05:52:33Z"
     }
   ]
 }
