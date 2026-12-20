@@ -1,6 +1,6 @@
 {
   "niche": "sport",
-  "updated_at": "2026-12-19T20:57:20Z",
+  "updated_at": "2026-12-20T03:57:36Z",
   "products": [
     {
       "product_id": "1005007606996171",
@@ -18,7 +18,7 @@
       "score": 0.3525,
       "price_history": [],
       "fetched_at": "2026-12-19T05:54:50Z",
-      "updated_at": "2026-12-19T11:36:49Z"
+      "updated_at": "2026-12-20T03:57:36Z"
     },
     {
       "product_id": "1005006374334605",
@@ -36,7 +36,7 @@
       "score": 0.3095,
       "price_history": [],
       "fetched_at": "2026-12-19T05:54:50Z",
-      "updated_at": "2026-12-19T11:36:49Z"
+      "updated_at": "2026-12-20T03:57:36Z"
     },
     {
       "product_id": "1005010160889036",
@@ -54,7 +54,7 @@
       "score": 0.284,
       "price_history": [],
       "fetched_at": "2026-12-19T05:54:51Z",
-      "updated_at": "2026-12-19T11:36:49Z"
+      "updated_at": "2026-12-20T03:57:36Z"
     },
     {
       "product_id": "32286722941",
@@ -72,7 +72,7 @@
       "score": 0.2819,
       "price_history": [],
       "fetched_at": "2026-12-19T05:54:51Z",
-      "updated_at": "2026-12-19T11:36:49Z"
+      "updated_at": "2026-12-20T03:57:36Z"
     },
     {
       "product_id": "1005010786413625",
@@ -90,7 +90,7 @@
       "score": 0.265,
       "price_history": [],
       "fetched_at": "2026-12-19T05:54:52Z",
-      "updated_at": "2026-12-19T11:36:49Z"
+      "updated_at": "2026-12-20T03:57:36Z"
     },
     {
       "product_id": "1005006110617990",
@@ -108,7 +108,7 @@
       "score": 0.2546,
       "price_history": [],
       "fetched_at": "2026-12-19T05:54:53Z",
-      "updated_at": "2026-12-19T11:36:49Z"
+      "updated_at": "2026-12-20T03:57:36Z"
     },
     {
       "product_id": "1005010382664758",
@@ -126,7 +126,7 @@
       "score": 0.2517,
       "price_history": [],
       "fetched_at": "2026-12-19T05:54:54Z",
-      "updated_at": "2026-12-19T11:36:49Z"
+      "updated_at": "2026-12-20T03:57:36Z"
     },
     {
       "product_id": "1005006998978324",
@@ -144,7 +144,7 @@
       "score": 0.2508,
       "price_history": [],
       "fetched_at": "2026-12-19T05:54:54Z",
-      "updated_at": "2026-12-19T11:36:49Z"
+      "updated_at": "2026-12-20T03:57:36Z"
     },
     {
       "product_id": "1005008772408846",
@@ -162,7 +162,7 @@
       "score": 0.2488,
       "price_history": [],
       "fetched_at": "2026-12-19T05:54:55Z",
-      "updated_at": "2026-12-19T11:36:49Z"
+      "updated_at": "2026-12-20T03:57:36Z"
     },
     {
       "product_id": "1005008088518121",
@@ -180,7 +180,7 @@
       "score": 0.2471,
       "price_history": [],
       "fetched_at": "2026-12-19T05:54:55Z",
-      "updated_at": "2026-12-19T11:36:49Z"
+      "updated_at": "2026-12-20T03:57:36Z"
     },
     {
       "product_id": "1005010451280542",
@@ -198,7 +198,7 @@
       "score": 0.2461,
       "price_history": [],
       "fetched_at": "2026-12-19T05:54:56Z",
-      "updated_at": "2026-12-19T11:36:49Z"
+      "updated_at": "2026-12-20T03:57:36Z"
     },
     {
       "product_id": "1005009049503829",
@@ -216,7 +216,7 @@
       "score": 0.2397,
       "price_history": [],
       "fetched_at": "2026-12-19T05:54:56Z",
-      "updated_at": "2026-12-19T11:36:49Z"
+      "updated_at": "2026-12-20T03:57:36Z"
     },
     {
       "product_id": "1005010051187117",
@@ -234,7 +234,7 @@
       "score": 0.2358,
       "price_history": [],
       "fetched_at": "2026-12-19T05:54:57Z",
-      "updated_at": "2026-12-19T11:36:49Z"
+      "updated_at": "2026-12-20T03:57:36Z"
     },
     {
       "product_id": "1005013498925456",
@@ -252,13 +252,13 @@
       "score": 0.2205,
       "price_history": [],
       "fetched_at": "2026-12-19T05:54:57Z",
-      "updated_at": "2026-12-19T11:36:49Z"
+      "updated_at": "2026-12-20T03:57:36Z"
     },
     {
       "product_id": "1005005477269418",
       "title": "Elastic Cotton HairBand Fashion Headbands for Women Men Solid Running Fitness Yoga Hair Bands Stretch Makeup Hair Accessories",
       "slug": "elastic-cotton-hairband-fashion-headbands-for-women-men-soli",
-      "price": "2.05",
+      "price": "2.21",
       "original_price": "2.26",
       "discount_pct": 9,
       "affiliate_url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4kij3a0WQZ2hJ2CTZOWyH5f7gDYfeZGmmzMqHt0Qo9cebAzdSfrwl5E8FfVPyfZaj9PGlzIW2mvQNVOWeeYnW0XrLrBjta16rnCBjJuRERFh4tpsiTHzQ11Jdpnk3XyLgV12SEQp1fC9oFe0dLaMYgULYfJqtA3bMs5ubm5pBuqjRZUKpN3rAfakU33cNY7MLf8upGOqS4iQlKbpchuYjmhQRivcbX0JmhAuYGwM02l5tfjF7QI7WqTnBJksngepJXFkUgeB3SCS0HheyT6tiYV4BMxx4ru6v5vOSid02Nf7SXUbtqxwCPjRT0oSFDnSdwwCKxMgd8lxggo48xhii1QyAdjUHiIhXjZVARTZ9vvXi23PB3g0ECghQxuhiGFZRHQqTnT4srtiXY4ownhcNEjkU6djkSqwVHdyV4MSVPA7mWoI13scAk2fRLHze1E4981CbOCCspCMfYjTvGq4J5x4unpPosArTrn3qmH8ljp6h8gKGx4OGrk0vK2v5aP5gvI5VcZjR2i1QYe8RTbySSt0bXVfq3LjMKgXIAJ2Kj7Ren2dKGL1xFvI5aQxt0FOkL131TXNl23bTX4m1nsHJ8a5LDKoA3xcn5V6buXRxYe1sTshdnLVfUzNl5IbOXijkUbI1OYFScj4YemsMXLJAjjcrOpbJFFiZ2rHJ1JiuU2Z52zgnaVeMJrXVrDTZcQjtjN6gGP33nhoGO",
@@ -270,7 +270,7 @@
       "score": 0.2154,
       "price_history": [],
       "fetched_at": "2026-12-19T05:54:58Z",
-      "updated_at": "2026-12-19T11:36:49Z"
+      "updated_at": "2026-12-20T03:57:36Z"
     },
     {
       "product_id": "1005012504216461",
@@ -288,7 +288,7 @@
       "score": 0.2144,
       "price_history": [],
       "fetched_at": "2026-12-19T05:54:58Z",
-      "updated_at": "2026-12-19T11:36:49Z"
+      "updated_at": "2026-12-20T03:57:36Z"
     },
     {
       "product_id": "1005008996623976",
@@ -306,13 +306,13 @@
       "score": 0.2084,
       "price_history": [],
       "fetched_at": "2026-12-19T05:54:59Z",
-      "updated_at": "2026-12-19T11:36:49Z"
+      "updated_at": "2026-12-20T03:57:36Z"
     },
     {
       "product_id": "1005013825487441",
       "title": "Original Owala 32Oz Insulated Stainless Steel Water Bottle with Straw, BPA-Free Sports Water Bottle, Great for Travel",
       "slug": "original-owala-32oz-insulated-stainless-steel-water-bottle-w",
-      "price": "5.10",
+      "price": "10.19",
       "original_price": "16.44",
       "discount_pct": 69,
       "affiliate_url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4FB85t8dkwG0bcelpW5s7T1XpfEkFQgSApBtFnYT5D9m7lrS3edchk0XUlOpAHJK5nfsIRx2V69ybOG4ErQHYaFLVzXIM4K141UjTRxJJqc4Zo140S3u2UfGO8I5DYoJUKTtHzJEq92D0C1YNmNHlHjAyfsJFajEZD6ESes2OcyDvAdreWaZEIlHQ35TKXLIgXyZFj3f6O9tNbnnWpC6h53uvSkx2z8menjCZ6KqWjdCmd14BQj3IWUqGYiwYhIkkfKc3sqqfI1utVRFKgvdePRcsS2OpDXfSWZC9vCGTEa4XBYhHBddKPHcUghqlWnnfw9psrH8MPEjLL0qxRA8FzNrjy24AVtN0ivvIHKAbvSDyXX87UNZUN00auAjWeB6ErJg12ZkHqMveh1Tz9MhUIK3rAxCSvK1Hw2Q9IXqS37y9feN4r1ei23vml3WxNs8Muz9RkgxIGKcoTa8vhtzphzi073l9xFn7UJcH21NWHF9YJ1KuD8AaXiaXMeWobLDdsiPxPWCngkrtwKzr6LNbar3Ab3ckfUSRTVGMa6fB0zHazcRJvsWN1v6QG4Cv9WQp1wv2ZzGWlAPXsR2lyDApaimtHwlbaTaaY1hJDp5cfPDz7kagKySlxDMtKfvZ41ReLl7cuhOsvUEDLmTgIDc0loNF9EI464YIyH8jLfN9VyAT84uk3diYuLaDeHeGs3wBI6dFHEaQR38d8",
@@ -324,7 +324,7 @@
       "score": 0.207,
       "price_history": [],
       "fetched_at": "2026-12-19T05:55:00Z",
-      "updated_at": "2026-12-19T11:36:49Z"
+      "updated_at": "2026-12-20T03:57:36Z"
     },
     {
       "product_id": "1005008896298252",
@@ -342,7 +342,7 @@
       "score": 0.2025,
       "price_history": [],
       "fetched_at": "2026-12-19T05:55:01Z",
-      "updated_at": "2026-12-19T11:36:49Z"
+      "updated_at": "2026-12-20T03:57:36Z"
     },
     {
       "product_id": "1005002678185982",
@@ -360,7 +360,7 @@
       "score": 0.1994,
       "price_history": [],
       "fetched_at": "2026-12-19T05:55:01Z",
-      "updated_at": "2026-12-19T11:36:49Z"
+      "updated_at": "2026-12-20T03:57:36Z"
     }
   ]
 }
