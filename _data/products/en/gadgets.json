@@ -1,6 +1,6 @@
 {
   "niche": "gadgets",
-  "updated_at": "2026-12-27T12:47:01Z",
+  "updated_at": "2026-12-27T21:56:14Z",
   "products": [
     {
       "product_id": "1005007480971055",
@@ -18,7 +18,7 @@
       "score": 0.2915,
       "price_history": [],
       "fetched_at": "2026-12-27T06:50:01Z",
-      "updated_at": "2026-12-27T12:47:01Z"
+      "updated_at": "2026-12-27T21:56:14Z"
     },
     {
       "product_id": "1005010450727651",
@@ -36,7 +36,7 @@
       "score": 0.2783,
       "price_history": [],
       "fetched_at": "2026-12-27T06:50:01Z",
-      "updated_at": "2026-12-27T12:47:01Z"
+      "updated_at": "2026-12-27T21:56:14Z"
     },
     {
       "product_id": "1005002653094153",
@@ -54,7 +54,7 @@
       "score": 0.2741,
       "price_history": [],
       "fetched_at": "2026-12-27T06:50:02Z",
-      "updated_at": "2026-12-27T12:47:01Z"
+      "updated_at": "2026-12-27T21:56:14Z"
     },
     {
       "product_id": "1005010253348075",
@@ -72,7 +72,7 @@
       "score": 0.2579,
       "price_history": [],
       "fetched_at": "2026-12-27T06:50:02Z",
-      "updated_at": "2026-12-27T12:47:01Z"
+      "updated_at": "2026-12-27T21:56:14Z"
     },
     {
       "product_id": "1005013234191108",
@@ -90,7 +90,7 @@
       "score": 0.2531,
       "price_history": [],
       "fetched_at": "2026-12-27T06:50:02Z",
-      "updated_at": "2026-12-27T12:47:01Z"
+      "updated_at": "2026-12-27T21:56:14Z"
     },
     {
       "product_id": "1005013344125205",
@@ -108,7 +108,7 @@
       "score": 0.251,
       "price_history": [],
       "fetched_at": "2026-12-27T06:50:03Z",
-      "updated_at": "2026-12-27T12:47:01Z"
+      "updated_at": "2026-12-27T21:56:14Z"
     },
     {
       "product_id": "1005013367382846",
@@ -126,7 +126,7 @@
       "score": 0.2502,
       "price_history": [],
       "fetched_at": "2026-12-27T06:50:03Z",
-      "updated_at": "2026-12-27T12:47:01Z"
+      "updated_at": "2026-12-27T21:56:14Z"
     },
     {
       "product_id": "1005012905283016",
@@ -144,7 +144,7 @@
       "score": 0.2501,
       "price_history": [],
       "fetched_at": "2026-12-27T06:50:04Z",
-      "updated_at": "2026-12-27T12:47:01Z"
+      "updated_at": "2026-12-27T21:56:14Z"
     },
     {
       "product_id": "1005012379322891",
@@ -162,7 +162,7 @@
       "score": 0.25,
       "price_history": [],
       "fetched_at": "2026-12-27T06:50:04Z",
-      "updated_at": "2026-12-27T12:47:01Z"
+      "updated_at": "2026-12-27T21:56:14Z"
     },
     {
       "product_id": "1005013163634531",
@@ -180,7 +180,7 @@
       "score": 0.2469,
       "price_history": [],
       "fetched_at": "2026-12-27T06:50:04Z",
-      "updated_at": "2026-12-27T12:47:01Z"
+      "updated_at": "2026-12-27T21:56:14Z"
     },
     {
       "product_id": "1005001634072492",
@@ -198,7 +198,7 @@
       "score": 0.2413,
       "price_history": [],
       "fetched_at": "2026-12-27T06:50:05Z",
-      "updated_at": "2026-12-27T12:47:01Z"
+      "updated_at": "2026-12-27T21:56:14Z"
     },
     {
       "product_id": "1005013783748250",
@@ -234,7 +234,7 @@
       "score": 0.231,
       "price_history": [],
       "fetched_at": "2026-12-27T06:50:06Z",
-      "updated_at": "2026-12-27T12:47:01Z"
+      "updated_at": "2026-12-27T21:56:14Z"
     },
     {
       "product_id": "1005013273281150",
@@ -252,7 +252,7 @@
       "score": 0.2267,
       "price_history": [],
       "fetched_at": "2026-12-27T06:50:06Z",
-      "updated_at": "2026-12-27T12:47:01Z"
+      "updated_at": "2026-12-27T21:56:14Z"
     },
     {
       "product_id": "1005013857137635",
@@ -270,13 +270,13 @@
       "score": 0.225,
       "price_history": [],
       "fetched_at": "2026-12-27T06:50:07Z",
-      "updated_at": "2026-12-27T12:47:01Z"
+      "updated_at": "2026-12-27T21:56:14Z"
     },
     {
       "product_id": "1005013857209551",
       "title": "[Nice] 20000mAh Fast Charging Mini Built in Cable Power Bank",
       "slug": "nice-20000mah-fast-charging-mini-built-in-cable-power-bank",
-      "price": "9.79",
+      "price": "19.57",
       "original_price": "39.13",
       "discount_pct": 75,
       "affiliate_url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4EfLWqIWPIJdnateyOtu46UnqTEWvJFDiqqn2uOdkH79YkQGdEdlr9lJ5yd1IvrbtWgVKf88TD6vVkfOMZcGfKhQIXD4HvZBkdR2W1EZWKygb41ucBWnZ7kwdBxfsowLw0Cko3meAoFNK5eG0bqB6IpvePZfPADhnTNuvJRttWxs5hFie5G5JHmVGuVe9FepQvV9PAr6r89CskyNPUKLtKNV0pCvDOcS17gu9QbaskzcIdx55WRfJOTjPqOmVdLA6NvX0JvRUnuhz6kx5eCZlEQI64CAQBbhjWEb9UBty2STx07t2FYKugwzdXR5yW0d4n23slk2wIH2l0KN0zOfVi1SlvhfHao6aj0ozldSeqCIYMPo5EwzTSHZ9unZVkmzrSvrZY1hQwqv9KtAS2wlmBdm7hzhNubr1lPMwbNzLqCPcyR97rMJHhkTHfnYXgq8bm61OC2OpSS9yRkciZTpXe6Fed7WvygtaBSdXRbWFVRY6Mai1H7zvPL0wSiMnxUxmNAKFBW6L55ivtEFqsmF6Ak4Z2VjmTx1z7zatvSstDLb7sWkZYaILz1cP7P5VOxzUcKGVxMBWRYsvTVzLFT96KQ8r8TspPKBcBDlAPkgtTZlwyhABILHQANz1CDJyhg38KES4bVX5udngODxqxzeKRSykUgdDgs1PEJ9H5ZlVh9ouOD8tM60fXdgIdN9SH2revtwJaWJRP6MAq",
@@ -288,7 +288,7 @@
       "score": 0.225,
       "price_history": [],
       "fetched_at": "2026-12-27T06:50:07Z",
-      "updated_at": "2026-12-27T12:47:01Z"
+      "updated_at": "2026-12-27T21:56:14Z"
     },
     {
       "product_id": "1005004204383810",
@@ -306,7 +306,7 @@
       "score": 0.2097,
       "price_history": [],
       "fetched_at": "2026-12-27T06:50:08Z",
-      "updated_at": "2026-12-27T12:47:01Z"
+      "updated_at": "2026-12-27T21:56:14Z"
     },
     {
       "product_id": "1005013870746694",
@@ -324,7 +324,7 @@
       "score": 0.195,
       "price_history": [],
       "fetched_at": "2026-12-27T06:50:08Z",
-      "updated_at": "2026-12-27T12:47:01Z"
+      "updated_at": "2026-12-27T21:56:14Z"
     },
     {
       "product_id": "1005013870662870",
@@ -342,7 +342,7 @@
       "score": 0.195,
       "price_history": [],
       "fetched_at": "2026-12-27T06:50:09Z",
-      "updated_at": "2026-12-27T12:47:01Z"
+      "updated_at": "2026-12-27T21:56:14Z"
     },
     {
       "product_id": "1005012702483085",
@@ -360,7 +360,7 @@
       "score": 0.1928,
       "price_history": [],
       "fetched_at": "2026-12-27T06:50:09Z",
-      "updated_at": "2026-12-27T12:47:01Z"
+      "updated_at": "2026-12-27T21:56:14Z"
     }
   ]
 }
