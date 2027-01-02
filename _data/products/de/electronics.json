@@ -1,6 +1,6 @@
 {
   "niche": "electronics",
-  "updated_at": "2027-01-01T07:51:05Z",
+  "updated_at": "2027-01-02T07:28:02Z",
   "products": [
     {
       "product_id": "1005013167640051",
@@ -17,8 +17,8 @@
       "sales_volume": 1,
       "score": 0.3191,
       "price_history": [],
-      "fetched_at": "2027-01-01T07:50:54Z",
-      "updated_at": "2027-01-01T07:50:54Z"
+      "fetched_at": "2027-01-02T07:27:52Z",
+      "updated_at": "2027-01-02T07:27:52Z"
     },
     {
       "product_id": "1005012356536964",
@@ -35,8 +35,8 @@
       "sales_volume": 2,
       "score": 0.3102,
       "price_history": [],
-      "fetched_at": "2027-01-01T07:50:54Z",
-      "updated_at": "2027-01-01T07:50:54Z"
+      "fetched_at": "2027-01-02T07:27:53Z",
+      "updated_at": "2027-01-02T07:27:53Z"
     },
     {
       "product_id": "1005007480971055",
@@ -53,8 +53,8 @@
       "sales_volume": 454,
       "score": 0.3096,
       "price_history": [],
-      "fetched_at": "2027-01-01T07:50:55Z",
-      "updated_at": "2027-01-01T07:50:55Z"
+      "fetched_at": "2027-01-02T07:27:53Z",
+      "updated_at": "2027-01-02T07:27:53Z"
     },
     {
       "product_id": "1005010617533509",
@@ -71,8 +71,8 @@
       "sales_volume": 60,
       "score": 0.2983,
       "price_history": [],
-      "fetched_at": "2027-01-01T07:50:55Z",
-      "updated_at": "2027-01-01T07:50:55Z"
+      "fetched_at": "2027-01-02T07:27:54Z",
+      "updated_at": "2027-01-02T07:27:54Z"
     },
     {
       "product_id": "1005012852071783",
@@ -89,8 +89,8 @@
       "sales_volume": 44,
       "score": 0.2703,
       "price_history": [],
-      "fetched_at": "2027-01-01T07:50:56Z",
-      "updated_at": "2027-01-01T07:50:56Z"
+      "fetched_at": "2027-01-02T07:27:54Z",
+      "updated_at": "2027-01-02T07:27:54Z"
     },
     {
       "product_id": "1005006460425214",
@@ -107,8 +107,8 @@
       "sales_volume": 7,
       "score": 0.2628,
       "price_history": [],
-      "fetched_at": "2027-01-01T07:50:56Z",
-      "updated_at": "2027-01-01T07:50:56Z"
+      "fetched_at": "2027-01-02T07:27:55Z",
+      "updated_at": "2027-01-02T07:27:55Z"
     },
     {
       "product_id": "1005010253348075",
@@ -125,8 +125,8 @@
       "sales_volume": 19,
       "score": 0.2583,
       "price_history": [],
-      "fetched_at": "2027-01-01T07:50:57Z",
-      "updated_at": "2027-01-01T07:50:57Z"
+      "fetched_at": "2027-01-02T07:27:55Z",
+      "updated_at": "2027-01-02T07:27:55Z"
     },
     {
       "product_id": "1005013234191108",
@@ -143,8 +143,8 @@
       "sales_volume": 27,
       "score": 0.2532,
       "price_history": [],
-      "fetched_at": "2027-01-01T07:50:57Z",
-      "updated_at": "2027-01-01T07:50:57Z"
+      "fetched_at": "2027-01-02T07:27:56Z",
+      "updated_at": "2027-01-02T07:27:56Z"
     },
     {
       "product_id": "1005012571471772",
@@ -161,8 +161,8 @@
       "sales_volume": 17,
       "score": 0.252,
       "price_history": [],
-      "fetched_at": "2027-01-01T07:50:58Z",
-      "updated_at": "2027-01-01T07:50:58Z"
+      "fetched_at": "2027-01-02T07:27:56Z",
+      "updated_at": "2027-01-02T07:27:56Z"
     },
     {
       "product_id": "1005011812151458",
@@ -179,8 +179,8 @@
       "sales_volume": 47,
       "score": 0.2509,
       "price_history": [],
-      "fetched_at": "2027-01-01T07:50:59Z",
-      "updated_at": "2027-01-01T07:50:59Z"
+      "fetched_at": "2027-01-02T07:27:57Z",
+      "updated_at": "2027-01-02T07:27:57Z"
     },
     {
       "product_id": "1005012968512484",
@@ -197,8 +197,8 @@
       "sales_volume": 4,
       "score": 0.2505,
       "price_history": [],
-      "fetched_at": "2027-01-01T07:50:59Z",
-      "updated_at": "2027-01-01T07:50:59Z"
+      "fetched_at": "2027-01-02T07:27:57Z",
+      "updated_at": "2027-01-02T07:27:57Z"
     },
     {
       "product_id": "1005012905283016",
@@ -215,8 +215,8 @@
       "sales_volume": 1,
       "score": 0.2501,
       "price_history": [],
-      "fetched_at": "2027-01-01T07:51:00Z",
-      "updated_at": "2027-01-01T07:51:00Z"
+      "fetched_at": "2027-01-02T07:27:58Z",
+      "updated_at": "2027-01-02T07:27:58Z"
     },
     {
       "product_id": "1005012656261973",
@@ -233,8 +233,8 @@
       "sales_volume": 31,
       "score": 0.2337,
       "price_history": [],
-      "fetched_at": "2027-01-01T07:51:01Z",
-      "updated_at": "2027-01-01T07:51:01Z"
+      "fetched_at": "2027-01-02T07:27:58Z",
+      "updated_at": "2027-01-02T07:27:58Z"
     },
     {
       "product_id": "1005006779664431",
@@ -251,8 +251,8 @@
       "sales_volume": 15,
       "score": 0.2308,
       "price_history": [],
-      "fetched_at": "2027-01-01T07:51:02Z",
-      "updated_at": "2027-01-01T07:51:02Z"
+      "fetched_at": "2027-01-02T07:27:59Z",
+      "updated_at": "2027-01-02T07:27:59Z"
     },
     {
       "product_id": "1005009949907696",
@@ -269,8 +269,8 @@
       "sales_volume": 2,
       "score": 0.2262,
       "price_history": [],
-      "fetched_at": "2027-01-01T07:51:02Z",
-      "updated_at": "2027-01-01T07:51:02Z"
+      "fetched_at": "2027-01-02T07:27:59Z",
+      "updated_at": "2027-01-02T07:27:59Z"
     },
     {
       "product_id": "1005013588863907",
@@ -287,8 +287,8 @@
       "sales_volume": 0,
       "score": 0.222,
       "price_history": [],
-      "fetched_at": "2027-01-01T07:51:02Z",
-      "updated_at": "2027-01-01T07:51:02Z"
+      "fetched_at": "2027-01-02T07:28:00Z",
+      "updated_at": "2027-01-02T07:28:00Z"
     },
     {
       "product_id": "1005012286401101",
@@ -305,8 +305,8 @@
       "sales_volume": 0,
       "score": 0.21,
       "price_history": [],
-      "fetched_at": "2027-01-01T07:51:03Z",
-      "updated_at": "2027-01-01T07:51:03Z"
+      "fetched_at": "2027-01-02T07:28:00Z",
+      "updated_at": "2027-01-02T07:28:00Z"
     },
     {
       "product_id": "33004560102",
@@ -323,8 +323,8 @@
       "sales_volume": 5,
       "score": 0.1816,
       "price_history": [],
-      "fetched_at": "2027-01-01T07:51:04Z",
-      "updated_at": "2027-01-01T07:51:04Z"
+      "fetched_at": "2027-01-02T07:28:01Z",
+      "updated_at": "2027-01-02T07:28:01Z"
     },
     {
       "product_id": "1005010537643071",
@@ -341,26 +341,26 @@
       "sales_volume": 4,
       "score": 0.1785,
       "price_history": [],
-      "fetched_at": "2027-01-01T07:51:05Z",
-      "updated_at": "2027-01-01T07:51:05Z"
+      "fetched_at": "2027-01-02T07:28:01Z",
+      "updated_at": "2027-01-02T07:28:01Z"
     },
     {
-      "product_id": "1005009750287611",
-      "title": "1PCS For JBL Xtreme 4 Xtreme4 GG Type-C USB Charge Port Socket USB Jack Power Supply Board Connector",
-      "slug": "1pcs-for-jbl-xtreme-4-xtreme4-gg-type-c-usb-charge-port-sock",
-      "price": 24.53,
-      "original_price": 31.05,
-      "discount_pct": 21,
-      "affiliate_url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4Eg6rH90s38xvsqK6IauLV2VFmt81rg3ICI9tjw6Dz69w17chnYBbiPEL9qiuk7BzMkM6nVxCNzjg4Uouq5NTnP4oPe39AJKiXHdMwW3g5egrLtOEgDFtRy2czdGVTR4pOc6DmNFpGEAzcnglsXqVKquZlepor3dmvILAiofjo4ASiHv45yGPrLFg4hK3fqjB1Bl1DdcZSKu6RAQ06o91IWIzjMjUbLKcQ7SvQZeFSjTXB4eKCFkPLOZy3NHXKJaZT0HwCjt0H6FgqK4kzBJUhMWFyGmaRjrDxXDDdJViliMSxtrwDQG3jpLSSsiMWPFMUh6fV7TlyjhQRZyACTRa6Yp8qAZ6gBCscuBT7ZooIIqf099m7ckwISBZUqUiIZcVeP1ZoTxmz9SPE5oVwMNdmVdN4TxFZow5XO4cP74kyouj8PWMFkPVzW0P0BRErK6pRLwxVavwIr3kvgvchqav3NCEuBNWj4ir1aCpQiWC5vEmdeLOTcc8UqK0UZRPI7fJkReDstKpQTAGoWavkA0JVfd4rjrXaGPLK8FYrof7kPRWKdMJPjm7PUyV5tBroSAFoqoHmd59IOakiLOiT4EussRxDyYxgtbhRNJhp733zkQioJKNzGxITwOVK3DUIxWh0Qh9qmQeBla1MVErgbfxPixdUw0QQ1ISM8eMY0naao220buh7ROh2LhijBa4W8XW7mSQPjDrWSBgQ",
-      "image_url": "https://res.cloudinary.com/drqhad1h1/image/upload/v1798789865/products/1005009750287611.webp",
+      "product_id": "1005012327079554",
+      "title": "BIGTREETECH Panda Status P2 Smart LED Light Strip For Bambu Lab P2S/X2D 3D Printer RGB Light Bar Real-Time Print Status Warning",
+      "slug": "bigtreetech-panda-status-p2-smart-led-light-strip-for-bambu-",
+      "price": 30.35,
+      "original_price": 37.94,
+      "discount_pct": 20,
+      "affiliate_url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mVgopLpDHfzfJIKpaMGMRazWDYgRPS0PF73YY9gM99DEw4Maa301xFJ4tC8XA2mXiI4KKiA7QG5QkiZWNtd4d2JlAJX9ueS700pKUXFxcJtT9yZGClJGqzpYVZc6m5hMu11ySJbZXH1zK4IRsQ0U7j0i4P876Ks5Es0GW89zBrVGtZqkEcrNSt0xXTfFZ0W5KAEY0rCYC1BLWflytyz8XB4mtXnkdb13QNV6B9iFzGlPRA1yjuITrdR7ORDkO9JSNoH7KLKbTYkDj1DDVVmICvSAgxKvZmYXDYU5nx25qtWkk2j3MuVlYX3L5m7tU9WgVqERdbMFJDooVrFTk5odKI4ZdURvBpYOL3Wpvdd02S6g4Uc7fE14ubZv55zQKqccOiQH5UFr868WbGG9SMesVZLxp4Rc2nxvS9e1eUJOLMM4mnAzaENFkib9OelLQ77yxsUjVFHuLtMS84IVp6LL995XuIF2UIhnZGfKr6NcqUqrdr87gL4yecN1GF8ZRNh3tIfMRidm7YPRLkGDl7MS8owOwOX2MXdnLv2lOnjf6ADAxlHmX1zxKNh3cc6YUBtcRi4qNqRKuMlaJs5j7EDGaKQmyZfQEzIXu5ar6HJZg7wu7OIrUgwFdnvPUGYxIuZH8V9beC8qr0CrIDetcXiABpu6H3IQr4qLz0jh72GMkfnnUcLotIBhjqSoyLrnoKQmlb39xrkzvpV3m",
+      "image_url": "https://res.cloudinary.com/drqhad1h1/image/upload/v1798443695/products/1005012327079554.webp",
       "category": "electronics",
-      "rating": 4.7,
-      "reviews_count": 67,
-      "sales_volume": 67,
-      "score": 0.1657,
+      "rating": 5.0,
+      "reviews_count": 117,
+      "sales_volume": 117,
+      "score": 0.174,
       "price_history": [],
-      "fetched_at": "2027-01-01T07:51:05Z",
-      "updated_at": "2027-01-01T07:51:05Z"
+      "fetched_at": "2027-01-02T07:28:02Z",
+      "updated_at": "2027-01-02T07:28:02Z"
     }
   ]
 }
