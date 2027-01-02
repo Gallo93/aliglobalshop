@@ -1,7 +1,20 @@
 {
-  "updated_at": "2027-01-02T03:07:54Z",
-  "expires_at": "2027-01-02T04:07:49Z",
+  "updated_at": "2027-01-02T11:08:53Z",
+  "expires_at": "2027-01-02T12:08:48Z",
   "products": [
+    {
+      "product_id": "1005010617533509",
+      "title": "Airpods 5 1/2 Trendy Universal 5 4 3 2 5 Pro 3  Pro 2 Pro  Stereo Shark Backpack Bluetooth Earphone Protector Case",
+      "slug": "airpods-5-12-trendy-universal-5-4-3-2-5-pro-3-pro-2-pro-ster",
+      "price": "9.34",
+      "original_price": "29.20",
+      "discount_pct": 68,
+      "affiliate_url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4EvPykA4lkRcu4sy8mifinKs5UjoCMIw3v5bGyPBs7PHmtPMrdaRsp4lmUXHI16e3d3Rk7zzjghAzGsALGQccLaaUX67YDyYIhY9E6LcCSwqDuGrGfpqvGgsHHlNRUAfmOepvIXk9TjAi6rCr0Py67BFPcqk3PVO2JpqXuQQ9KcidysnrPfTb0LyW4eW0py63jUuDSg3guwxAVtt9xZj194Mtlg0wgfEeo5xjmFAKiAXbZASRhK0pFrDtWTT5vlVtYy6J05RoSDrnwl0srQBCLVQfoJVJcMoT9UrifG6SNvXPKpp1ZWCDdmyebpIq8f394i66ArZlxvKHRh1rAKB50x55wjoLFEuwR3bmCKnp1FrPlcclABllUjm7PkdMpp3OJTKu07Vcy6ZGLhVOYL5bQhfVRnKFMUTmK1zE7TuSrToFnvGiQjbWZJUetbcSpvoifbXAITHwWBInqngqotbLxKJnxidGd0nTyQDTy7Y10oPn1e19WSOyGPXfdCQ0YTvQf4IFgt41bFzbBA3OPu8y7U5kuEmu2h07YsxtiksLPzhnYmIzfNVlq4S923jyKkLpgJSfKLwb2UYhh5oMpeIQwz4jmiOb3z9U58o9XsVnhr6kKWmcyxfMei0vYvsRoGp7gHIe39I5NMu2ZvB5PRfP2cIj0bvYvZISp9tSiPikbGQPLLyk7T8SamCRPBmjyvcPZVPBDEF9VqkwA",
+      "image_url": "https://res.cloudinary.com/drqhad1h1/image/upload/v1798386902/flash-sale/1005010617533509.webp",
+      "rating": 4.4,
+      "reviews_count": 62,
+      "expires_at": "2027-01-02T12:08:48Z"
+    },
     {
       "product_id": "1005013754399273",
       "title": "Military Dual-Band GPS Smart Watch Outdoor Compass 5ATM Swim IP68 Waterproof Bluetooth Call Heart Rate Sport Tracking SmartWatch",
@@ -9,24 +22,24 @@
       "price": "64.61",
       "original_price": "191.93",
       "discount_pct": 66,
-      "affiliate_url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mSIq95NkNR1T44mUYVWAaM0ZdnZa4h9fLJ7O6t9ocDpAHw0tTHCLcwzOkJpPm4RVcvN94pWhtqZOt0k8Gtyso0BqbUsBIlO1XLULrww4dxYESrX1xS3DKRuLTBdjwn9kn4XYvGqffIJzWNeiF1qSyIJDjustb82CoflWcdM23NErte8mVoSLY5DWtLgNeWSXDJbZLDRiKshoE1rsT8HhRaibltBnIHDevkabYqBlKOrouDJSY8ISHUf0nemIbosD9yS6pGpuAVX9vOKi2q0WrBAQo22PtVFzoGos3svkmdeUx9eIzKYho8QFGzVTst08HaXhlhreLeOF7hkutReBjsnqsfvbiNGFTrsGEtcyaX4tUUGwzhTICX6AFLSExHwp66v2gPHDWyiKdpzcLXapSpvIk8JSUyJLpR4S2q2l1ooHUZuPYRVrJhfJYs6MJLbv2LcTrURgMvu4RxPIblgs25inPqn63QduSSPalxBWfns9pA0CxFA6YN3gkwYYrZsBJNVIrgvVUdb2h3zPIAX9n3OJjExAWLwxhyDnzrQpgCnF5mItmhbCkUPtLbbPF1jsgZxekQpYDeNf6Q5AHti8WY758NJkJ7PmITyrFCyrn3lQA1Zj8SLG1EG5IL4ULUFgamVVkTLNcN2Qs13PYXXqX1PiibSZrmoL3GwEM9qfFzslhGSHXakakzN6kpkumJt5WqtkoeWDSmgOY",
+      "affiliate_url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mSIq95NkNR1T44mUYVWAaM0ZdnZa4h9fLJ7O6t9ocDpAHw0tTHCLcwzOkJpPm4RVcvN94pWhtqZOt0k8Gtyso0BqbUsBIlO1XLULrww4dxYESrX1xS3DKRuLTBdjwn9kn4XYvGqffIJzWNeiF1qSyIJDjustb82CoflWcdM23NErte8mVoSLY5DWtLgNeWSXDJbZLDRiKshoE1rsT8HhRaibltBnIHDevkabYqBlKOrouDJSY8ISHUf0nemIbosD9y1lWcY0PzmshEo2knQwX9avKXzyEJAg4RdvYbxz5u4zqKivTUrAcp7G1fnbkIR18DBy8jgnVXO5E5f4NhTmMQesgRSGUhWoh9zPpbVgNVvC1JpUR96lLnziiD4i05D0h5ldDHcHSvBd8J7toEXxltS0CdHxYHz3a7xAgk3noNNNbkkm2NtZiVnTgaMT9JLeYV3WqsZi1krMQc8V3bgPWCA0l2I0y5RyaywtIh3ktea8KMHsqC5WwsJURA5A8MGFcMUPN2JJQJObxdG33twUdwSxcwJBOwWOPl90iKrNZD5LcOEjZrQ37NClhJ13lNpcjjlt2qb12RCZ67r9OgxDjIvurSqIUjxq5vzcrzW8wo009nfA74HC5DSGWGZmi5jK7jbppTG2bohOdAW6HgbdczG5E76hXUf8YR4mPXKUa8AP9oWvq5sisNlPx6uhDjadE6Upo1bs84zhE",
       "image_url": "https://res.cloudinary.com/drqhad1h1/image/upload/v1797476660/flash-sale/1005013754399273.webp",
       "rating": 5.0,
       "reviews_count": 1,
-      "expires_at": "2027-01-02T04:07:49Z"
+      "expires_at": "2027-01-02T12:08:48Z"
     },
     {
-      "product_id": "1005013800985193",
-      "title": "Hello Cute Kityt Dumpling Shape Silicone Earphone Case Protective Cover With Pendant For AirPods Wireless Bluetooth Earbuds",
-      "slug": "hello-cute-kityt-dumpling-shape-silicone-earphone-case-prote",
-      "price": "5.65",
-      "original_price": "12.41",
-      "discount_pct": 54,
-      "affiliate_url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4EAkYuGDZleac9fesdcNl42uaKuph51PZAzdyAnyJsXdZHJDcJzZLnNaXfzLV7l5BTvY9meVWUa87ZI5CHOCEc2jGNkSRHytlyw5OQ2g1qSOmyOSYNe5twL64FokvjPdFbRO53SWQJKJkqSh7zCFBekGM86bRrwnXedst0XPofPL5TQvCwiMUu3xmOCCqrllcQNv6Zp7Iq0XRXu0mL20cg69tf0ys9FMQvkXeBci5sDkhCxdBhEsXNRqsep5gPt150z8FYHHZGqUxefGG7uallkS9b14QTj05c6KleNbhBnDcmXXFNa4SE2rweZ1q0YUrS3cfWW6jzlHACX4tLiQKd1OV7FBa3FmPlAxNpD3sIaws3OKgdOCq1kSnh8434wjsDSKUCP3AdxW9UhRLpJ8vRiNzIjunr1O1JhGiPsRFFYnonShdy9vgC8KxgAEg46hT0JPqnpoB9xqnbOGDPwWsyGhJvzL7XoylCHBEVy9Nhi3ft1tsHjh8C5PGwdEeZTgTxfHm9lzjen9GwypqWZwyztloWvHllqMeri33qj3mL5m0koXeAshgF3oWNiCF2Pq7lozKnv0kHO9u26hHdn7gSSfJ6ak7RNsurKMPtZhsuehcDcRgWmiBXxHQbVOenOcnQb5hPQrXQfX6oP9ny6fkzd2WYu6U0Ureg9vv9DqKO00kuwKWGps0ZQxEWSRetnOhnNnjr90t9lE1I",
-      "image_url": "https://res.cloudinary.com/drqhad1h1/image/upload/v1797793609/flash-sale/1005013800985193.webp",
-      "rating": 0.0,
-      "reviews_count": 5,
-      "expires_at": "2027-01-02T04:07:49Z"
+      "product_id": "1005012852071783",
+      "title": "2026 Years Original Player Speaker Battery For JBL Xtreme Boombox Clip Charge Flip Pulse 6 5 4 3 2 1 G03 Link 10 20 Bateria",
+      "slug": "2026-years-original-player-speaker-battery-for-jbl-xtreme-bo",
+      "price": "11.40",
+      "original_price": "25.32",
+      "discount_pct": 55,
+      "affiliate_url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4EJsGhrxIpBYvSMuPhvSasnH22RJLQW8HFDMyktG12CxnXXkNE979dooOiDwhvU35KBFEX2rzAp4tYoFaGSIejBciOUcdWUi376jdW2lzR9rfm1LA4sA7dUBpBrxHHnFoxliOVDUsfmzqrP31PbfxuAyIVzcZwxhRmWzTyISyeqFJZGvTV3MZbpPUpQkSxfMH7i3OMlEAO4NYvlm3Juo52CmFs5CqyMWvyqG1WML87iKwJy8VtNbiZR8SKNO03oKytH047NfsjsDXtAmXDSU4yHkylNMbg8mkoJ82Ukhr4GtIxKSTkIFL14gXhCjJkhoh7s7hOmSLDk6yQML7nDcTmkkoGCv8Ia1VRTZSzAIzoVIfVH2VwzFnYKcDxWz7CKmFPHfi1Sw2d7pelWAS8bi7d36TTW6hFmEuXdgTgY8ZdidpeoS54IwKigTzjoKehHTGd3YBO3vduphibsnj24JiD2zqtgrVStcLcquZE1dfqAXV7TQhiXxMt1kr4cAoMIRKzidH0xI8IWRsxDSuTtPyDLmNzUFW9acNe0tgOwEVCNDz9anDHMkQI9zReYK2asheRNsEMStmFdXE6qHmm4SNFTtA4dkdTSc6fjcOyT1wYAFgj8Uimzkp4v3uFNRx7LR7OqQsLqFZRyNs53o6ZfVvqsGYfuLldK2Ptqgi059XxBjtGRHayojhEbUgBo9ZWzFBR4eczTQNbtf8L",
+      "image_url": "https://res.cloudinary.com/drqhad1h1/image/upload/v1796605289/flash-sale/1005012852071783.webp",
+      "rating": 5.0,
+      "reviews_count": 44,
+      "expires_at": "2027-01-02T12:08:48Z"
     },
     {
       "product_id": "1005006460425214",
@@ -35,11 +48,11 @@
       "price": "20.23",
       "original_price": "43.98",
       "discount_pct": 54,
-      "affiliate_url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4nwUK1bEu52Qz5BKk4YNwOhf5kBGdm5DGeWqy0ZZWdhDysO7mkf5PGEwAS9ab3LqZko76qit5YqOc0MeJa9HjdLBF0pDrJ9DM2J7MUDovdS0Hl3NtBAwnmw985tMuFCqWO3VmyNIp7Y3f0hBbKGOhKwx56u3rxYUDwmuuX7xbOgcsQr0SgyXsmEC8DE6LEMwz2MH89N6J5bkf2zwOzLy5SzHbY846bEIZXodJO1YIoa8eqtamZiT1LSojcdWXPJkofNWTgZXFGwxb0howT4YhuRLmFK6CDPdxqv0fZw2pJksJiTQPgvbEBZfwCPQlglBrKOoUs1seUTEo5sKjA2o1qn0Di9oMXQQIJzEl6yaRAyJopy7O1n7hbApwf9srmpz7ynCCxsbsuJ7rH5PtNAvI8zbqJLJp85rSgMpQZYzmb0bubYsGNQezgWSdNfP8REU0nZIi5LMdyqdV5qPU0AkTVfWzdKLH2YPYKypuV4iiIfyl3UP2gM6xo0YsIqYp0ZwpNEnf1gAMwLGxbnEthRfeSTchVuTgjlDN9E1P1wWCXA9AldEKVszSoKE8bIZIqvShxagyKFfdDWPfsZXhlm3TL3g8vYS3hYfVf8OKpflMqzEJlSPE4Nz4mto6GyJEn4m3er4ulFdogGVnpH9UJ2cHj8SYxSy3pxJVFqjYJgqyMRY4zEkOYRWT2TnIjK7QyKq1aqfKODrgk9KVA",
+      "affiliate_url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4nwUK1bEu52Qz5BKk4YNwOhf5kBGdm5DGeWqy0ZZWdhDysO7mkf5PGEwAS9ab3LqZko76qit5YqOc0MeJa9HjdLBF0pDrJ9DM2J7MUDovdS0Hl3NtBAwnmw985tMuFCqWO3VmyNIp7Y3f0hBbKGOhKwx56u3rxYUDwmuuX7xbOgcsQr0SgyXsmEC8DE6LEMwz2MH89N6J5bkf2zwOzLy5SzHbY846bEIZXodJO1YIoa8eqtamZiT1LSojcdWXPJkofNS8jCQocswXqpsNgquKYm9I7SB4XcEv3T6o1I6ljbtOrXWzhPz8e57QxGWWVy6ihXAWD5NcvuUgt7jJRfmIk5OkHXPYEy0gDgmFalwvzn4o2AsFWzufbqZ39EG7SJKn2uwWNmdmfIVw6ZwDwrWhGEbveJco60DKCOoQLPEafrdvDsMXbQYba3cSMuX99S21xgfa0XS1Tuztep1U39xEi3mL9l6Rsm76WX9unqlFwewqERKHsJSLdi82cG7Xep4c14cqsggvsG0oV5bfLd4dNR982OdHldOlClqxq14e6umNwo5c2RKPpXfBUYzpG3SCmxVUYZqVMzrVIV1ynjf23w0Ieig2okdPeg4MADDqIYKFa5J68U4dNJ7mZbJGD9mpFPdTJhaeBvVrlb9H8y6j1pnK0rh67TueEwwcoj1FmnQwe9W5RaXX58P2cbPew23bg9WisdeUfCYJa",
       "image_url": "https://res.cloudinary.com/drqhad1h1/image/upload/v1796582382/flash-sale/1005006460425214.webp",
       "rating": 5.0,
       "reviews_count": 7,
-      "expires_at": "2027-01-02T04:07:49Z"
+      "expires_at": "2027-01-02T12:08:48Z"
     },
     {
       "product_id": "1005013583851426",
@@ -48,37 +61,37 @@
       "price": "30.69",
       "original_price": "66.72",
       "discount_pct": 54,
-      "affiliate_url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4FkixYaR1tIaA5NDuifIy1rUXg80TErhE3e9obflDdvxFlUhSEsJCMaI7ybq4S7yaCngRxS0qtdOxhGaXwMRbuLI4fHZvmOs87S1KH7Sg7p6pCsi5pFVCSq51bollbm54nh3g4jzRm6d4okhY4SMLV3fDazOGrgaNSjM528aMStnam7As4znC4P5vpp6gFibmaHOIPCjNE70rttS7TZdvOMwLoAxaI2VWIHM1bTIRudqz88SG4YTEIagnsPUTOge62diNNyfFUDDZeuJFcm0TypfldZyXAr03F6WNlEnf1bIcx3KuETpN3izcXTwcvSHcLmwqmh7ndByLLzEmSi49yRzReUKVVHdG9F2mQ15oZvQdFrBSsqi2xVY2fZSUlKz73TkImssvBh1FbkNvGPMRvJNrug4e1lvx21oqRYlxEXTGERdSz7cO7mqhT08lnzP0M7cAMGzetSOFXEAGJgDqv3wxNKhgnugVltgkJxXnbqheITmZMDh0f0p5NhVaZSoDdRftp8rfRsXCJfskerkEnQwbuB9kHwidIhafG4hrNqCgsojm550OOlULjJUi60Pd4kpjRLqhQ2Sut8eaDLwPdHgwZo1BJV0LeaOPdngMs03tvwR7co4Kz8x5coMn2IZ2WvFaaLA2J4UtE493twjBDG1Ftx9xG5m1tAJgZSQjTMd4q5fdR1OjjGnp5MotbOyzFkf0LwD6yto9O",
+      "affiliate_url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4FkixYaR1tIaA5NDuifIy1rUXg80TErhE3e9obflDdvxFlUhSEsJCMaI7ybq4S7yaCngRxS0qtdOxhGaXwMRbuLI4fHZvmOs87S1KH7Sg7p6pCsi5pFVCSq51bollbm54nh3g4jzRm6d4okhY4SMLV3fDazOGrgaNSjM528aMStnam7As4znC4P5vpp6gFibmaHOIPCjNE70rttS7TZdvOMwLoAxaI2VWIHM1bTIRudqz88SG4YTEIagnsPUTOge62dI0uxmoZ5jQByzOXxj7oD8LLpslfrXrUH1IT0WPYegFC6tfEjG3ATeqx3EII1MxJIMpfNr2HUe8mtALLArEnjpakull9MJKbSZFD26kFv6wpuUmK85ZNTYQTED9MUjtLr13lBcK7XtRlyxZKZRfFgLSuik5ezGrTONuyeG85ZZv047AQEh9LcNFYoyYy2BTRIwpcOqAvcjNJCx2eMNwtahxY8IMGJ27GPamgAl1pCTgbkUgXt8tMDx6F0Qyij5frbskKE87U2gzjuGN6lDnZjRUIcHqSElb9YAM93ZGaBK5gIHkARTvd0rJPrDy8by1iItKIujzg2Oph11Ft9olW8GGtfPUONRqcHLPw6GsrYsLjpZ0xCC1fuZYIROCTFBpLolqyBhiXReu9ehm3ZMuEdVXTUuzFzb1j7jpPajFDb0lvHe0y1ybVmZ0pvU2JAFPvZKjRcNs3cXxe",
       "image_url": "https://res.cloudinary.com/drqhad1h1/image/upload/v1798320547/flash-sale/1005013583851426.webp",
       "rating": 0.0,
       "reviews_count": 1,
-      "expires_at": "2027-01-02T04:07:49Z"
+      "expires_at": "2027-01-02T12:08:48Z"
     },
     {
-      "product_id": "1005013505104997",
-      "title": "Replacement Battery PA-BO12 Compatible with Bang & Olufsen Beosound 2 Portable Bluetooth Speaker Li-ion Battery",
-      "slug": "replacement-battery-pa-bo12-compatible-with-bang-olufsen-beo",
-      "price": "20.99",
-      "original_price": "45.62",
-      "discount_pct": 54,
-      "affiliate_url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4k6rt8z09865806edamqr464c7VnGdgfsi7ZoHXUOjjhmUPXNG0KeANYdrzCNZZdnK07HmrweyrdbsYIUwT2X1yqu3Ao0D3INyfraABLyO79npG8eZBGntR4DZIvokq4lpJPCdzGFcnI4VkfwTcTJHc7wXxSHOKMkkbwlV348VpNdnnDizAP8wOjUUJjS1xlFhraIDERKaPAxT9voP4by6FXX0JIl7MhiU9ls8bUigrXOM60icGKiT7IvCC2Tcxd3fRge2958BGinOQH8aKrFCtpdyAkE9nD4VP7L1zttiG0iYuXVV9suBn1fYKmE9KYy9P5isrSMB74L9nKeZxwMgK9rcWmZveOGMr7lpDklbCaKUPRQClyBeiWg3Vf24x3UM7SL1S5acP9wGnzaGBlIAFcqYzdUeZ1gBVqz0WpM9QKnNbNlBczNNMdIJYoZSSVCuiiymIqyhvRa9yx2G2tUrO43GbP38z9NL4AfibJOBkDAoqsacjCgmnBjdgVzDvKPZxUygawyPPYK2hhnwXC41ZrbKTQByaCl08T4nAziMeS1Ci5b4tpdAdtrzw00XOwdcWUh2XSgmDJ7Yy9R7SJkgD2sb1PAbKCXt53flJUHPekF6kmT21VV33WEFpArmxaXyq9HMgqwg3swbkzv56wWj1GISoVHUYctutg0NfqJ5Bf8x7NCh2SZhUgpAjO29tKbEvvMtEyjyJQeY",
-      "image_url": "https://res.cloudinary.com/drqhad1h1/image/upload/v1798418490/flash-sale/1005013505104997.webp",
-      "rating": 0.0,
-      "reviews_count": 0,
-      "expires_at": "2027-01-02T04:07:49Z"
-    },
-    {
-      "product_id": "1005012501243332",
-      "title": "GSP-1S2P-F6D 3.6V 4800mAh 17.28Wh Replacement Li-Polymer Battery for JBL Flip 6 Portable Bluetooth Speaker Battery Accessories",
-      "slug": "gsp-1s2p-f6d-36v-4800mah-1728wh-replacement-li-polymer-batte",
-      "price": "27.16",
-      "original_price": "56.57",
+      "product_id": "1005003816455175",
+      "title": "Fashion Magnetic Hematite Beads Bracelet Men Nature 4-20mm Reiki Healing Energy Stone Bracelets for Women Protect Health Jewelry",
+      "slug": "fashion-magnetic-hematite-beads-bracelet-men-nature-4-20mm-r",
+      "price": "2.55",
+      "original_price": "5.36",
       "discount_pct": 52,
-      "affiliate_url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4nzerPdtNo7ww9E53xvx0MkCc7VJkLXTdz3P6WwsbrqXUUzgtampAMGVbwRsDuJxXd1WA3PRm4QcKk6C5QOPmwRGBfUNUaPv7fiIBjQxKJJwb1MO4XiPP1RxdLhimBnNnGMIe9MlCYZtstlt8P83TMTHUxsEkdaBXbDYREi5r95l75MxUno3KnkB34K88WvAuhHXrKmWYRCKlQNJ7ZwJBCQS5R3n82UILFfco3LnC9W1Jcooerfy1kenbP0MlTe5scR16h7PgtsC82bNsePRdCUdSB6Ab6CTtP23wHVj1cpn0XpbaAnRv63Azt7ax4atg5wCrzr9ptilZG39gbhNLhwoIQnYXd4HzzifBuimVGF4fXXgl0Oe4KWPi6NMlHSWy94UGorNVXCkHhR9LcU2Qxc6I8OMxVAEDJV3LNXhfbuLMFcQA6jXdm0wYWIjvEVhZAAJMIs15SzZkvGIXgcV4rZNqvXZFYWJJwLGWYc1Cekxx0p2HTOOQ61XxSkzeaSt6dfYmkHvCzeXEoK6LZbogRZFb5hVRolwZn1LH5mne0wfcDbNNFJRbixBLVlJcWoD3KGFwggMyBUqsZrVKEOIbWXP5kqUVsrIenr23q4NarrGoKyXANWy1cxGZE6ApG57Q4hd35ZzaAe2BAgqPurmaQFll8t0FXxIZ8hI8W5a1dVfOjra9KobhG9RlYADxfo1joyF6ZXtuGDmAY",
-      "image_url": "https://res.cloudinary.com/drqhad1h1/image/upload/v1798418489/flash-sale/1005012501243332.webp",
-      "rating": 0.0,
-      "reviews_count": 0,
-      "expires_at": "2027-01-02T04:07:49Z"
+      "affiliate_url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mYYdzR0eu12RqUIfNDW6Ruz05fDkM6pWBN02sMtN5Y167SXYkJN90aWRT3beI7jP5qkyyLVzs1rd58K4qQQCrHSdxfLFv4lnAxNvD93oEs1n1Sc61EVF2DesIhAEAizVojVPjLFyr8UzXcvggOIocW3hgaprgH9vp9ZFOiTNMsb7BhEF563LKvxekhduYyeNT2fyOAJNckGlIh1QetbDDJuu8N87aA4Fm7y3yjRitzE2Eq8Z2T2m1Md6M7ojIVTRN1P5nxjM1bXQEpSiUFERSpRGJifYuJukHjU7T1Wda69qgKToFpn7uqbtse8QX5Ks5ZyGJs4kFVPlXmOMtWS3VIE5w2nXwZbzNtMEgonCzZlY4CEFPyAZotCCbf6DZRLqnuzd33JyESRuwhjx6IkbX6N8l34hg98HvHV48gBTpQqILLHYBEiVOhP0uOZ0ntN0XOUq93eLuvTyIB9PF2BLlUGKohvpGlYfpLLiQa0CiJhTaIBZln2nApD63f6oltxDUeMR8YW2WVXqohs2tByTLGbbvNAP7B6SpqVY76VlWcTHNH8FyibbAH6qt9JGA8O0gHPdpS5G7fO5eQeZZVc6GmrXfNbKPNd6V5Go2hIE9m292xvWRP03w2zzgs0DjcRpftTJD0tU9oidcSQ0G93ZEk5aH7HpdOXu2Ph51DuOELGPSNW1oEMuvq6H99OYMUaFasYy2LQ9yA4Nu",
+      "image_url": "https://res.cloudinary.com/drqhad1h1/image/upload/v1797204713/flash-sale/1005003816455175.webp",
+      "rating": 4.6,
+      "reviews_count": 125,
+      "expires_at": "2027-01-02T12:08:48Z"
+    },
+    {
+      "product_id": "1005011600062494",
+      "title": "KOSPET TANK T4C Smartwatch Men’s Outdoor Rugged Watch with Flashlight Dual‑Band GPS 50M Waterproof Fitness & Health Tracker",
+      "slug": "kospet-tank-t4c-smartwatch-mens-outdoor-rugged-watch-with-fl",
+      "price": "135.99",
+      "original_price": "266.65",
+      "discount_pct": 49,
+      "affiliate_url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mWSi7p817HbKTXk6kA1tAsbD51Gpyb07K7e34brQF88Z1iPLebgog0IL7IRaDwAt7t2xOS3V5WwJKppn1Kz7l0LTZQEPv2sRdbndY311iiRXCxJlS16ZsJOtx2RNcdyWpp1tCdQALdAkUyIyJtI9DlzRqy53TeoatAg6uGFHpWQiD4ada3cpUrhSgFgQxTwSAd2WrcKzbZPxyOAQzEXdjytL7Xu7Alk7nWQJWFo3Wrbzm0gwYOW3UawuPmIhngXU0gexPG51vIHcIhoRLmrtVqaekun5dwIHndmo5zJLuWI4K8Ujfx6wElZ6CVrgmJMpz6o4nj3Lnx8HkYg6KnBK5CHQSrUeJqZePoY09rXMv88lup6sLHIxC0yhWoEvE1BZKmh5cctRJGCwkeBXXvXhoFEwjMFGubE1gAbQBjtQbVKmpfQlCCJod5Txg5Hjyx5MwCd618sxJ9QJ7EEpEkPEZGsl4CoB6ssGLKt2bofpoQD5RbHkqjGnwGKlBmrgQdxsynSnRWvTHI2HrtpLsQBTeDHmBnIq2iK3s3EzufCxhwBXLaPwkF72usunN0s08kLcp2bfknD5QxNf05yNT3B1r4AStpKz90zozxQRaRxzHlwNIf0UyQrziXQJmQ6NzA4ICjB6PCfDk4qVi1iyuzETqs9BfnurMjIZfqT1arfKHqkikFUnvHlCk341PR2d42LE1oh0s84YcQzkl",
+      "image_url": "https://res.cloudinary.com/drqhad1h1/image/upload/v1798741675/flash-sale/1005011600062494.webp",
+      "rating": 5.0,
+      "reviews_count": 3,
+      "expires_at": "2027-01-02T12:08:48Z"
     },
     {
       "product_id": "1005003696509258",
@@ -87,11 +100,11 @@
       "price": "2.20",
       "original_price": "4.15",
       "discount_pct": 47,
-      "affiliate_url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4ku8S6NDOw8Z0poapbxqjd9aH5HhtbQ8Y0V73GusyLziIOmfQapNXsuFxTVcNX3IWY2jHz0DHBeokkXaRB5TuN3hgSNssZK1ZeBvBWohYaR9SBZJQkGCssKm1AoQKcTSo8bLjnJK1oq8MtZD0sPSMWoz9bm0Wl0b2kLRvtrXWVaATXVyQzN8n60zwnbkSWQtuH3hniBd1ma3qaFirfz2MEZXOepsDzjPgXw75OollK9yOWluLc1mm52eKYA2KxwCLWsLiZu2zrEo7OXbL60z5nQY81lSOhtbEERke0j8uzYKcXz0MvLC2aTRqYsygMxPvYypBvm7bXw3U4nH2XWE168SEoe8zqOTOjAN8cb71uorai0XjmlhX9BUE6q7YXSJRxZSRXIQMg5hZuFBXLiaPgBcbAOh040KYlFIwXyyxC2OJw01eh6STFNxQ4JHiDiJD6NxpREHZZcI1OfHUSfAuFAzFBVgkR2fUO7GaT5x1o5UtVSnnY6JA237ueSZSfnWzacHmjruh0waiaBNln5uYuD30QJLLqR5pkL7DdviUqMgvtni2pbemPubVIFxorho2SGaFSI1Kh1ANXvn1pLC9tvXggsIGGg6xbNqgv2CbVQZ7Ce3QGGMZ6PzyGtiCD9ZTQcOH19Yt2L6aSizpVkWlgjGIZxGgYn2qG68E45Aza4hyqi5A4R08JIXQSQeVjbPEPuG0WXmg8Rdd8",
+      "affiliate_url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4ku8S6NDOw8Z0poapbxqjd9aH5HhtbQ8Y0V73GusyLziIOmfQapNXsuFxTVcNX3IWY2jHz0DHBeokkXaRB5TuN3hgSNssZK1ZeBvBWohYaR9SBZJQkGCssKm1AoQKcTSo8bLjnJK1oq8MtZD0sPSMWoz9bm0Wl0b2kLRvtrXWVaATXVyQzN8n60zwnbkSWQtuH3hniBd1ma3qaFirfz2MEZXOepsDzjPgXw75OollK9yOWluLc1mm52eKYA2KxwCLWsLU4oBHl39OigwsQ58CBoRTBmorgdTpkIVSvWpIdIWS5MfvINeXaU2YxIz5BXN31Re0y1qJmJrLXRALx00dr1w1vOjN2nVflTAj1gPklJYGYPZBZZASbTu08mRDhZwbAzt65Zdj8fFQpJzSMfOZKRxpdVDngCVoIZ6J41TRj8Mz2c5f7JAlavDkCeZiQsae647m9Vvs1yOSZcOsaTKGZQW9vzyyesyFcsMRDlf0DuvRHR8cqq1znbnu9rLrXHB1TT7YYbSs1JfnHMjs5D0qiBnvkWZEjQOHNaI5GgShYolawXqC5YuM2INjzmQTUlppmwniX7dQlGAVrflfZeWiGGCffvSoGwtEIX6TuUI68REs1dS5lamJSErwkyP0umkq2VGVdt1OE7OTbixExro9Q2FwXv4PugwOI1CLWyWte8BvYAdEM1dqJBqHMQkxr8lzDQhVrbPdWOHSO",
       "image_url": "https://res.cloudinary.com/drqhad1h1/image/upload/v1798589485/flash-sale/1005003696509258.webp",
       "rating": 5.0,
       "reviews_count": 12,
-      "expires_at": "2027-01-02T04:07:49Z"
+      "expires_at": "2027-01-02T12:08:48Z"
     },
     {
       "product_id": "1005004882523400",
@@ -100,11 +113,11 @@
       "price": "2.98",
       "original_price": "4.97",
       "discount_pct": 40,
-      "affiliate_url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4moi4xZWXB2JKflXnqFYATRwdDOYUELY6ieduYk0tEEu0S6tTQ9f6wbQ2vPPYV93bfEJKq79cfJvKdPwoE0eadB1JcaAGfUUMOt8Xp7EiOW86ZUTi1DtjLAsIfwA7cGzyX4NwY6oKt7JMWoDW9EPElD0X2J0yuPF578iVW5Ab6L6iED340qegxr1pNF0L4mfU6mPeNszRgWqAS4AsMHuO4IpIequU6QyP9AiCU0xOxDjehg4pQjSyGoGFc2qCihBs8gw3axNEsANfsIYSwIqT1Kvzo3JBNVClPXpwYRhwqi7lMOkUXlMylid0b0BdfQ0rMCVLALL4K1tSoFO12Y4VyCy3Y8eNeJmFuYmrnvbTSW30huJuoLXyvZebT6EVZ8p1rNS9UqgSjvm1jQyaPdtg6YXV0lo55IOrfpYMmquu8yOdStUQIZ6HbmGWYMJ3D8rZYK7bZQPiikIjUFDiWcseWn8fjeqtsnqgc4r8WYl2LllyEMXZ5q9LOdLwQK4bsRvBTKYxzbtk5awEkuXs9ii9BwbXAplCSDCg0a7KYPjA1mBade6mrAdSej7tCvlBdOj4QSghUUIT1eJpdZOflAMtJkR8759UNYw6jQ4P2LQ4Fu0uqb14O3autFORRp9ZyzsbXlxcxk1BzUTntNVrkju8FOp6KJo4upkJUDEmxzntuRcpmmElNcnRx8HvFYBYBJoS8VTCAI9PM4Jeu",
+      "affiliate_url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4moi4xZWXB2JKflXnqFYATRwdDOYUELY6ieduYk0tEEu0S6tTQ9f6wbQ2vPPYV93bfEJKq79cfJvKdPwoE0eadB1JcaAGfUUMOt8Xp7EiOW86ZUTi1DtjLAsIfwA7cGzyX4NwY6oKt7JMWoDW9EPElD0X2J0yuPF578iVW5Ab6L6iED340qegxr1pNF0L4mfU6mPeNszRgWqAS4AsMHuO4IpIequU6QyP9AiCU0xOxDjehg4pQjSyGoGFc2qCihBs8gQ5UmdUgeFjdGLYcckmt2y8l0n6T4vhFsE2CGtYPk7tuXvbsHQBWOgI8QqeVixjdBWWjECNncPpIDpODdaTv1isGLcmRh8sLrfnmBKJ3T8ddcTaNwAojQ2tiMz3GDmktMgGI5xypNHaJVQWh4WXR4cQgv3YpbJL40yv57qaqP2USOOKeMk07zTWXNtjLiIrsSKe3LjCUpaYkAviIY6ZppqYjahJTEXOkyA8bnLcg7eXdnYv7ODBbf0QP7oyvXSI7lRxTko8IJKNTlY0jQyMzkrkfGnxtFFZM43iBVYWfXYVs1Fft2ldS7BpNQCKeOVIkuyhmGiVJPIafu1fMbLFCCsOoPSTKwr8S9D0tW1cFIvijIrmPcMB4qiYusyXkbMlyYbzPepLIBeu3jXGo90W9r0Rcel7BAOdHGzTyrkU2rZs7oQTIYhkW2QyY1Gt7PbR1DUQWa3djH0bW",
       "image_url": "https://res.cloudinary.com/drqhad1h1/image/upload/v1798320548/flash-sale/1005004882523400.webp",
       "rating": 4.8,
       "reviews_count": 18,
-      "expires_at": "2027-01-02T04:07:49Z"
+      "expires_at": "2027-01-02T12:08:48Z"
     },
     {
       "product_id": "1005013641007097",
@@ -113,24 +126,11 @@
       "price": "29.15",
       "original_price": "46.49",
       "discount_pct": 37,
-      "affiliate_url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4m41AC9u3wwru3Uk4Ft24DaRCU7ZPQDUiWOa7oKXjSH21pVD7ynsJSiNMYr8m1cvlbm5915mhYHWbcPjLMmjXJuzGPzLLdc7UYlGI5n5JDHmeTeDcitndBpTYbZjbyFIQd9Fe77mN8tWNOEpcVFw3exmxk4Z8vAStPFEVkkGQ2sTn7rY8d9XwffxdxyhTE7JfcGXP70FTu7ossQSmw9BTwBG4gxOMBJZx4fVVPPmNn2CGWPBibBPoWFFE4QZlhdCwGD6lAuS9xg7CgYOwNAWD3yb3AlSMu0I8XxmQskeGbP5GYwWtirRxPNcJhbx6zFlfgM6qJPQ3DMCxusFCKu9NwW3rpuocbM2THLIybR9KZLMtjEGXW234baae0InWjWl5Du7F2T3F6JxZ3XL9KMNR1cAQDLNaOamu5mSFeRxGGI9vy9u5VWUg1nBrGCEyGxTpQmdr16L6wWQ5YGeE6ciPBx8N2ef5UIGpY0G7yMm9xiwtFX95xg3LKxeZjDI0vdYeg8WAtH7ek0SVkQn1PfGOFTgovWAdvKZAzo5e5bB5bpv0nDhqVKRQwwNC5vV3xgT8iX2FxHTGhusC8DaQR1Cg26xdj8oBW7kLikEY435WZHWLJ93qto42SJTO5xZ60KBZbyTAsR6bFsVFUpF0InDRpt2KmcP3vfeD5wxiwHV5wfn9U6gzyR3bX1RSKsKR1NjzyQlqYZh7mUCs8",
+      "affiliate_url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4m41AC9u3wwru3Uk4Ft24DaRCU7ZPQDUiWOa7oKXjSH21pVD7ynsJSiNMYr8m1cvlbm5915mhYHWbcPjLMmjXJuzGPzLLdc7UYlGI5n5JDHmeTeDcitndBpTYbZjbyFIQd9Fe77mN8tWNOEpcVFw3exmxk4Z8vAStPFEVkkGQ2sTn7rY8d9XwffxdxyhTE7JfcGXP70FTu7ossQSmw9BTwBG4gxOMBJZx4fVVPPmNn2CGWPBibBPoWFFE4QZlhdCwGD9jQvzBjIzxjcM0A3st0Vm8ODbQOJguLIsgsqTYGElHXA0GUyQz87lLc8qf573lzpsQvImOgkihW9Q9UuHnLDe0g73TO3Xkw2dptz3zQZI5VmSq4uVGhAVRcumvUujQ6ZV94QevKE5Y2iKO46iq0yZ5ORBI43Y848OA9cz8Xr1VcwRVt1alyXG7nONe9vp92xw9ptvPIwFkH0D06FgOVMIIKqMmdlBUzpmlSmiudBeBPjutvHbLFbK9NEPl0cLpyb8lIAblUSMXyUN0lKIKADgm0j3s1bX59nS7JmzAZ1l2nbg6JxNpnkY2Frb28covaHiT4WnorOeW0wDp0bFwjaP1MG95YyF1z3n6fmlVDEWMcwJI5iQPvIJ2nKL0tom2rGqwNnHseZN9X3FQ0QsNkB1zXp6Ea4MI7QC1ZBvh08saCZfcq6hUaAAaod8VD5EdzdjifRpFlIsS0",
       "image_url": "https://res.cloudinary.com/drqhad1h1/image/upload/v1798712311/flash-sale/1005013641007097.webp",
       "rating": 0.0,
       "reviews_count": 0,
-      "expires_at": "2027-01-02T04:07:49Z"
-    },
-    {
-      "product_id": "1005004267045931",
-      "title": "Natural Stone Beaded Bracelet Set Elastic Rope Bracelet 3Pcs/Set  For Women Men Agates Howlites Handmade Bangle Jewelry Healing",
-      "slug": "natural-stone-beaded-bracelet-set-elastic-rope-bracelet-3pcs",
-      "price": "1.03",
-      "original_price": "1.47",
-      "discount_pct": 30,
-      "affiliate_url": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4EfJtoxWHtw2fzm4K713yb7W3rFY61yenfouXvlH60JX8MN3URQCcuyEPNxy1E3LH5FFfT61SRosgrCsqurIX0eANhEUEQP8Qgr6SBV9SlTKcK0EK4b9XwGtn84n7ITSNvoc0jUPPVuLc5FyN9jOwYq0NZqaYL7s0kRSL0NM6ITRj5FoKUytvUQJE8ZZX957QaqXaPQv325FFVSif1KmYobUlWQ2YS07nRKg7rGR7KILyqjze7US3N1FjQ0yfsPktvwheHyHqKSEEYmuefGghasuWMRwLXR0UJCkg8AR2Zl3i3ScwbOJczK9Y8bgY8RAhYknDRQzWfedfuuDEMDcM1njFwMjxXWMkVyLkAbuJ7X25ZJAlWmk73haaWMt2YUNc2oXEFc0Yi6dYOX8yWDRdlmKTdEuZ7D69eN3BEAYtRvakmLLeIMEj1FDavH5tr4rv2sUR9vyznBINOL2e0hBuNeCkQDFQQlY2mReAokYD9YvjVvlburDD3flyizIGZw8GJxfy2chZWCzjqnxfyXikRFRlWNsqNM7Nw4sQGN0jflvo2LZ3YnUCnbHQja1d8t52EhGGZNAemPxx4t8aAQzrLPu8PMegRbnm7e33mPk2eM4yv9hquhd4eVbdWE2QnxqX5qqZQTqGaes1RZmGVxJZGttN72F4LCB7zWGul1lBpzPPo72aOAsfMTg1QxfU5YHFnM4D5t5smGpMi",
-      "image_url": "https://res.cloudinary.com/drqhad1h1/image/upload/v1798616444/flash-sale/1005004267045931.webp",
-      "rating": 4.5,
-      "reviews_count": 14,
-      "expires_at": "2027-01-02T04:07:49Z"
+      "expires_at": "2027-01-02T12:08:48Z"
     }
   ]
 }
